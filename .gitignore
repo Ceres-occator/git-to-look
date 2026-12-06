@@ -7,3 +7,6 @@ dist/
 *.log
 .DS_Store
 Thumbs.db
+
+# Stray nested repo (not part of the site)
+/Git to Look/
