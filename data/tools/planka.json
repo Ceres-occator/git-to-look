@@ -1,0 +1,19 @@
+{
+  "slug": "planka",
+  "name": "Planka",
+  "tagline": "Clean real-time Kanban board alternative to Trello and Jira boards built with Node.js.",
+  "repo": "plankanban/planka",
+  "website": "https://planka.app",
+  "replaces": ["jira"],
+  "category": "Project Tracking",
+  "license": "AGPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 192,
+  "ram_notes": "Measured idle Node.js container + PostgreSQL database.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  planka:\n    image: ghcr.io/plankanban/planka:latest\n    ports:\n      - \"1337:1337\"\n    environment:\n      BASE_URL: http://localhost:1337\n      DATABASE_URL: postgresql://postgres@db/planka\n      SECRET_KEY: replace-with-secret-key\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: planka\n      POSTGRES_HOST_AUTH_METHOD: trust\n    restart: unless-stopped",
+  "free_tier_deploy": ["Supabase", "Railway"],
+  "railway_template_slug": "planka",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

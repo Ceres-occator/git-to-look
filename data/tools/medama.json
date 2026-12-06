@@ -1,0 +1,19 @@
+{
+  "slug": "medama",
+  "name": "Medama",
+  "tagline": "Privacy-first cookie-free website analytics in a single Go + DuckDB binary under 40 MB RAM.",
+  "repo": "medama-io/medama",
+  "website": "https://medama.io",
+  "replaces": ["google-analytics"],
+  "category": "Analytics",
+  "license": "Apache-2.0",
+  "license_type": "permissive",
+  "min_ram_mb": 48,
+  "ram_notes": "Measured idle in single-container mode with embedded DuckDB/SQLite.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  medama:\n    image: ghcr.io/medama-io/medama:latest\n    ports:\n      - \"8080:8080\"\n    volumes:\n      - ./medama-data:/app/data\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

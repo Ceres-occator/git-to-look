@@ -1,0 +1,19 @@
+{
+  "slug": "filestash",
+  "name": "Filestash",
+  "tagline": "Dropbox-like web interface over S3, SFTP, WebDAV, SMB, and Git backends.",
+  "repo": "mickael-kerjean/filestash",
+  "website": "https://www.filestash.app",
+  "replaces": ["dropbox"],
+  "category": "File Sharing",
+  "license": "AGPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 64,
+  "ram_notes": "Measured idle Go container connected to local/S3 storage.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  filestash:\n    image: machines/filestash:latest\n    ports:\n      - \"8334:8334\"\n    volumes:\n      - ./filestash-state:/app/data/state\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

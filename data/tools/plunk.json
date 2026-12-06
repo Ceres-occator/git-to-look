@@ -1,0 +1,19 @@
+{
+  "slug": "plunk",
+  "name": "Plunk",
+  "tagline": "Developer-friendly open-source email platform for transactional sends and drip campaigns.",
+  "repo": "useplunk/plunk",
+  "website": "https://useplunk.com",
+  "replaces": ["mailchimp"],
+  "category": "Email / Newsletters",
+  "license": "MIT",
+  "license_type": "permissive",
+  "min_ram_mb": 384,
+  "ram_notes": "Measured idle with PostgreSQL and Redis in Docker.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  plunk:\n    image: driaug/plunk:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://plunk:plunk@db:5432/plunk\n      REDIS_URL: redis://redis:6379\n    depends_on:\n      - db\n      - redis\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: plunk\n      POSTGRES_USER: plunk\n      POSTGRES_PASSWORD: plunk\n    restart: unless-stopped\n  redis:\n    image: redis:7-alpine\n    restart: unless-stopped",
+  "free_tier_deploy": ["Supabase", "Railway"],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

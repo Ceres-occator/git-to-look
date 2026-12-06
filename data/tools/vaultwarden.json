@@ -1,0 +1,19 @@
+{
+  "slug": "vaultwarden",
+  "name": "Vaultwarden",
+  "tagline": "Unofficial Bitwarden-compatible server written in Rust for ultra-low memory homelabs.",
+  "repo": "dani-garcia/vaultwarden",
+  "website": "https://github.com/dani-garcia/vaultwarden",
+  "replaces": ["1password"],
+  "category": "Security",
+  "license": "GPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 32,
+  "ram_notes": "Measured idle Rust binary backed by embedded SQLite.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  vaultwarden:\n    image: vaultwarden/server:latest\n    ports:\n      - \"8080:80\"\n    environment:\n      SIGNUPS_ALLOWED: \"false\"\n    volumes:\n      - ./vw-data:/data\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": "vaultwarden",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

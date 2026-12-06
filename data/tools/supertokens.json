@@ -1,0 +1,19 @@
+{
+  "slug": "supertokens",
+  "name": "SuperTokens",
+  "tagline": "Modular open-source user authentication alternative to Auth0 and Firebase Auth.",
+  "repo": "supertokens/supertokens-core",
+  "website": "https://supertokens.com",
+  "replaces": ["firebase"],
+  "category": "Backend / Auth",
+  "license": "Apache-2.0",
+  "license_type": "permissive",
+  "min_ram_mb": 384,
+  "ram_notes": "Measured idle for SuperTokens Core + PostgreSQL in Docker.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  supertokens:\n    image: registry.supertokens.io/supertokens/supertokens-postgresql:latest\n    ports:\n      - \"3567:3567\"\n    environment:\n      POSTGRESQL_CONNECTION_URI: postgresql://supertokens:pass@db:5432/supertokens\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: supertokens\n      POSTGRES_USER: supertokens\n      POSTGRES_PASSWORD: pass\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": "supertokens",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

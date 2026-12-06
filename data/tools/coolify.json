@@ -1,0 +1,19 @@
+{
+  "slug": "coolify",
+  "name": "Coolify",
+  "tagline": "Self-hostable Heroku, Netlify, and Vercel alternative for deploying apps and databases.",
+  "repo": "coollabsio/coolify",
+  "website": "https://coolify.io",
+  "replaces": ["vercel"],
+  "category": "Self-Host PaaS",
+  "license": "Apache-2.0",
+  "license_type": "permissive",
+  "min_ram_mb": 512,
+  "ram_notes": "Control plane idles around 400–512 MB; 2 GB VPS recommended when building images.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  coolify:\n    image: ghcr.io/coollabsio/coolify:latest\n    ports:\n      - \"8000:8080\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - coolify-data:/data/coolify\n    restart: unless-stopped\nvolumes:\n  coolify-data:",
+  "free_tier_deploy": [],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

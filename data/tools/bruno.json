@@ -1,0 +1,19 @@
+{
+  "slug": "bruno",
+  "name": "Bruno",
+  "tagline": "Offline-first, Git-friendly open-source API client storing collections as plain text files.",
+  "repo": "usebruno/bruno",
+  "website": "https://www.usebruno.com",
+  "replaces": ["postman"],
+  "category": "API Client",
+  "license": "MIT",
+  "license_type": "permissive",
+  "min_ram_mb": 160,
+  "ram_notes": "Desktop app and CLI runner; stores collections directly in Git without cloud sync.",
+  "has_docker_compose": false,
+  "docker_compose_snippet": null,
+  "free_tier_deploy": [],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

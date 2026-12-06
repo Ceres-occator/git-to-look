@@ -1,0 +1,19 @@
+{
+  "slug": "vikunja",
+  "name": "Vikunja",
+  "tagline": "Fast Go-powered to-do and project tracker with Kanban boards, Gantt, and CalDAV.",
+  "repo": "go-vikunja/vikunja",
+  "website": "https://vikunja.io",
+  "replaces": ["jira"],
+  "category": "Project Tracking",
+  "license": "AGPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 48,
+  "ram_notes": "Measured idle single Go binary with embedded SQLite.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  vikunja:\n    image: vikunja/vikunja:latest\n    ports:\n      - \"3456:3456\"\n    volumes:\n      - ./vikunja-files:/app/vikunja/files\n      - ./vikunja-db:/db\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": "vikunja",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

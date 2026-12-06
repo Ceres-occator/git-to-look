@@ -1,0 +1,19 @@
+{
+  "slug": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "tagline": "Self-hosted monitoring tool with a clean status page UI and 90+ notification integrations.",
+  "repo": "louislam/uptime-kuma",
+  "website": "https://uptime.kuma.pet",
+  "replaces": ["datadog"],
+  "category": "Monitoring",
+  "license": "MIT",
+  "license_type": "permissive",
+  "min_ram_mb": 160,
+  "ram_notes": "Measured idle with SQLite backend monitoring ~20 endpoints.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  uptime-kuma:\n    image: louislam/uptime-kuma:1\n    ports:\n      - \"3001:3001\"\n    volumes:\n      - uptime-kuma-data:/app/data\n    restart: unless-stopped\nvolumes:\n  uptime-kuma-data:",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": "uptime-kuma",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

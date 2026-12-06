@@ -1,0 +1,19 @@
+{
+  "slug": "beszel",
+  "name": "Beszel",
+  "tagline": "Lightweight server monitoring hub with historical CPU, RAM, disk, and Docker stats.",
+  "repo": "henrygd/beszel",
+  "website": "https://beszel.dev",
+  "replaces": ["datadog"],
+  "category": "Monitoring",
+  "license": "MIT",
+  "license_type": "permissive",
+  "min_ram_mb": 32,
+  "ram_notes": "Measured idle for hub + single agent running on Go/PocketBase.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  beszel:\n    image: henrygd/beszel:latest\n    ports:\n      - \"8090:8090\"\n    volumes:\n      - ./beszel_data:/beszel_data\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": "beszel",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

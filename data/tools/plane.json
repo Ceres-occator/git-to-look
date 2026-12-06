@@ -1,0 +1,19 @@
+{
+  "slug": "plane",
+  "name": "Plane",
+  "tagline": "Modern open-source issue tracking, sprints, and roadmaps alternative to Jira and Linear.",
+  "repo": "makeplane/plane",
+  "website": "https://plane.so",
+  "replaces": ["jira"],
+  "category": "Project Tracking",
+  "license": "AGPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 1024,
+  "ram_notes": "Measured idle for minimal API + Web + PostgreSQL + Redis stack.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  plane-web:\n    image: makeplane/plane-frontend:stable\n    ports:\n      - \"3000:3000\"\n    restart: unless-stopped\n  plane-api:\n    image: makeplane/plane-backend:stable\n    environment:\n      DATABASE_URL: postgres://plane:plane@db:5432/plane\n      REDIS_URL: redis://redis:6379\n    depends_on:\n      - db\n      - redis\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: plane\n      POSTGRES_USER: plane\n      POSTGRES_PASSWORD: plane\n    restart: unless-stopped\n  redis:\n    image: redis:7-alpine\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway"],
+  "railway_template_slug": "plane",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

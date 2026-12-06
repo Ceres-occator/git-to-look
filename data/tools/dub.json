@@ -1,0 +1,19 @@
+{
+  "slug": "dub",
+  "name": "Dub",
+  "tagline": "Modern open-source link management and custom short domain platform with analytics.",
+  "repo": "dubinc/dub",
+  "website": "https://dub.co",
+  "replaces": ["linktree"],
+  "category": "Links",
+  "license": "AGPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 512,
+  "ram_notes": "Measured idle Next.js web container with external MySQL/Postgres + Redis.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  dub:\n    image: ghcr.io/dubinc/dub:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: mysql://root:password@db:3306/dub\n      NEXTAUTH_SECRET: replace-with-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: mysql:8\n    environment:\n      MYSQL_ROOT_PASSWORD: password\n      MYSQL_DATABASE: dub\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway"],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

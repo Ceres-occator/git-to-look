@@ -1,0 +1,19 @@
+{
+  "slug": "appflowy",
+  "name": "AppFlowy",
+  "tagline": "Open-source Notion workspace built in Rust and Flutter with full data ownership.",
+  "repo": "AppFlowy-IO/AppFlowy",
+  "website": "https://appflowy.io",
+  "replaces": ["notion"],
+  "category": "Knowledge / Docs",
+  "license": "AGPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 512,
+  "ram_notes": "AppFlowy Cloud minimal stack; desktop client runs locally with ~180 MB RAM.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  appflowy-cloud:\n    image: appflowyinc/appflowy_cloud:latest\n    ports:\n      - \"8000:8000\"\n    environment:\n      APPFLOWY_DATABASE_URL: postgres://postgres:password@db:5432/postgres\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: pgvector/pgvector:pg16\n    environment:\n      POSTGRES_PASSWORD: password\n    restart: unless-stopped",
+  "free_tier_deploy": ["Supabase"],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

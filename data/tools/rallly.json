@@ -1,0 +1,19 @@
+{
+  "slug": "rallly",
+  "name": "Rallly",
+  "tagline": "Lightweight self-hosted meeting poll and group scheduling alternative to Doodle and Calendly.",
+  "repo": "lukevella/rallly",
+  "website": "https://rallly.co",
+  "replaces": ["calendly"],
+  "category": "Scheduling",
+  "license": "AGPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 256,
+  "ram_notes": "Measured idle Next.js container + PostgreSQL database.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  rallly:\n    image: lukevella/rallly:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgres://postgres:postgres@db:5432/rallly\n      SECRET_PASSWORD: replace-with-32-char-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: rallly\n      POSTGRES_PASSWORD: postgres\n    restart: unless-stopped",
+  "free_tier_deploy": ["Supabase", "Railway"],
+  "railway_template_slug": "rallly",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

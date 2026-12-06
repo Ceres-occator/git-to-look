@@ -1,0 +1,19 @@
+{
+  "slug": "silverbullet",
+  "name": "SilverBullet",
+  "tagline": "Local-first Markdown personal knowledge platform built on plain files and Deno.",
+  "repo": "silverbulletmd/silverbullet",
+  "website": "https://silverbullet.md",
+  "replaces": ["notion"],
+  "category": "Knowledge / Docs",
+  "license": "MIT",
+  "license_type": "permissive",
+  "min_ram_mb": 96,
+  "ram_notes": "Measured idle Deno container indexing a ~200-page Markdown space.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  silverbullet:\n    image: zefhemel/silverbullet:latest\n    ports:\n      - \"3000:3000\"\n    volumes:\n      - ./space:/space\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

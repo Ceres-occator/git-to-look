@@ -1,0 +1,19 @@
+{
+  "slug": "memos",
+  "name": "Memos",
+  "tagline": "Privacy-first, lightweight note-taking service with instant Markdown capture and SQLite.",
+  "repo": "usememos/memos",
+  "website": "https://usememos.com",
+  "replaces": ["notion"],
+  "category": "Knowledge / Docs",
+  "license": "MIT",
+  "license_type": "permissive",
+  "min_ram_mb": 48,
+  "ram_notes": "Measured idle Go binary with embedded SQLite storage.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  memos:\n    image: neosmemo/memos:stable\n    ports:\n      - \"5230:5230\"\n    volumes:\n      - ./memos-data:/var/opt/memos\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": "memos",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

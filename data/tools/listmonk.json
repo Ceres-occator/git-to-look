@@ -1,0 +1,19 @@
+{
+  "slug": "listmonk",
+  "name": "listmonk",
+  "tagline": "High-performance self-hosted newsletter and mailing list manager in a single Go binary.",
+  "repo": "knadh/listmonk",
+  "website": "https://listmonk.app",
+  "replaces": ["mailchimp"],
+  "category": "Email / Newsletters",
+  "license": "AGPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 128,
+  "ram_notes": "Measured idle Go app (~30 MB) plus PostgreSQL (~90 MB).",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  listmonk:\n    image: listmonk/listmonk:latest\n    ports:\n      - \"9000:9000\"\n    environment:\n      LISTMONK_app__address: 0.0.0.0:9000\n      LISTMONK_db__host: db\n      LISTMONK_db__user: listmonk\n      LISTMONK_db__password: listmonk\n      LISTMONK_db__database: listmonk\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_USER: listmonk\n      POSTGRES_PASSWORD: listmonk\n      POSTGRES_DB: listmonk\n    restart: unless-stopped",
+  "free_tier_deploy": ["Supabase", "Railway"],
+  "railway_template_slug": "listmonk",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

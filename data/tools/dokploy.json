@@ -1,0 +1,19 @@
+{
+  "slug": "dokploy",
+  "name": "Dokploy",
+  "tagline": "Lightweight Docker Swarm & Traefik PaaS for deploying apps and databases on any VPS.",
+  "repo": "Dokploy/dokploy",
+  "website": "https://dokploy.com",
+  "replaces": ["vercel"],
+  "category": "Self-Host PaaS",
+  "license": "Apache-2.0",
+  "license_type": "permissive",
+  "min_ram_mb": 384,
+  "ram_notes": "Measured idle with Traefik, Postgres, and Redis on a clean Ubuntu VPS.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  dokploy:\n    image: dokploy/dokploy:latest\n    ports:\n      - \"3000:3000\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - dokploy-data:/etc/dokploy\n    restart: unless-stopped\nvolumes:\n  dokploy-data:",
+  "free_tier_deploy": [],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

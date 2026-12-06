@@ -1,0 +1,19 @@
+{
+  "slug": "baserow",
+  "name": "Baserow",
+  "tagline": "No-code collaborative database and Airtable alternative built with Django and Nuxt.",
+  "repo": "baserow/baserow",
+  "website": "https://baserow.io",
+  "replaces": ["airtable"],
+  "category": "Spreadsheets / DB",
+  "license": "MIT",
+  "license_type": "permissive",
+  "min_ram_mb": 768,
+  "ram_notes": "Measured idle for all-in-one container including Postgres, Redis, and Celery.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  baserow:\n    image: baserow/baserow:latest\n    ports:\n      - \"80:80\"\n    environment:\n      BASEROW_PUBLIC_URL: http://localhost\n    volumes:\n      - baserow_data:/baserow/data\n    restart: unless-stopped\nvolumes:\n  baserow_data:",
+  "free_tier_deploy": ["Railway"],
+  "railway_template_slug": "baserow",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

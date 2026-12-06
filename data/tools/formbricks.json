@@ -1,0 +1,19 @@
+{
+  "slug": "formbricks",
+  "name": "Formbricks",
+  "tagline": "Open-source survey and experience management platform alternative to Typeform.",
+  "repo": "formbricks/formbricks",
+  "website": "https://formbricks.com",
+  "replaces": ["typeform"],
+  "category": "Forms",
+  "license": "AGPL-3.0",
+  "license_type": "copyleft",
+  "min_ram_mb": 512,
+  "ram_notes": "Measured idle Next.js server + PostgreSQL container.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  formbricks:\n    image: ghcr.io/formbricks/formbricks:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://postgres:postgres@db:5432/formbricks\n      NEXTAUTH_SECRET: replace-with-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: formbricks\n      POSTGRES_PASSWORD: postgres\n    restart: unless-stopped",
+  "free_tier_deploy": ["Supabase", "Railway"],
+  "railway_template_slug": "formbricks",
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

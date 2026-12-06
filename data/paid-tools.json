@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "google-analytics",
+    "name": "Google Analytics",
+    "category": "Analytics",
+    "typical_pain_point": "Heavy client scripts, cookie banner overhead, privacy compliance complexity, and opaque data sampling.",
+    "meta_description": "Lightweight, self-hosted open-source alternatives to Google Analytics ranked by RAM usage, Docker readiness, and active GitHub maintenance."
+  },
+  {
+    "slug": "firebase",
+    "name": "Firebase / Auth0",
+    "category": "Backend / Auth",
+    "typical_pain_point": "Unpredictable usage-based billing cliffs, vendor lock-in, and complex proprietary security rules.",
+    "meta_description": "Low-resource open-source alternatives to Firebase and Auth0 ranked by idle RAM footprint, Docker readiness, and active GitHub maintenance."
+  },
+  {
+    "slug": "datadog",
+    "name": "Datadog / UptimeRobot",
+    "category": "Monitoring",
+    "typical_pain_point": "Per-host and per-seat monitoring costs that scale faster than your infrastructure, plus rigid alert limits on free plans.",
+    "meta_description": "Lightweight self-hosted alternatives to Datadog and UptimeRobot ranked by idle RAM, Docker Compose support, and GitHub Health Score."
+  },
+  {
+    "slug": "pushover",
+    "name": "Pushover / Twilio Alerts",
+    "category": "Notifications",
+    "typical_pain_point": "Per-message fees, proprietary push relays, and rate limits for homelab and cron job alerting.",
+    "meta_description": "Minimalist open-source alternatives to Pushover and Twilio Alerts you can run under 64 MB RAM with Docker."
+  },
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "category": "Knowledge / Docs",
+    "typical_pain_point": "Slow cloud-only sync, proprietary block storage, and per-member pricing for personal wikis and team docs.",
+    "meta_description": "Fast, lightweight open-source alternatives to Notion ranked by RAM usage, license type, and active GitHub maintenance."
+  },
+  {
+    "slug": "airtable",
+    "name": "Airtable",
+    "category": "Spreadsheets / DB",
+    "typical_pain_point": "Strict row limits on free tiers, expensive per-seat upgrades, and cloud lock-in for structured operational data.",
+    "meta_description": "Self-hosted open-source alternatives to Airtable ranked by idle RAM footprint, Docker readiness, and GitHub Health Score."
+  },
+  {
+    "slug": "vercel",
+    "name": "Vercel / Heroku",
+    "category": "Self-Host PaaS",
+    "typical_pain_point": "Bandwidth overages, steep team-seat fees, and serverless timeout limits compared to owning a $5 VPS.",
+    "meta_description": "Open-source self-hosted PaaS alternatives to Vercel and Heroku ranked by RAM footprint, Docker support, and active maintenance."
+  },
+  {
+    "slug": "1password",
+    "name": "1Password / Bitwarden Cloud",
+    "category": "Security",
+    "typical_pain_point": "Recurring family or team subscription fees to store sensitive credentials on third-party servers.",
+    "meta_description": "Ultra-lightweight self-hosted password manager alternatives to 1Password and Bitwarden Cloud."
+  },
+  {
+    "slug": "typeform",
+    "name": "Typeform",
+    "category": "Forms",
+    "typical_pain_point": "Low monthly response caps and gated logic jumps behind costly monthly tiers.",
+    "meta_description": "Self-hosted open-source alternatives to Typeform ranked by idle RAM, Docker readiness, and license clarity."
+  },
+  {
+    "slug": "mailchimp",
+    "name": "Mailchimp / Resend",
+    "category": "Email / Newsletters",
+    "typical_pain_point": "Subscriber-count pricing that punishes growing newsletters and restricts automation workflows.",
+    "meta_description": "Lightweight open-source newsletter and transactional email alternatives to Mailchimp and Resend."
+  },
+  {
+    "slug": "calendly",
+    "name": "Calendly",
+    "category": "Scheduling",
+    "typical_pain_point": "Per-user fees for custom branding, round-robin routing, and multi-calendar sync.",
+    "meta_description": "Open-source self-hosted scheduling alternatives to Calendly ranked by RAM footprint, Docker support, and Health Score."
+  },
+  {
+    "slug": "linktree",
+    "name": "Linktree / Bitly",
+    "category": "Links",
+    "typical_pain_point": "Monthly subscriptions for custom short domains, link analytics, and QR code customization.",
+    "meta_description": "Tiny open-source link shorteners and link-in-bio alternatives to Linktree and Bitly under 128 MB RAM."
+  },
+  {
+    "slug": "dropbox",
+    "name": "Dropbox / Google Drive",
+    "category": "File Sharing",
+    "typical_pain_point": "Storage tier lock-in, sluggish desktop sync clients, and privacy concerns over cloud-hosted files.",
+    "meta_description": "Lightweight self-hosted file sharing alternatives to Dropbox and Google Drive ranked by idle RAM and Docker readiness."
+  },
+  {
+    "slug": "postman",
+    "name": "Postman",
+    "category": "API Client",
+    "typical_pain_point": "Mandatory cloud account sync, heavy Electron memory usage, and restricted local collection runs.",
+    "meta_description": "Fast, privacy-first open-source alternatives to Postman ranked by RAM usage, license, and active GitHub maintenance."
+  },
+  {
+    "slug": "jira",
+    "name": "Jira / Linear",
+    "category": "Project Tracking",
+    "typical_pain_point": "Bloated UIs, per-seat costs for small engineering teams, and slow cloud navigation.",
+    "meta_description": "Self-hosted open-source alternatives to Jira and Linear ranked by idle RAM usage, Docker Compose readiness, and Health Score."
+  }
+]

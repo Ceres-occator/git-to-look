@@ -1,0 +1,19 @@
+{
+  "slug": "yourls",
+  "name": "YOURLS",
+  "tagline": "Minimalist PHP URL shortener with plugin ecosystem and private or public short links.",
+  "repo": "YOURLS/YOURLS",
+  "website": "https://yourls.org",
+  "replaces": ["linktree"],
+  "category": "Links",
+  "license": "MIT",
+  "license_type": "permissive",
+  "min_ram_mb": 96,
+  "ram_notes": "Measured idle Apache/PHP + MariaDB light container.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  yourls:\n    image: yourls:latest\n    ports:\n      - \"8080:80\"\n    environment:\n      YOURLS_DB_HOST: db\n      YOURLS_DB_USER: yourls\n      YOURLS_DB_PASS: yourls\n      YOURLS_DB_NAME: yourls\n      YOURLS_USER: admin\n      YOURLS_PASS: change-me\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: mariadb:11\n    environment:\n      MYSQL_ROOT_PASSWORD: root\n      MYSQL_DATABASE: yourls\n      MYSQL_USER: yourls\n      MYSQL_PASSWORD: yourls\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway"],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

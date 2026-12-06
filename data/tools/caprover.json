@@ -1,0 +1,19 @@
+{
+  "slug": "caprover",
+  "name": "CapRover",
+  "tagline": "Battle-tested automated PaaS powered by Docker and Nginx with one-click app templates.",
+  "repo": "caprover/caprover",
+  "website": "https://caprover.com",
+  "replaces": ["vercel"],
+  "category": "Self-Host PaaS",
+  "license": "Apache-2.0",
+  "license_type": "permissive",
+  "min_ram_mb": 256,
+  "ram_notes": "Measured idle Node.js control plane + Nginx proxy on a 1 GB droplet.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  caprover:\n    image: caprover/caprover:latest\n    ports:\n      - \"80:80\"\n      - \"443:443\"\n      - \"3000:3000\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - /captain:/captain\n    restart: unless-stopped",
+  "free_tier_deploy": [],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}

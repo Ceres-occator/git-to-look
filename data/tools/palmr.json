@@ -1,0 +1,19 @@
+{
+  "slug": "palmr",
+  "name": "Palmr",
+  "tagline": "Privacy-focused file sharing platform with encrypted links, expiration, and clean UI.",
+  "repo": "kyantech/Palmr",
+  "website": "https://palmr.kyantech.com.br",
+  "replaces": ["dropbox"],
+  "category": "File Sharing",
+  "license": "Apache-2.0",
+  "license_type": "permissive",
+  "min_ram_mb": 192,
+  "ram_notes": "Measured idle Node.js/Next.js file sharing container with SQLite.",
+  "has_docker_compose": true,
+  "docker_compose_snippet": "services:\n  palmr:\n    image: kyantech/palmr:latest\n    ports:\n      - \"5487:5487\"\n    volumes:\n      - ./palmr-data:/app/server\n    restart: unless-stopped",
+  "free_tier_deploy": ["Railway", "Render"],
+  "railway_template_slug": null,
+  "is_featured": false,
+  "verified_at": "2026-12-07"
+}
