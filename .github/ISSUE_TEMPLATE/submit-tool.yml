@@ -1,0 +1,109 @@
+name: Submit an Open-Source Alternative
+description: Propose a lightweight, actively maintained open-source alternative for Git to Look.
+title: "[Tool Submission]: "
+labels: ["tool-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to **Git to Look**! Please provide verified idle RAM and license details so maintainers can review quickly.
+
+  - type: input
+    id: name
+    attributes:
+      label: Tool Name
+      placeholder: e.g. Umami
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub Repository (owner/repo)
+      placeholder: e.g. umami-software/umami
+    validations:
+      required: true
+
+  - type: input
+    id: website
+    attributes:
+      label: Project Website
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: input
+    id: tagline
+    attributes:
+      label: Short Tagline (10-200 chars)
+      placeholder: Simple, fast, privacy-focused web analytics alternative to Google Analytics.
+    validations:
+      required: true
+
+  - type: input
+    id: replaces
+    attributes:
+      label: Paid SaaS Replaced (comma-separated slugs)
+      placeholder: e.g. google-analytics, plausible
+    validations:
+      required: true
+
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: e.g. Analytics, Monitoring, Knowledge / Docs
+    validations:
+      required: true
+
+  - type: dropdown
+    id: license_type
+    attributes:
+      label: License Type
+      options:
+        - permissive (MIT / Apache-2.0 / BSD)
+        - copyleft (AGPL-3.0 / GPL-3.0)
+    validations:
+      required: true
+
+  - type: input
+    id: license
+    attributes:
+      label: Exact SPDX License Identifier
+      placeholder: e.g. MIT, Apache-2.0, AGPL-3.0
+    validations:
+      required: true
+
+  - type: input
+    id: min_ram_mb
+    attributes:
+      label: Verified Idle RAM (in MB)
+      placeholder: e.g. 64
+    validations:
+      required: true
+
+  - type: input
+    id: ram_notes
+    attributes:
+      label: RAM Measurement Notes
+      placeholder: e.g. Measured idle in Docker with SQLite backend.
+    validations:
+      required: true
+
+  - type: textarea
+    id: docker_compose_snippet
+    attributes:
+      label: Working docker-compose.yml Snippet (optional)
+      render: yaml
+      placeholder: |
+        services:
+          app:
+            image: example/app:latest
+            ports:
+              - "8080:8080"
+
+  - type: input
+    id: free_tier_deploy
+    attributes:
+      label: Verified $0 Free-Tier Hosting Compatibility (comma-separated)
+      placeholder: e.g. Cloudflare, Supabase, Railway, Render
