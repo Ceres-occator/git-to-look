@@ -9,7 +9,7 @@
   "license": "Apache-2.0",
   "license_type": "permissive",
   "min_ram_mb": 48,
-  "ram_notes": "Measured idle in single-container mode with embedded DuckDB/SQLite.",
+  "ram_notes": "Idle in single-container mode with embedded DuckDB/SQLite.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  medama:\n    image: ghcr.io/medama-io/medama:latest\n    ports:\n      - \"8080:8080\"\n    volumes:\n      - ./medama-data:/app/data\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

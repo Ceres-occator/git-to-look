@@ -12,7 +12,7 @@ export const SITE_CONFIG = {
   },
   polar: {
     featuredListingCheckoutUrl: "https://buy.polar.sh/polar_cl_Q9aYpDjDjEwG9JQSDlO6esmjwnduy0id0TO8z2IH5AB",
-    monthlySponsorCheckoutUrl: "https://buy.polar.sh/polar_cl_ncCk9rGVGzLmPxHBEtwJ3ZOoUlYOZyrKbHRpv3KvxvL",
+    monthlySponsorCheckoutUrl: "https://buy.polar.sh/polar_cl_Tj1P8mEWEGsxfC2CQwx32RykhYdRvshdbBheE1evJMn",
   },
 } as const;
 

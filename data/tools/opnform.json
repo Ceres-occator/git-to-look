@@ -9,7 +9,7 @@
   "license": "GPL-3.0",
   "license_type": "copyleft",
   "min_ram_mb": 512,
-  "ram_notes": "Measured idle for Laravel API + Nuxt frontend + PostgreSQL.",
+  "ram_notes": "Idle Laravel API + Nuxt frontend + PostgreSQL.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  opnform:\n    image: jhumanj/opnform:latest\n    ports:\n      - \"80:80\"\n    environment:\n      DB_CONNECTION: pgsql\n      DB_HOST: db\n      DB_DATABASE: opnform\n      DB_PASSWORD: secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: opnform\n      POSTGRES_PASSWORD: secret\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway"],

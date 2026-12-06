@@ -12,7 +12,7 @@
     "license": "GPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 32,
-    "ram_notes": "Measured idle Rust binary backed by embedded SQLite.",
+    "ram_notes": "Idle Rust binary backed by embedded SQLite.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  vaultwarden:\n    image: vaultwarden/server:latest\n    ports:\n      - \"8080:80\"\n    environment:\n      SIGNUPS_ALLOWED: \"false\"\n    volumes:\n      - ./vw-data:/data\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -91,7 +91,7 @@
     "license": "BSD-2-Clause",
     "license_type": "permissive",
     "min_ram_mb": 64,
-    "ram_notes": "Measured idle for apprise-api Docker container.",
+    "ram_notes": "Idle apprise-api Docker container.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  apprise:\n    image: caronc/apprise:latest\n    ports:\n      - \"8000:8000\"\n    volumes:\n      - ./apprise-config:/config\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -134,7 +134,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 256,
-    "ram_notes": "Measured idle with PostgreSQL backend in Docker.",
+    "ram_notes": "Idle with PostgreSQL backend in Docker.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  umami:\n    image: ghcr.io/umami-software/umami:postgresql-latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://umami:umami@db:5432/umami\n      APP_SECRET: replace-with-random-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: umami\n      POSTGRES_USER: umami\n      POSTGRES_PASSWORD: umami\n    volumes:\n      - umami-db:/var/lib/postgresql/data\n    restart: unless-stopped\nvolumes:\n  umami-db:",
     "free_tier_deploy": [
@@ -176,7 +176,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 48,
-    "ram_notes": "Measured idle Go binary with embedded SQLite storage.",
+    "ram_notes": "Idle Go binary with embedded SQLite storage.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  memos:\n    image: neosmemo/memos:stable\n    ports:\n      - \"5230:5230\"\n    volumes:\n      - ./memos-data:/var/opt/memos\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -217,7 +217,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 128,
-    "ram_notes": "Measured idle Go app (~30 MB) plus PostgreSQL (~90 MB).",
+    "ram_notes": "Idle Go app (~30 MB) plus PostgreSQL (~90 MB).",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  listmonk:\n    image: listmonk/listmonk:latest\n    ports:\n      - \"9000:9000\"\n    environment:\n      LISTMONK_app__address: 0.0.0.0:9000\n      LISTMONK_db__host: db\n      LISTMONK_db__user: listmonk\n      LISTMONK_db__password: listmonk\n      LISTMONK_db__database: listmonk\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_USER: listmonk\n      POSTGRES_PASSWORD: listmonk\n      POSTGRES_DB: listmonk\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -258,7 +258,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 512,
-    "ram_notes": "Measured idle Next.js server + PostgreSQL container.",
+    "ram_notes": "Idle Next.js server + PostgreSQL container.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  formbricks:\n    image: ghcr.io/formbricks/formbricks:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://postgres:postgres@db:5432/formbricks\n      NEXTAUTH_SECRET: replace-with-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: formbricks\n      POSTGRES_PASSWORD: postgres\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -299,7 +299,7 @@
     "license": "GPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 512,
-    "ram_notes": "Measured idle with MongoDB and Redis sidecars in Docker.",
+    "ram_notes": "Idle with MongoDB and Redis sidecars in Docker.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  heyform:\n    image: heyform/community-edition:latest\n    ports:\n      - \"8000:8000\"\n    environment:\n      MONGO_URI: mongodb://mongo:27017/heyform\n      REDIS_HOST: redis\n    depends_on:\n      - mongo\n      - redis\n    restart: unless-stopped\n  mongo:\n    image: mongo:7\n    restart: unless-stopped\n  redis:\n    image: redis:7-alpine\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -339,7 +339,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 96,
-    "ram_notes": "Measured idle with SQLite backend in RoadRunner/Swoole container.",
+    "ram_notes": "Idle with SQLite backend in RoadRunner/Swoole container.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  shlink:\n    image: shlinkio/shlink:stable\n    ports:\n      - \"8080:8080\"\n    environment:\n      DEFAULT_DOMAIN: localhost:8080\n      IS_HTTPS_ENABLED: \"false\"\n    volumes:\n      - ./shlink-data:/etc/shlink/data\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -380,7 +380,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 256,
-    "ram_notes": "Measured idle with SQLite metadata store in single-container mode.",
+    "ram_notes": "Idle with SQLite metadata store in single-container mode.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  nocodb:\n    image: nocodb/nocodb:latest\n    ports:\n      - \"8080:8080\"\n    volumes:\n      - ./nocodb-data:/usr/app/data\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -422,7 +422,7 @@
     "license": "GPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 512,
-    "ram_notes": "Measured idle for Laravel API + Nuxt frontend + PostgreSQL.",
+    "ram_notes": "Idle Laravel API + Nuxt frontend + PostgreSQL.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  opnform:\n    image: jhumanj/opnform:latest\n    ports:\n      - \"80:80\"\n    environment:\n      DB_CONNECTION: pgsql\n      DB_HOST: db\n      DB_DATABASE: opnform\n      DB_PASSWORD: secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: opnform\n      POSTGRES_PASSWORD: secret\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -462,7 +462,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 256,
-    "ram_notes": "Measured idle Next.js container + PostgreSQL database.",
+    "ram_notes": "Idle Next.js container + PostgreSQL database.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  rallly:\n    image: lukevella/rallly:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgres://postgres:postgres@db:5432/rallly\n      SECRET_PASSWORD: replace-with-32-char-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: rallly\n      POSTGRES_PASSWORD: postgres\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -503,7 +503,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 384,
-    "ram_notes": "Measured idle with PostgreSQL and Redis in Docker.",
+    "ram_notes": "Idle with PostgreSQL and Redis in Docker.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  plunk:\n    image: driaug/plunk:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://plunk:plunk@db:5432/plunk\n      REDIS_URL: redis://redis:6379\n    depends_on:\n      - db\n      - redis\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: plunk\n      POSTGRES_USER: plunk\n      POSTGRES_PASSWORD: plunk\n    restart: unless-stopped\n  redis:\n    image: redis:7-alpine\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -544,7 +544,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 32,
-    "ram_notes": "Measured idle Go container with SQLite database.",
+    "ram_notes": "Idle Go container with SQLite database.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  gotify:\n    image: gotify/server:latest\n    ports:\n      - \"8080:80\"\n    environment:\n      GOTIFY_DEFAULTUSER_PASS: change-me\n    volumes:\n      - ./gotify-data:/app/data\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -585,7 +585,7 @@
     "license": "Apache-2.0",
     "license_type": "permissive",
     "min_ram_mb": 256,
-    "ram_notes": "Measured idle Node.js control plane + Nginx proxy on a 1 GB droplet.",
+    "ram_notes": "Idle Node.js control plane + Nginx proxy on a 1 GB droplet.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  caprover:\n    image: caprover/caprover:latest\n    ports:\n      - \"80:80\"\n      - \"443:443\"\n      - \"3000:3000\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - /captain:/captain\n    restart: unless-stopped",
     "free_tier_deploy": [],
@@ -623,7 +623,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 32,
-    "ram_notes": "Measured idle for hub + single agent running on Go/PocketBase.",
+    "ram_notes": "Idle hub + single agent running on Go/PocketBase.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  beszel:\n    image: henrygd/beszel:latest\n    ports:\n      - \"8090:8090\"\n    volumes:\n      - ./beszel_data:/beszel_data\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -664,7 +664,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 160,
-    "ram_notes": "Measured idle with SQLite backend monitoring ~20 endpoints.",
+    "ram_notes": "Idle with SQLite backend monitoring ~20 endpoints.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  uptime-kuma:\n    image: louislam/uptime-kuma:1\n    ports:\n      - \"3001:3001\"\n    volumes:\n      - uptime-kuma-data:/app/data\n    restart: unless-stopped\nvolumes:\n  uptime-kuma-data:",
     "free_tier_deploy": [
@@ -705,7 +705,7 @@
     "license": "Apache-2.0",
     "license_type": "permissive",
     "min_ram_mb": 384,
-    "ram_notes": "Measured idle for SuperTokens Core + PostgreSQL in Docker.",
+    "ram_notes": "Idle SuperTokens Core + PostgreSQL in Docker.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  supertokens:\n    image: registry.supertokens.io/supertokens/supertokens-postgresql:latest\n    ports:\n      - \"3567:3567\"\n    environment:\n      POSTGRESQL_CONNECTION_URI: postgresql://supertokens:pass@db:5432/supertokens\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: supertokens\n      POSTGRES_USER: supertokens\n      POSTGRES_PASSWORD: pass\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -746,7 +746,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 48,
-    "ram_notes": "Measured idle single Go binary with embedded SQLite.",
+    "ram_notes": "Idle single Go binary with embedded SQLite.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  vikunja:\n    image: vikunja/vikunja:latest\n    ports:\n      - \"3456:3456\"\n    volumes:\n      - ./vikunja-files:/app/vikunja/files\n      - ./vikunja-db:/db\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -787,7 +787,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 96,
-    "ram_notes": "Measured idle Apache/PHP + MariaDB light container.",
+    "ram_notes": "Idle Apache/PHP + MariaDB light container.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  yourls:\n    image: yourls:latest\n    ports:\n      - \"8080:80\"\n    environment:\n      YOURLS_DB_HOST: db\n      YOURLS_DB_USER: yourls\n      YOURLS_DB_PASS: yourls\n      YOURLS_DB_NAME: yourls\n      YOURLS_USER: admin\n      YOURLS_PASS: change-me\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: mariadb:11\n    environment:\n      MYSQL_ROOT_PASSWORD: root\n      MYSQL_DATABASE: yourls\n      MYSQL_USER: yourls\n      MYSQL_PASSWORD: yourls\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -827,7 +827,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 192,
-    "ram_notes": "Measured idle Node.js container + PostgreSQL database.",
+    "ram_notes": "Idle Node.js container + PostgreSQL database.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  planka:\n    image: ghcr.io/plankanban/planka:latest\n    ports:\n      - \"1337:1337\"\n    environment:\n      BASE_URL: http://localhost:1337\n      DATABASE_URL: postgresql://postgres@db/planka\n      SECRET_KEY: replace-with-secret-key\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: planka\n      POSTGRES_HOST_AUTH_METHOD: trust\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -868,7 +868,7 @@
     "license": "Apache-2.0",
     "license_type": "permissive",
     "min_ram_mb": 384,
-    "ram_notes": "Measured idle with Traefik, Postgres, and Redis on a clean Ubuntu VPS.",
+    "ram_notes": "Idle with Traefik, Postgres, and Redis on a clean Ubuntu VPS.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  dokploy:\n    image: dokploy/dokploy:latest\n    ports:\n      - \"3000:3000\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - dokploy-data:/etc/dokploy\n    restart: unless-stopped\nvolumes:\n  dokploy-data:",
     "free_tier_deploy": [],
@@ -906,7 +906,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 768,
-    "ram_notes": "Measured idle for all-in-one container including Postgres, Redis, and Celery.",
+    "ram_notes": "Idle all-in-one container including Postgres, Redis, and Celery.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  baserow:\n    image: baserow/baserow:latest\n    ports:\n      - \"80:80\"\n    environment:\n      BASEROW_PUBLIC_URL: http://localhost\n    volumes:\n      - baserow_data:/baserow/data\n    restart: unless-stopped\nvolumes:\n  baserow_data:",
     "free_tier_deploy": [
@@ -946,7 +946,7 @@
     "license": "Apache-2.0",
     "license_type": "permissive",
     "min_ram_mb": 24,
-    "ram_notes": "Measured idle Go server with local cache SQLite file.",
+    "ram_notes": "Idle Go server with local cache SQLite file.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  ntfy:\n    image: binwiederhier/ntfy:latest\n    command: serve\n    ports:\n      - \"8080:80\"\n    volumes:\n      - ./ntfy-cache:/var/cache/ntfy\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -987,7 +987,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 96,
-    "ram_notes": "Measured idle Deno container indexing a ~200-page Markdown space.",
+    "ram_notes": "Idle Deno container indexing a ~200-page Markdown space.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  silverbullet:\n    image: zefhemel/silverbullet:latest\n    ports:\n      - \"3000:3000\"\n    volumes:\n      - ./space:/space\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1028,7 +1028,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 1024,
-    "ram_notes": "Measured idle for minimal API + Web + PostgreSQL + Redis stack.",
+    "ram_notes": "Idle minimal API + Web + PostgreSQL + Redis stack.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  plane-web:\n    image: makeplane/plane-frontend:stable\n    ports:\n      - \"3000:3000\"\n    restart: unless-stopped\n  plane-api:\n    image: makeplane/plane-backend:stable\n    environment:\n      DATABASE_URL: postgres://plane:plane@db:5432/plane\n      REDIS_URL: redis://redis:6379\n    depends_on:\n      - db\n      - redis\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: plane\n      POSTGRES_USER: plane\n      POSTGRES_PASSWORD: plane\n    restart: unless-stopped\n  redis:\n    image: redis:7-alpine\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1146,7 +1146,7 @@
     "license": "Apache-2.0",
     "license_type": "permissive",
     "min_ram_mb": 32,
-    "ram_notes": "Measured idle Go binary monitoring HTTP/DNS/TCP endpoints with SQLite.",
+    "ram_notes": "Idle Go binary monitoring HTTP/DNS/TCP endpoints with SQLite.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  gatus:\n    image: twinproduction/gatus:latest\n    ports:\n      - \"8080:8080\"\n    volumes:\n      - ./config:/config\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1187,7 +1187,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 256,
-    "ram_notes": "Measured idle for Hoppscotch All-in-One container with PostgreSQL.",
+    "ram_notes": "Idle Hoppscotch All-in-One container with PostgreSQL.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  hoppscotch:\n    image: hoppscotch/hoppscotch:latest\n    ports:\n      - \"3000:3000\"\n      - \"3170:3170\"\n    environment:\n      DATABASE_URL: postgresql://postgres:postgres@db:5432/hoppscotch\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: hoppscotch\n      POSTGRES_PASSWORD: postgres\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1228,7 +1228,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 512,
-    "ram_notes": "Measured idle for Teable app + PostgreSQL container.",
+    "ram_notes": "Idle Teable app + PostgreSQL container.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  teable:\n    image: ghcr.io/teableio/teable:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      PRISMA_DATABASE_URL: postgresql://teable:teable@db:5432/teable\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: teable\n      POSTGRES_USER: teable\n      POSTGRES_PASSWORD: teable\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1269,7 +1269,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 64,
-    "ram_notes": "Measured idle Go container connected to local/S3 storage.",
+    "ram_notes": "Idle Go container connected to local/S3 storage.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  filestash:\n    image: machines/filestash:latest\n    ports:\n      - \"8334:8334\"\n    volumes:\n      - ./filestash-state:/app/data/state\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1350,7 +1350,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 512,
-    "ram_notes": "Measured idle Next.js web container with external MySQL/Postgres + Redis.",
+    "ram_notes": "Idle Next.js web container with external MySQL/Postgres + Redis.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  dub:\n    image: ghcr.io/dubinc/dub:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: mysql://root:password@db:3306/dub\n      NEXTAUTH_SECRET: replace-with-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: mysql:8\n    environment:\n      MYSQL_ROOT_PASSWORD: password\n      MYSQL_DATABASE: dub\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1390,7 +1390,7 @@
     "license": "AGPL-3.0",
     "license_type": "copyleft",
     "min_ram_mb": 768,
-    "ram_notes": "Measured idle Next.js server + PostgreSQL container.",
+    "ram_notes": "Idle Next.js server + PostgreSQL container.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  calcom:\n    image: calcom/cal.com:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://cal:cal@db:5432/calendso\n      NEXTAUTH_SECRET: replace-with-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_USER: cal\n      POSTGRES_PASSWORD: cal\n      POSTGRES_DB: calendso\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1431,7 +1431,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 64,
-    "ram_notes": "Measured idle as a single Go binary backed by local SQLite.",
+    "ram_notes": "Idle as a single Go binary backed by local SQLite.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  fathom:\n    image: usefathom/fathom:latest\n    ports:\n      - \"8080:8080\"\n    environment:\n      FATHOM_GZIP: \"true\"\n      FATHOM_DATABASE_DRIVER: sqlite3\n      FATHOM_DATABASE_NAME: /app/data/fathom.db\n      FATHOM_SECRET: replace-with-random-secret\n    volumes:\n      - ./fathom-data:/app/data\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1472,7 +1472,7 @@
     "license": "Apache-2.0",
     "license_type": "permissive",
     "min_ram_mb": 48,
-    "ram_notes": "Measured idle in single-container mode with embedded DuckDB/SQLite.",
+    "ram_notes": "Idle in single-container mode with embedded DuckDB/SQLite.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  medama:\n    image: ghcr.io/medama-io/medama:latest\n    ports:\n      - \"8080:8080\"\n    volumes:\n      - ./medama-data:/app/data\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1513,7 +1513,7 @@
     "license": "Apache-2.0",
     "license_type": "permissive",
     "min_ram_mb": 192,
-    "ram_notes": "Measured idle Node.js/Next.js file sharing container with SQLite.",
+    "ram_notes": "Idle Node.js/Next.js file sharing container with SQLite.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  palmr:\n    image: kyantech/palmr:latest\n    ports:\n      - \"5487:5487\"\n    volumes:\n      - ./palmr-data:/app/server\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1554,7 +1554,7 @@
     "license": "Apache-2.0",
     "license_type": "permissive",
     "min_ram_mb": 24,
-    "ram_notes": "Measured idle Go binary serving a local directory with BoltDB.",
+    "ram_notes": "Idle Go binary serving a local directory with BoltDB.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  filebrowser:\n    image: filebrowser/filebrowser:latest\n    ports:\n      - \"8080:80\"\n    volumes:\n      - ./files:/srv\n      - ./filebrowser.db:/database/filebrowser.db\n    restart: unless-stopped",
     "free_tier_deploy": [
@@ -1596,7 +1596,7 @@
     "license": "MIT",
     "license_type": "permissive",
     "min_ram_mb": 48,
-    "ram_notes": "Measured idle as a single Go binary with embedded SQLite in WAL mode.",
+    "ram_notes": "Idle as a single Go binary with embedded SQLite in WAL mode.",
     "has_docker_compose": true,
     "docker_compose_snippet": "services:\n  pocketbase:\n    image: ghcr.io/muchobien/pocketbase:latest\n    ports:\n      - \"8090:8090\"\n    volumes:\n      - ./pb_data:/pb_data\n    restart: unless-stopped",
     "free_tier_deploy": [

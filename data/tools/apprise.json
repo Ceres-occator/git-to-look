@@ -9,7 +9,7 @@
   "license": "BSD-2-Clause",
   "license_type": "permissive",
   "min_ram_mb": 64,
-  "ram_notes": "Measured idle for apprise-api Docker container.",
+  "ram_notes": "Idle apprise-api Docker container.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  apprise:\n    image: caronc/apprise:latest\n    ports:\n      - \"8000:8000\"\n    volumes:\n      - ./apprise-config:/config\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

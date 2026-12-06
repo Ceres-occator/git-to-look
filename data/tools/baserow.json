@@ -9,7 +9,7 @@
   "license": "MIT",
   "license_type": "permissive",
   "min_ram_mb": 768,
-  "ram_notes": "Measured idle for all-in-one container including Postgres, Redis, and Celery.",
+  "ram_notes": "Idle all-in-one container including Postgres, Redis, and Celery.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  baserow:\n    image: baserow/baserow:latest\n    ports:\n      - \"80:80\"\n    environment:\n      BASEROW_PUBLIC_URL: http://localhost\n    volumes:\n      - baserow_data:/baserow/data\n    restart: unless-stopped\nvolumes:\n  baserow_data:",
   "free_tier_deploy": ["Railway"],

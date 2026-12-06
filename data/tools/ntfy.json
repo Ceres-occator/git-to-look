@@ -9,7 +9,7 @@
   "license": "Apache-2.0",
   "license_type": "permissive",
   "min_ram_mb": 24,
-  "ram_notes": "Measured idle Go server with local cache SQLite file.",
+  "ram_notes": "Idle Go server with local cache SQLite file.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  ntfy:\n    image: binwiederhier/ntfy:latest\n    command: serve\n    ports:\n      - \"8080:80\"\n    volumes:\n      - ./ntfy-cache:/var/cache/ntfy\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

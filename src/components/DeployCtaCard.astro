@@ -1,5 +1,6 @@
 ---
 import { SITE_CONFIG, getRailwayDeployUrl } from "../config/site";
+import { formatRam, getDropletTier } from "../lib/format";
 
 export interface Props {
   toolName: string;
@@ -12,54 +13,55 @@ const { toolName, minRamMb, railwayTemplateSlug, freeTierDeploy } = Astro.props;
 const railwayUrl = railwayTemplateSlug
   ? getRailwayDeployUrl(railwayTemplateSlug)
   : null;
-const showDigitalOcean = minRamMb <= 1024;
+const droplet = minRamMb <= 1024 ? getDropletTier(minRamMb) : null;
 ---
 
 <aside
-  class="rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900/50 p-5 flex flex-col justify-between gap-4"
+  class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900/50 p-5 flex flex-col gap-4"
 >
   <div>
-    <h3 class="text-sm font-semibold text-neutral-950 dark:text-neutral-50">
-      Quick Cloud & VPS Deploy
+    <h3 class="text-sm font-medium text-neutral-950 dark:text-neutral-50">
+      Run it hosted
     </h3>
     <p class="mt-1 text-xs text-neutral-600 dark:text-neutral-400 leading-relaxed">
-      {toolName} runs comfortably at <strong>{minRamMb} MB</strong> idle RAM.
+      {toolName} needs about <span class="font-mono text-neutral-900 dark:text-neutral-100">{formatRam(minRamMb)}</span> of RAM at idle (estimate).
       {freeTierDeploy.length > 0 && (
         <span>
-          {" "}Compatible free-tier hosts: {freeTierDeploy.join(", ")}.
+          {" "}Free tiers that can host it: {freeTierDeploy.join(", ")}.
         </span>
       )}
     </p>
+  </div>
 
-    <div class="mt-4 flex flex-col gap-2.5">
-      {
-        railwayUrl && (
+  {
+    (railwayUrl || droplet) && (
+      <div class="flex flex-col gap-2">
+        {railwayUrl && (
           <a
             href={railwayUrl}
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center justify-center rounded-md bg-neutral-950 dark:bg-neutral-100 px-3.5 py-2 text-xs font-medium text-white dark:text-neutral-950 hover:opacity-90 transition-opacity"
+            class="inline-flex h-9 items-center justify-center rounded-lg bg-neutral-950 dark:bg-neutral-100 px-4 text-xs font-medium text-white dark:text-neutral-950 hover:opacity-90 transition-opacity"
           >
-            1-Click Deploy on Railway →
+            Deploy on Railway
           </a>
-        )
-      }
-      {
-        showDigitalOcean && (
+        )}
+        {droplet && (
           <a
             href={SITE_CONFIG.affiliates.digitalOceanRefUrl}
             target="_blank"
             rel="noopener noreferrer"
-            class="inline-flex items-center justify-center rounded-md border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-950 px-3.5 py-2 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
+            class="inline-flex h-9 items-center justify-center rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-950 px-4 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
           >
-            Self-Host on a $4/mo DigitalOcean Droplet →
+            Self-host on a {droplet.price} DigitalOcean droplet
           </a>
-        )
-      }
-    </div>
-  </div>
+        )}
+      </div>
+    )
+  }
 
-  <p class="text-[11px] text-neutral-500 dark:text-neutral-400">
-    Affiliate links help keep Git to Look free &amp; ad-free.
+  <p class="text-xs text-neutral-500 dark:text-neutral-400">
+    {droplet && <span>The {droplet.price} droplet has {droplet.size} of RAM, room for the estimate plus the OS. </span>}
+    These are affiliate links, they help keep Git to Look free.
   </p>
 </aside>

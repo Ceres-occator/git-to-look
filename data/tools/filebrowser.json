@@ -9,7 +9,7 @@
   "license": "Apache-2.0",
   "license_type": "permissive",
   "min_ram_mb": 24,
-  "ram_notes": "Measured idle Go binary serving a local directory with BoltDB.",
+  "ram_notes": "Idle Go binary serving a local directory with BoltDB.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  filebrowser:\n    image: filebrowser/filebrowser:latest\n    ports:\n      - \"8080:80\"\n    volumes:\n      - ./files:/srv\n      - ./filebrowser.db:/database/filebrowser.db\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

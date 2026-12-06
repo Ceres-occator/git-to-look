@@ -9,7 +9,7 @@
   "license": "MIT",
   "license_type": "permissive",
   "min_ram_mb": 160,
-  "ram_notes": "Measured idle with SQLite backend monitoring ~20 endpoints.",
+  "ram_notes": "Idle with SQLite backend monitoring ~20 endpoints.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  uptime-kuma:\n    image: louislam/uptime-kuma:1\n    ports:\n      - \"3001:3001\"\n    volumes:\n      - uptime-kuma-data:/app/data\n    restart: unless-stopped\nvolumes:\n  uptime-kuma-data:",
   "free_tier_deploy": ["Railway", "Render"],

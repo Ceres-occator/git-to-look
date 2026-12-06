@@ -9,7 +9,7 @@
   "license": "AGPL-3.0",
   "license_type": "copyleft",
   "min_ram_mb": 256,
-  "ram_notes": "Measured idle with SQLite metadata store in single-container mode.",
+  "ram_notes": "Idle with SQLite metadata store in single-container mode.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  nocodb:\n    image: nocodb/nocodb:latest\n    ports:\n      - \"8080:8080\"\n    volumes:\n      - ./nocodb-data:/usr/app/data\n    restart: unless-stopped",
   "free_tier_deploy": ["Supabase", "Railway", "Render"],

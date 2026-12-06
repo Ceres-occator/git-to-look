@@ -9,7 +9,7 @@
   "license": "MIT",
   "license_type": "permissive",
   "min_ram_mb": 96,
-  "ram_notes": "Measured idle with SQLite backend in RoadRunner/Swoole container.",
+  "ram_notes": "Idle with SQLite backend in RoadRunner/Swoole container.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  shlink:\n    image: shlinkio/shlink:stable\n    ports:\n      - \"8080:8080\"\n    environment:\n      DEFAULT_DOMAIN: localhost:8080\n      IS_HTTPS_ENABLED: \"false\"\n    volumes:\n      - ./shlink-data:/etc/shlink/data\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

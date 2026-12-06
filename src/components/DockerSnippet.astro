@@ -8,23 +8,26 @@ const { snippet, toolName } = Astro.props;
 ---
 
 <div
-  class="rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-950 text-neutral-100 overflow-hidden"
+  class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-950 text-neutral-100 overflow-hidden"
 >
   <div
-    class="flex items-center justify-between px-4 py-2.5 border-b border-neutral-800 bg-neutral-900/70"
+    class="flex items-center justify-between gap-4 pl-4 pr-2 h-11 border-b border-neutral-800 bg-neutral-900"
   >
-    <span class="text-xs font-mono text-neutral-300">
-      docker-compose.yml — {toolName}
+    <span class="min-w-0 truncate text-xs font-mono text-neutral-300">
+      <span class="text-prompt-dark" aria-hidden="true">&gt;_</span>
+      docker-compose.yml
+      <span class="text-neutral-400"> · {toolName}</span>
     </span>
     <button
       type="button"
       data-copy-snippet={snippet}
-      class="copy-docker-btn inline-flex items-center gap-1.5 rounded border border-neutral-700 bg-neutral-800 px-2.5 py-1 text-xs font-medium text-neutral-200 hover:bg-neutral-700 transition-colors cursor-pointer"
+      aria-live="polite"
+      class="copy-docker-btn inline-flex h-7 shrink-0 items-center rounded-md border border-neutral-700 bg-neutral-800 px-2.5 text-xs font-medium text-neutral-100 hover:bg-neutral-700 transition-colors cursor-pointer"
     >
-      Copy YAML
+      Copy
     </button>
   </div>
-  <pre class="p-4 text-xs leading-relaxed overflow-x-auto font-mono"><code>{snippet}</code></pre>
+  <pre class="p-4 text-xs leading-relaxed overflow-x-auto font-mono selection:bg-emerald-400/30"><code>{snippet}</code></pre>
 </div>
 
 <script is:inline>
@@ -37,13 +40,12 @@ const { snippet, toolName } = Astro.props;
         const text = btn.getAttribute("data-copy-snippet") || "";
         try {
           await navigator.clipboard.writeText(text);
-          const prev = btn.textContent;
-          btn.textContent = "Copied!";
+          btn.textContent = "Copied";
           setTimeout(() => {
-            btn.textContent = prev || "Copy YAML";
+            btn.textContent = "Copy";
           }, 1800);
         } catch {
-          btn.textContent = "Copy failed";
+          btn.textContent = "Copy failed, select the text instead";
         }
       });
     });

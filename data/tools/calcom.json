@@ -9,7 +9,7 @@
   "license": "AGPL-3.0",
   "license_type": "copyleft",
   "min_ram_mb": 768,
-  "ram_notes": "Measured idle Next.js server + PostgreSQL container.",
+  "ram_notes": "Idle Next.js server + PostgreSQL container.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  calcom:\n    image: calcom/cal.com:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://cal:cal@db:5432/calendso\n      NEXTAUTH_SECRET: replace-with-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_USER: cal\n      POSTGRES_PASSWORD: cal\n      POSTGRES_DB: calendso\n    restart: unless-stopped",
   "free_tier_deploy": ["Supabase", "Railway"],

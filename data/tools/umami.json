@@ -9,7 +9,7 @@
   "license": "MIT",
   "license_type": "permissive",
   "min_ram_mb": 256,
-  "ram_notes": "Measured idle with PostgreSQL backend in Docker.",
+  "ram_notes": "Idle with PostgreSQL backend in Docker.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  umami:\n    image: ghcr.io/umami-software/umami:postgresql-latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://umami:umami@db:5432/umami\n      APP_SECRET: replace-with-random-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: umami\n      POSTGRES_USER: umami\n      POSTGRES_PASSWORD: umami\n    volumes:\n      - umami-db:/var/lib/postgresql/data\n    restart: unless-stopped\nvolumes:\n  umami-db:",
   "free_tier_deploy": ["Supabase", "Railway", "Render"],

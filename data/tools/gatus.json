@@ -9,7 +9,7 @@
   "license": "Apache-2.0",
   "license_type": "permissive",
   "min_ram_mb": 32,
-  "ram_notes": "Measured idle Go binary monitoring HTTP/DNS/TCP endpoints with SQLite.",
+  "ram_notes": "Idle Go binary monitoring HTTP/DNS/TCP endpoints with SQLite.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  gatus:\n    image: twinproduction/gatus:latest\n    ports:\n      - \"8080:8080\"\n    volumes:\n      - ./config:/config\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

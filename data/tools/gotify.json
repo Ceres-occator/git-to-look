@@ -9,7 +9,7 @@
   "license": "MIT",
   "license_type": "permissive",
   "min_ram_mb": 32,
-  "ram_notes": "Measured idle Go container with SQLite database.",
+  "ram_notes": "Idle Go container with SQLite database.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  gotify:\n    image: gotify/server:latest\n    ports:\n      - \"8080:80\"\n    environment:\n      GOTIFY_DEFAULTUSER_PASS: change-me\n    volumes:\n      - ./gotify-data:/app/data\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

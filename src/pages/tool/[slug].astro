@@ -11,7 +11,6 @@ import {
   formatDaysAgo,
   formatRam,
   formatStars,
-  getLicenseBadgeClasses,
 } from "../../lib/format";
 import type { CatalogTool } from "../../types/catalog";
 
@@ -30,57 +29,78 @@ export interface Props {
 const { tool } = Astro.props;
 const paidToolMap = getPaidToolMap();
 const repoUrl = `https://github.com/${tool.repo}`;
-const licenseClasses = getLicenseBadgeClasses(tool.license_type);
+const comparedPaid = tool.replaces
+  .map((s) => paidToolMap[s])
+  .filter((p) => p !== undefined);
+const otherReplaces = tool.replaces.filter((s) => !paidToolMap[s]);
+
+const stats = [
+  { label: "Est. idle RAM", value: formatRam(tool.min_ram_mb) },
+  { label: "Stars", value: formatStars(tool.auto_synced.stars) },
+  {
+    label: "Last commit",
+    value: formatDaysAgo(tool.auto_synced.last_commit_days_ago),
+  },
+  {
+    label: "Latest release",
+    value: tool.auto_synced.latest_release_tag ?? "Rolling",
+  },
+  {
+    label: "License",
+    value: tool.license,
+    note: tool.license_type,
+  },
+];
 ---
 
 <BaseLayout
   title={`${tool.name} — Lightweight Open-Source Alternative`}
-  description={`${tool.tagline} Runs in ${formatRam(tool.min_ram_mb)} idle RAM (${tool.license}). Health Score: ${tool.auto_synced.health_score}/100.`}
+  description={`${tool.tagline} Needs about ${formatRam(tool.min_ram_mb)} of RAM at idle (estimate), ${tool.license} license, Health Score ${tool.auto_synced.health_score}/100.`}
   canonicalPath={`/tool/${tool.slug}`}
 >
-  <article class="mx-auto max-w-5xl px-4 sm:px-6 pt-10 pb-12 space-y-8">
-    <nav class="text-xs text-neutral-500 dark:text-neutral-400">
+  <article class="mx-auto max-w-6xl px-4 sm:px-6 pt-10 pb-12">
+    <nav class="text-xs text-neutral-500 dark:text-neutral-400" aria-label="Breadcrumb">
       <a href="/" class="hover:underline">Directory</a>
-      <span class="mx-1.5">/</span>
+      <span class="mx-2" aria-hidden="true">/</span>
       <span>{tool.category}</span>
-      <span class="mx-1.5">/</span>
+      <span class="mx-2" aria-hidden="true">/</span>
       <span class="text-neutral-900 dark:text-neutral-100">{tool.name}</span>
     </nav>
 
-    <header class="flex flex-col sm:flex-row sm:items-start justify-between gap-5">
+    <header class="mt-6 flex flex-col sm:flex-row sm:items-start justify-between gap-6">
       <div class="max-w-2xl">
-        <div class="flex items-center gap-2.5 flex-wrap">
-          <h1 class="text-3xl font-bold tracking-tight text-neutral-950 dark:text-neutral-50">
+        <div class="flex items-center gap-3 flex-wrap">
+          <h1 class="text-4xl font-medium tracking-tight text-neutral-950 dark:text-neutral-50">
             {tool.name}
           </h1>
           {tool.is_featured && (
-            <span class="rounded border border-neutral-300 dark:border-neutral-700 bg-neutral-100 dark:bg-neutral-900 px-2 py-0.5 text-[11px] font-medium uppercase tracking-wider">
+            <span class="rounded-md border border-neutral-300 dark:border-neutral-700 px-2 py-0.5 text-xs text-neutral-700 dark:text-neutral-300">
               Featured
             </span>
           )}
         </div>
-        <p class="mt-1 font-mono text-xs text-neutral-500 dark:text-neutral-400">
-          {tool.repo} · Verified {tool.verified_at}
+        <p class="mt-2 font-mono text-xs text-neutral-500 dark:text-neutral-400">
+          {tool.repo} · reviewed {tool.verified_at}
         </p>
-        <p class="mt-3 text-base text-neutral-700 dark:text-neutral-300 leading-relaxed">
+        <p class="mt-4 text-base text-neutral-700 dark:text-neutral-300 leading-relaxed">
           {tool.tagline}
         </p>
       </div>
 
-      <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+      <div class="flex flex-wrap items-center gap-2 shrink-0">
         <a
           href={repoUrl}
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center rounded-md bg-neutral-950 dark:bg-neutral-100 px-4 py-2 text-xs font-medium text-white dark:text-neutral-950 hover:opacity-90 transition-opacity"
+          class="inline-flex h-9 items-center rounded-lg bg-neutral-950 dark:bg-neutral-100 px-4 text-xs font-medium text-white dark:text-neutral-950 hover:opacity-90 transition-opacity"
         >
-          View on GitHub →
+          View on GitHub
         </a>
         <a
           href={tool.website}
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center rounded-md border border-neutral-300 dark:border-neutral-700 px-4 py-2 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
+          class="inline-flex h-9 items-center rounded-lg border border-neutral-300 dark:border-neutral-700 px-4 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
         >
           Website
         </a>
@@ -88,67 +108,38 @@ const licenseClasses = getLicenseBadgeClasses(tool.license_type);
     </header>
 
     <section
-      class="grid grid-cols-2 sm:grid-cols-5 gap-3 rounded-lg border border-neutral-200 dark:border-neutral-800 p-4 bg-neutral-50/60 dark:bg-neutral-900/40"
+      class="mt-8 rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/60 dark:bg-neutral-900/40"
+      aria-label="Key facts"
     >
-      <div>
-        <p class="text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
-          Verified RAM
-        </p>
-        <p class="mt-1 font-mono text-sm font-semibold text-neutral-950 dark:text-neutral-50">
-          {formatRam(tool.min_ram_mb)}
-        </p>
-      </div>
-      <div>
-        <p class="text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
-          Stars
-        </p>
-        <p class="mt-1 font-mono text-sm font-semibold text-neutral-950 dark:text-neutral-50">
-          ★ {formatStars(tool.auto_synced.stars)}
-        </p>
-      </div>
-      <div>
-        <p class="text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
-          Last Commit
-        </p>
-        <p class="mt-1 font-mono text-sm font-semibold text-neutral-950 dark:text-neutral-50">
-          {formatDaysAgo(tool.auto_synced.last_commit_days_ago)}
-        </p>
-      </div>
-      <div>
-        <p class="text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
-          Latest Release
-        </p>
-        <p class="mt-1 font-mono text-sm font-semibold text-neutral-950 dark:text-neutral-50 truncate">
-          {tool.auto_synced.latest_release_tag ?? "Rolling"}
-        </p>
-      </div>
-      <div>
-        <p class="text-[11px] uppercase tracking-wider text-neutral-500 dark:text-neutral-400">
-          License
-        </p>
-        <p class="mt-1">
-          <span
-            class={`inline-flex items-center rounded border px-2 py-0.5 text-xs font-medium ${licenseClasses}`}
-          >
-            {tool.license} ({tool.license_type})
-          </span>
-        </p>
-      </div>
+      <dl class="grid grid-cols-2 sm:grid-cols-5 gap-x-4 gap-y-5 p-5">
+        {
+          stats.map((s) => (
+            <div class="min-w-0">
+              <dt class="text-xs text-neutral-500 dark:text-neutral-400">{s.label}</dt>
+              <dd class="mt-1 truncate font-mono text-sm font-medium text-neutral-950 dark:text-neutral-50">
+                {s.value}
+                {s.note && (
+                  <span class="font-sans font-normal text-neutral-500 dark:text-neutral-400">
+                    {" "}· {s.note}
+                  </span>
+                )}
+              </dd>
+            </div>
+          ))
+        }
+      </dl>
+      <p class="border-t border-neutral-200 dark:border-neutral-800 px-5 py-3 text-xs text-neutral-600 dark:text-neutral-400">
+        <span class="text-neutral-900 dark:text-neutral-100">What the RAM estimate covers:</span>{" "}
+        {tool.ram_notes}
+      </p>
     </section>
 
-    <section class="rounded-lg border border-neutral-200 dark:border-neutral-800 p-4 text-xs text-neutral-600 dark:text-neutral-400">
-      <strong class="text-neutral-900 dark:text-neutral-100">RAM Measurement Note:</strong>{" "}
-      {tool.ram_notes}
-    </section>
-
-    <HealthBreakdown metrics={tool.auto_synced} />
-
-    <section class="space-y-4">
-      <h2 class="text-base font-semibold text-neutral-950 dark:text-neutral-50">
-        Quick Deploy
+    <section class="mt-12" aria-labelledby="deploy-heading">
+      <h2 id="deploy-heading" class="text-xl font-medium text-neutral-950 dark:text-neutral-50">
+        Quick deploy
       </h2>
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 items-start">
-        <div class="lg:col-span-2">
+      <div class="mt-4 grid grid-cols-1 lg:grid-cols-3 gap-4 items-start">
+        <div class="lg:col-span-2 min-w-0">
           {
             tool.has_docker_compose && tool.docker_compose_snippet ? (
               <DockerSnippet
@@ -156,8 +147,8 @@ const licenseClasses = getLicenseBadgeClasses(tool.license_type);
                 toolName={tool.name}
               />
             ) : (
-              <div class="rounded-lg border border-neutral-200 dark:border-neutral-800 p-5 text-sm text-neutral-600 dark:text-neutral-400">
-                {tool.name} is designed to run directly as a local desktop binary or CLI tool without Docker Compose. Visit the{" "}
+              <div class="rounded-xl border border-neutral-200 dark:border-neutral-800 p-5 text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
+                {tool.name} runs as a desktop app or CLI, so there is no docker-compose file. See the{" "}
                 <a
                   href={repoUrl}
                   target="_blank"
@@ -166,7 +157,7 @@ const licenseClasses = getLicenseBadgeClasses(tool.license_type);
                 >
                   GitHub repository
                 </a>{" "}
-                for installation instructions.
+                for install steps.
               </div>
             )
           }
@@ -181,27 +172,31 @@ const licenseClasses = getLicenseBadgeClasses(tool.license_type);
       </div>
     </section>
 
-    <section class="pt-4 border-t border-neutral-200 dark:border-neutral-800">
-      <h2 class="text-sm font-semibold text-neutral-950 dark:text-neutral-50">
-        Replaces Paid SaaS
+    <div class="mt-12">
+      <HealthBreakdown metrics={tool.auto_synced} />
+    </div>
+
+    <section class="mt-12 pt-8 border-t border-neutral-200 dark:border-neutral-800">
+      <h2 class="text-base font-medium text-neutral-950 dark:text-neutral-50">
+        Replaces
       </h2>
-      <div class="mt-3 flex flex-wrap gap-2">
+      <div class="mt-3 flex flex-wrap items-center gap-2">
         {
-          tool.replaces.map((paidSlug) => {
-            const paid = paidToolMap[paidSlug];
-            return paid ? (
-              <a
-                href={`/alternatives/${paid.slug}`}
-                class="inline-flex items-center rounded-md border border-neutral-200 dark:border-neutral-800 px-3 py-1.5 text-xs font-medium text-neutral-800 dark:text-neutral-200 hover:border-neutral-400 dark:hover:border-neutral-600 transition-colors"
-              >
-                Compare {paid.name} alternatives →
-              </a>
-            ) : (
-              <span class="inline-flex items-center rounded-md border border-neutral-200 dark:border-neutral-800 px-3 py-1.5 text-xs text-neutral-500">
-                {paidSlug}
-              </span>
-            );
-          })
+          comparedPaid.map((paid) => (
+            <a
+              href={`/alternatives/${paid.slug}`}
+              class="inline-flex h-8 items-center rounded-lg border border-neutral-200 dark:border-neutral-800 px-3 text-xs font-medium text-neutral-800 dark:text-neutral-200 hover:border-neutral-400 dark:hover:border-neutral-600 transition-colors"
+            >
+              Compare {paid.name} alternatives
+            </a>
+          ))
+        }
+        {
+          otherReplaces.length > 0 && (
+            <p class="text-xs text-neutral-500 dark:text-neutral-400">
+              Also replaces {otherReplaces.join(", ")}
+            </p>
+          )
         }
       </div>
     </section>

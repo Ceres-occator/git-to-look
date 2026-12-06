@@ -3,7 +3,7 @@ import type { AutoSyncedMetrics } from "../types/catalog";
 import { computeHealthMetrics } from "../lib/health";
 import {
   formatDaysAgo,
-  getHealthBadgeClasses,
+  getHealthDotClass,
   getHealthStatusLabel,
 } from "../lib/format";
 
@@ -21,78 +21,78 @@ const { breakdown } = computeHealthMetrics({
   stars: metrics.stars,
 });
 
-const badgeClasses = getHealthBadgeClasses(metrics.health_status);
-
 const rows = [
   {
-    label: "Commit Recency",
+    label: "Commit recency",
     weight: "40%",
     score: breakdown.commit_score,
     detail: `Last commit ${formatDaysAgo(metrics.last_commit_days_ago)}`,
   },
   {
-    label: "Release Cadence",
+    label: "Release cadence",
     weight: "25%",
     score: breakdown.release_score,
     detail: metrics.latest_release_tag
-      ? `${metrics.latest_release_tag} (${formatDaysAgo(metrics.latest_release_days_ago)})`
-      : "Rolling / no tagged release",
+      ? `${metrics.latest_release_tag}, ${formatDaysAgo(metrics.latest_release_days_ago)}`
+      : "Rolling, no tagged release",
   },
   {
-    label: "90-Day Issue Resolution",
+    label: "Issue resolution, 90 days",
     weight: "20%",
     score: breakdown.issue_score,
-    detail: `${metrics.closed_issues_90d} closed / ${metrics.opened_issues_90d} opened`,
+    detail: `${metrics.closed_issues_90d} closed, ${metrics.opened_issues_90d} still open`,
   },
   {
-    label: "Community Traction",
+    label: "Community traction",
     weight: "15%",
     score: breakdown.traction_score,
-    detail: `${metrics.stars.toLocaleString()} GitHub stars`,
+    detail: `${metrics.stars.toLocaleString("en-US")} GitHub stars`,
   },
 ];
 ---
 
 <section
-  class="rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 p-5 sm:p-6"
+  class="rounded-xl border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 p-5 sm:p-6"
+  aria-labelledby="health-heading"
 >
-  <div class="flex flex-wrap items-center justify-between gap-3">
+  <div class="flex flex-wrap items-start justify-between gap-4">
     <div>
-      <h2 class="text-base font-semibold text-neutral-950 dark:text-neutral-50">
-        Anti-Abandonware Health Score
+      <h2 id="health-heading" class="text-xl font-medium text-neutral-950 dark:text-neutral-50">
+        Health Score
       </h2>
       <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-        Deterministic liveliness score computed daily from GitHub metadata.{" "}
+        Computed daily from GitHub activity.{" "}
         <a href="/about" class="underline hover:text-neutral-900 dark:hover:text-neutral-100">
-          See formula
+          How it's scored
         </a>
       </p>
     </div>
 
-    <div
-      class={`inline-flex items-center gap-2 rounded-full border px-3 py-1 text-sm font-semibold ${badgeClasses}`}
-    >
-      <span class="font-mono">{metrics.health_score}/100</span>
+    <p class="inline-flex items-center gap-2 text-sm text-neutral-600 dark:text-neutral-400">
+      <span
+        class={`h-2.5 w-2.5 rounded-full ${getHealthDotClass(metrics.health_status)}`}
+        aria-hidden="true"
+      />
+      <span class="font-mono"><span class="text-2xl font-medium text-neutral-950 dark:text-neutral-50">{metrics.health_score}</span><span class="text-neutral-500 dark:text-neutral-400">/100</span></span>
       <span>{getHealthStatusLabel(metrics.health_status)}</span>
-    </div>
+    </p>
   </div>
 
-  <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+  <dl class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-6">
     {
       rows.map((row) => (
-        <div class="rounded-md border border-neutral-200 dark:border-neutral-800 p-3.5">
-          <div class="flex items-center justify-between text-xs">
-            <span class="font-medium text-neutral-900 dark:text-neutral-100">
+        <div>
+          <div class="flex items-baseline justify-between gap-4 text-xs">
+            <dt class="text-neutral-900 dark:text-neutral-100">
               {row.label}{" "}
-              <span class="text-neutral-400 dark:text-neutral-500">
-                ({row.weight})
-              </span>
-            </span>
-            <span class="font-mono font-semibold text-neutral-900 dark:text-neutral-100">
-              {row.score}/100
-            </span>
+              <span class="text-neutral-500 dark:text-neutral-400">{row.weight}</span>
+            </dt>
+            <dd class="font-mono text-neutral-900 dark:text-neutral-100">{row.score}<span class="text-neutral-500 dark:text-neutral-400">/100</span></dd>
           </div>
-          <div class="mt-2 h-1.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900 overflow-hidden">
+          <div
+            class="mt-2 h-1.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-800 overflow-hidden"
+            aria-hidden="true"
+          >
             <div
               class="h-full rounded-full bg-neutral-900 dark:bg-neutral-100"
               style={`width: ${row.score}%`}
@@ -104,5 +104,5 @@ const rows = [
         </div>
       ))
     }
-  </div>
+  </dl>
 </section>

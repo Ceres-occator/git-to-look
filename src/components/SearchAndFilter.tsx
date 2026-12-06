@@ -1,12 +1,19 @@
+import { Fragment } from "preact";
 import { useEffect, useMemo, useState } from "preact/hooks";
 import MiniSearch from "minisearch";
 import type { CatalogTool } from "../types/catalog";
-import {
-  formatRam,
-  formatStars,
-  getHealthBadgeClasses,
-  getLicenseBadgeClasses,
-} from "../lib/format";
+import ToolCard from "./ToolCard";
+import SponsorSlot from "./SponsorSlot";
+
+/** The sponsor slot sits after this many results, so tools come first. */
+const SPONSOR_AFTER = 3;
+
+const chipBase =
+  "h-7 rounded-md border px-2.5 text-xs transition-colors cursor-pointer";
+const chipOn =
+  "border-neutral-900 bg-neutral-900 text-white dark:border-neutral-100 dark:bg-neutral-100 dark:text-neutral-950";
+const chipOff =
+  "border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 text-neutral-700 dark:text-neutral-300 hover:border-neutral-400 dark:hover:border-neutral-600";
 
 export interface SearchAndFilterProps {
   tools: CatalogTool[];
@@ -253,12 +260,12 @@ export default function SearchAndFilter({
             type="search"
             value={query}
             onInput={(e) => setQuery((e.target as HTMLInputElement).value)}
-            placeholder="Search tools, SaaS to replace (e.g., Notion, Google Analytics), or license..."
-            class="w-full rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-950 px-4 py-2.5 text-sm text-neutral-950 dark:text-neutral-50 placeholder:text-neutral-400 dark:placeholder:text-neutral-500 focus:border-neutral-900 dark:focus:border-neutral-200 focus:outline-none"
+            placeholder="Search tools or the SaaS they replace"
+            class="h-11 w-full rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-950 pl-4 pr-20 text-sm text-neutral-950 dark:text-neutral-50 placeholder:text-neutral-500 dark:placeholder:text-neutral-400 focus:border-neutral-900 dark:focus:border-neutral-200 focus:outline-none"
           />
           {indexLoading && (
-            <span class="absolute right-3 top-1/2 -translate-y-1/2 text-[11px] font-mono text-neutral-400">
-              indexing...
+            <span class="absolute right-4 top-1/2 -translate-y-1/2 text-xs font-mono text-neutral-500 dark:text-neutral-400">
+              Loading
             </span>
           )}
         </div>
@@ -267,11 +274,12 @@ export default function SearchAndFilter({
           <button
             type="button"
             onClick={() => setMobileFiltersOpen((v) => !v)}
-            class="sm:hidden inline-flex items-center gap-2 rounded-lg border border-neutral-300 dark:border-neutral-700 px-3.5 py-2.5 text-xs font-medium text-neutral-800 dark:text-neutral-200"
+            aria-expanded={mobileFiltersOpen}
+            class="sm:hidden inline-flex h-11 items-center gap-2 rounded-lg border border-neutral-300 dark:border-neutral-700 px-4 text-xs font-medium text-neutral-800 dark:text-neutral-200"
           >
             Filters
             {activeFilterCount > 0 && (
-              <span class="rounded-full bg-neutral-900 dark:bg-neutral-100 px-1.5 py-0.5 text-[10px] text-white dark:text-neutral-950">
+              <span class="font-mono text-neutral-500 dark:text-neutral-400">
                 {activeFilterCount}
               </span>
             )}
@@ -286,12 +294,12 @@ export default function SearchAndFilter({
             onChange={(e) =>
               setSortBy((e.target as HTMLSelectElement).value as SortOption)
             }
-            class="rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-950 px-3 py-2.5 text-xs font-medium text-neutral-900 dark:text-neutral-100 focus:outline-none cursor-pointer"
+            class="h-11 rounded-lg border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-950 px-3 text-xs font-medium text-neutral-900 dark:text-neutral-100 cursor-pointer"
           >
-            <option value="health">Sort: Health Score</option>
-            <option value="ram">Sort: Lowest RAM</option>
-            <option value="stars">Sort: Most Stars</option>
-            <option value="updated">Sort: Recently Updated</option>
+            <option value="health">Sort by health</option>
+            <option value="ram">Sort by lowest RAM</option>
+            <option value="stars">Sort by stars</option>
+            <option value="updated">Sort by last commit</option>
           </select>
         </div>
       </div>
@@ -299,22 +307,25 @@ export default function SearchAndFilter({
       <div
         class={`${
           mobileFiltersOpen ? "block" : "hidden"
-        } sm:block rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-50/70 dark:bg-neutral-900/40 p-4 space-y-4`}
+        } sm:block rounded-xl border border-neutral-200 dark:border-neutral-800 bg-neutral-50/70 dark:bg-neutral-900/40 p-4 space-y-4`}
       >
-        <div class="flex flex-wrap items-center gap-4">
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span class="text-xs font-medium text-neutral-500 dark:text-neutral-400 mr-1">
-              Max RAM:
+        <div class="flex flex-wrap items-center gap-x-8 gap-y-4">
+          <div
+            class="flex flex-wrap items-center gap-2"
+            role="group"
+            aria-label="Maximum estimated idle RAM"
+          >
+            <span class="w-16 sm:w-auto text-xs text-neutral-500 dark:text-neutral-400">
+              Max RAM
             </span>
             {RAM_OPTIONS.map((opt) => (
               <button
                 key={opt.value}
                 type="button"
+                aria-pressed={ramFilter === opt.value}
                 onClick={() => setRamFilter(opt.value)}
-                class={`rounded-md border px-2.5 py-1 text-xs font-mono transition-colors cursor-pointer ${
-                  ramFilter === opt.value
-                    ? "border-neutral-900 bg-neutral-900 text-white dark:border-neutral-100 dark:bg-neutral-100 dark:text-neutral-950"
-                    : "border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 text-neutral-700 dark:text-neutral-300 hover:border-neutral-400 dark:hover:border-neutral-600"
+                class={`${chipBase} font-mono ${
+                  ramFilter === opt.value ? chipOn : chipOff
                 }`}
               >
                 {opt.label}
@@ -322,25 +333,37 @@ export default function SearchAndFilter({
             ))}
           </div>
 
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span class="text-xs font-medium text-neutral-500 dark:text-neutral-400 mr-1">
-              License:
+          <div
+            class="flex flex-wrap items-center gap-2"
+            role="group"
+            aria-label="License type"
+          >
+            <span class="w-16 sm:w-auto text-xs text-neutral-500 dark:text-neutral-400">
+              License
             </span>
             {(
               [
-                { label: "All", value: "all" },
-                { label: "Permissive (MIT/Apache/BSD)", value: "permissive" },
-                { label: "Copyleft (AGPL/GPL)", value: "copyleft" },
+                { label: "All", value: "all", title: "Any license" },
+                {
+                  label: "Permissive",
+                  value: "permissive",
+                  title: "MIT, Apache-2.0, BSD and similar",
+                },
+                {
+                  label: "Copyleft",
+                  value: "copyleft",
+                  title: "GPL, AGPL and similar",
+                },
               ] as const
             ).map((opt) => (
               <button
                 key={opt.value}
                 type="button"
+                title={opt.title}
+                aria-pressed={licenseFilter === opt.value}
                 onClick={() => setLicenseFilter(opt.value)}
-                class={`rounded-md border px-2.5 py-1 text-xs transition-colors cursor-pointer ${
-                  licenseFilter === opt.value
-                    ? "border-neutral-900 bg-neutral-900 text-white dark:border-neutral-100 dark:bg-neutral-100 dark:text-neutral-950"
-                    : "border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 text-neutral-700 dark:text-neutral-300 hover:border-neutral-400 dark:hover:border-neutral-600"
+                class={`${chipBase} ${
+                  licenseFilter === opt.value ? chipOn : chipOff
                 }`}
               >
                 {opt.label}
@@ -348,70 +371,54 @@ export default function SearchAndFilter({
             ))}
           </div>
 
-          <label class="inline-flex items-center gap-2 text-xs font-medium text-neutral-700 dark:text-neutral-300 cursor-pointer select-none">
-            <input
-              type="checkbox"
-              checked={dockerOnly}
-              onChange={(e) =>
-                setDockerOnly((e.target as HTMLInputElement).checked)
-              }
-              class="h-3.5 w-3.5 rounded border-neutral-300 dark:border-neutral-700 accent-neutral-900 dark:accent-neutral-100"
-            />
-            Docker Ready Only
-          </label>
+          <div class="flex flex-wrap items-center gap-x-6 gap-y-3">
+            <label class="inline-flex items-center gap-2 text-xs text-neutral-800 dark:text-neutral-200 cursor-pointer select-none">
+              <input
+                type="checkbox"
+                checked={dockerOnly}
+                onChange={(e) =>
+                  setDockerOnly((e.target as HTMLInputElement).checked)
+                }
+                class="h-4 w-4 rounded border-neutral-300 dark:border-neutral-700 accent-prompt dark:accent-prompt-dark"
+              />
+              Has docker-compose
+            </label>
 
-          <label class="inline-flex items-center gap-2 text-xs text-neutral-600 dark:text-neutral-400 cursor-pointer select-none">
-            <input
-              type="checkbox"
-              checked={includeArchived}
-              onChange={(e) =>
-                setIncludeArchived((e.target as HTMLInputElement).checked)
-              }
-              class="h-3.5 w-3.5 rounded border-neutral-300 dark:border-neutral-700 accent-neutral-900 dark:accent-neutral-100"
-            />
-            Include archived
-          </label>
+            <label class="inline-flex items-center gap-2 text-xs text-neutral-600 dark:text-neutral-400 cursor-pointer select-none">
+              <input
+                type="checkbox"
+                checked={includeArchived}
+                onChange={(e) =>
+                  setIncludeArchived((e.target as HTMLInputElement).checked)
+                }
+                class="h-4 w-4 rounded border-neutral-300 dark:border-neutral-700 accent-neutral-900 dark:accent-neutral-100"
+              />
+              Include archived
+            </label>
+          </div>
         </div>
 
-        <div class="flex flex-wrap items-center gap-1.5 pt-2 border-t border-neutral-200/80 dark:border-neutral-800">
-          <span class="text-xs font-medium text-neutral-500 dark:text-neutral-400 mr-1">
-            Category:
+        <div
+          class="flex flex-wrap items-center gap-2 pt-4 border-t border-neutral-200 dark:border-neutral-800"
+          role="group"
+          aria-label="Category"
+        >
+          <span class="w-16 sm:w-auto text-xs text-neutral-500 dark:text-neutral-400">
+            Category
           </span>
           {categories.map((cat) => (
             <button
               key={cat}
               type="button"
+              aria-pressed={categoryFilter === cat}
               onClick={() => setCategoryFilter(cat)}
-              class={`rounded-full border px-2.5 py-0.5 text-xs transition-colors cursor-pointer ${
-                categoryFilter === cat
-                  ? "border-neutral-900 bg-neutral-900 text-white dark:border-neutral-100 dark:bg-neutral-100 dark:text-neutral-950"
-                  : "border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 text-neutral-600 dark:text-neutral-400 hover:border-neutral-400 dark:hover:border-neutral-600"
-              }`}
+              class={`${chipBase} ${categoryFilter === cat ? chipOn : chipOff}`}
             >
               {cat === "all" ? "All" : cat}
             </button>
           ))}
         </div>
       </div>
-
-      <aside class="rounded-lg border border-dashed border-neutral-300 dark:border-neutral-700 bg-neutral-50/70 dark:bg-neutral-900/40 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-        <div class="flex items-start sm:items-center gap-3">
-          <span class="shrink-0 rounded border border-neutral-300 dark:border-neutral-700 px-1.5 py-0.5 text-[10px] font-mono uppercase tracking-wider text-neutral-600 dark:text-neutral-400">
-            Sponsored
-          </span>
-          <p class="text-sm text-neutral-700 dark:text-neutral-300">
-            Put your developer tool or homelab infrastructure in front of self-hosters—keep Git to Look 100% ad-free.
-          </p>
-        </div>
-        <a
-          href={sponsorCheckoutUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="shrink-0 inline-flex items-center justify-center rounded-md border border-neutral-900 dark:border-neutral-100 bg-neutral-900 dark:bg-neutral-100 px-3 py-1.5 text-xs font-medium text-white dark:text-neutral-950 hover:opacity-90 transition-opacity"
-        >
-          Sponsor this directory
-        </a>
-      </aside>
 
       <div class="flex items-center justify-between text-xs text-neutral-500 dark:text-neutral-400">
         <span>
@@ -430,105 +437,37 @@ export default function SearchAndFilter({
       </div>
 
       {filteredTools.length === 0 ? (
-        <div class="rounded-lg border border-neutral-200 dark:border-neutral-800 p-10 text-center">
-          <p class="text-sm font-medium text-neutral-900 dark:text-neutral-100">
-            No matching open-source tools found.
-          </p>
-          <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
-            Try raising the RAM limit or clearing your search query.
-          </p>
-          <button
-            type="button"
-            onClick={resetFilters}
-            class="mt-4 inline-flex items-center rounded-md border border-neutral-300 dark:border-neutral-700 px-3 py-1.5 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 cursor-pointer"
-          >
-            Reset all filters
-          </button>
+        <div class="space-y-6">
+          <div class="rounded-xl border border-neutral-200 dark:border-neutral-800 px-6 py-12 text-center">
+            <p class="text-sm font-medium text-neutral-900 dark:text-neutral-100">
+              No tools match these filters
+            </p>
+            <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+              Try a higher RAM limit or a shorter search
+            </p>
+            <button
+              type="button"
+              onClick={resetFilters}
+              class="mt-4 inline-flex h-8 items-center rounded-lg border border-neutral-300 dark:border-neutral-700 px-3 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors cursor-pointer"
+            >
+              Reset all filters
+            </button>
+          </div>
+          <SponsorSlot checkoutUrl={sponsorCheckoutUrl} />
         </div>
       ) : (
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {filteredTools.map((tool) => {
-            const healthClasses = getHealthBadgeClasses(
-              tool.auto_synced.health_status
-            );
-            const licenseClasses = getLicenseBadgeClasses(tool.license_type);
-            return (
-              <article
-                key={tool.slug}
-                class="group flex flex-col justify-between rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 p-5 hover:border-neutral-400 dark:hover:border-neutral-600 transition-colors"
-              >
-                <div>
-                  <div class="flex items-start justify-between gap-3">
-                    <div class="min-w-0">
-                      <div class="flex items-center gap-2 flex-wrap">
-                        <h3 class="text-base font-semibold text-neutral-950 dark:text-neutral-50 truncate">
-                          <a
-                            href={`/tool/${tool.slug}`}
-                            class="hover:underline focus:outline-none"
-                          >
-                            {tool.name}
-                          </a>
-                        </h3>
-                        {tool.is_featured && (
-                          <span class="inline-flex items-center rounded px-1.5 py-0.5 text-[10px] font-medium uppercase tracking-wider border border-neutral-300 dark:border-neutral-700 bg-neutral-100 dark:bg-neutral-900 text-neutral-700 dark:text-neutral-300">
-                            Featured
-                          </span>
-                        )}
-                      </div>
-                      <p class="mt-0.5 text-xs font-mono text-neutral-500 dark:text-neutral-400 truncate">
-                        {tool.repo}
-                      </p>
-                    </div>
-
-                    <span
-                      class={`shrink-0 inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-xs font-medium ${healthClasses}`}
-                      title={`Health Score: ${tool.auto_synced.health_score}/100`}
-                    >
-                      <span>{tool.auto_synced.health_score}</span>
-                      <span class="text-[10px] opacity-80 capitalize">
-                        {tool.auto_synced.health_status}
-                      </span>
-                    </span>
-                  </div>
-
-                  <p class="mt-3 text-sm text-neutral-600 dark:text-neutral-400 line-clamp-2 leading-relaxed">
-                    {tool.tagline}
-                  </p>
-
-                  <div class="mt-4 flex flex-wrap items-center gap-1.5">
-                    <span class="inline-flex items-center rounded border border-neutral-200 dark:border-neutral-800 bg-neutral-50 dark:bg-neutral-900 px-2 py-0.5 text-xs font-mono text-neutral-800 dark:text-neutral-200">
-                      {formatRam(tool.min_ram_mb)} RAM
-                    </span>
-                    <span
-                      class={`inline-flex items-center rounded border px-2 py-0.5 text-xs font-medium ${licenseClasses}`}
-                    >
-                      {tool.license}
-                    </span>
-                    {tool.has_docker_compose && (
-                      <span class="inline-flex items-center rounded border border-neutral-200 dark:border-neutral-800 px-2 py-0.5 text-xs text-neutral-700 dark:text-neutral-300">
-                        Docker
-                      </span>
-                    )}
-                  </div>
-                </div>
-
-                <div class="mt-4 pt-3 border-t border-neutral-100 dark:border-neutral-900 flex items-center justify-between gap-2 text-xs text-neutral-500 dark:text-neutral-400">
-                  <div class="truncate">
-                    <span class="text-neutral-400 dark:text-neutral-500">
-                      Replaces:
-                    </span>{" "}
-                    {tool.replaces
-                      .slice(0, 2)
-                      .map((r) => paidToolNames[r] ?? r)
-                      .join(", ")}
-                  </div>
-                  <span class="shrink-0 font-mono text-neutral-700 dark:text-neutral-300">
-                    ★ {formatStars(tool.auto_synced.stars)}
-                  </span>
-                </div>
-              </article>
-            );
-          })}
+        <div class="grid grid-flow-row-dense grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+          {filteredTools.map((tool, idx) => (
+            <Fragment key={tool.slug}>
+              <ToolCard tool={tool} paidToolNames={paidToolNames} />
+              {idx === Math.min(SPONSOR_AFTER, filteredTools.length) - 1 && (
+                <SponsorSlot
+                  checkoutUrl={sponsorCheckoutUrl}
+                  class="col-span-full"
+                />
+              )}
+            </Fragment>
+          ))}
         </div>
       )}
     </div>

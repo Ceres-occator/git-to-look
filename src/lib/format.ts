@@ -1,4 +1,4 @@
-import type { HealthStatus, LicenseType } from "../types/catalog.ts";
+import type { HealthStatus } from "../types/catalog.ts";
 
 export function formatRam(ramMb: number): string {
   if (ramMb >= 1024 && ramMb % 1024 === 0) {
@@ -26,17 +26,32 @@ export function formatDaysAgo(days: number | null): string {
   return `${years}y ago`;
 }
 
-export function getHealthBadgeClasses(status: HealthStatus): string {
+/** Background class for the small status dot shown beside a Health Score. */
+export function getHealthDotClass(status: HealthStatus): string {
   switch (status) {
     case "thriving":
-      return "bg-emerald-50 text-emerald-800 border-emerald-200 dark:bg-emerald-950/60 dark:text-emerald-300 dark:border-emerald-800/70";
+      return "bg-emerald-500";
     case "active":
-      return "bg-sky-50 text-sky-800 border-sky-200 dark:bg-sky-950/60 dark:text-sky-300 dark:border-sky-800/70";
+      return "bg-sky-500";
     case "stale":
-      return "bg-amber-50 text-amber-800 border-amber-200 dark:bg-amber-950/60 dark:text-amber-300 dark:border-amber-800/70";
+      return "bg-amber-500";
     case "archived":
-      return "bg-rose-50 text-rose-800 border-rose-200 dark:bg-rose-950/60 dark:text-rose-300 dark:border-rose-800/70";
+      return "bg-rose-500";
   }
+}
+
+/**
+ * Cheapest DigitalOcean droplet that fits a tool's estimated idle RAM
+ * plus ~256 MB of OS and Docker overhead. Null when it needs more than 2 GB.
+ */
+export function getDropletTier(
+  ramMb: number
+): { price: string; size: string } | null {
+  const needed = ramMb + 256;
+  if (needed <= 512) return { price: "$4/mo", size: "512 MB" };
+  if (needed <= 1024) return { price: "$6/mo", size: "1 GB" };
+  if (needed <= 2048) return { price: "$12/mo", size: "2 GB" };
+  return null;
 }
 
 export function getHealthStatusLabel(status: HealthStatus): string {
@@ -50,11 +65,4 @@ export function getHealthStatusLabel(status: HealthStatus): string {
     case "archived":
       return "Archived";
   }
-}
-
-export function getLicenseBadgeClasses(licenseType: LicenseType): string {
-  if (licenseType === "copyleft") {
-    return "bg-purple-50 text-purple-800 border-purple-200 dark:bg-purple-950/50 dark:text-purple-300 dark:border-purple-800/70";
-  }
-  return "bg-neutral-100 text-neutral-800 border-neutral-200 dark:bg-neutral-900 dark:text-neutral-200 dark:border-neutral-800";
 }

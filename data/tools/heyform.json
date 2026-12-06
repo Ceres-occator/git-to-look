@@ -9,7 +9,7 @@
   "license": "GPL-3.0",
   "license_type": "copyleft",
   "min_ram_mb": 512,
-  "ram_notes": "Measured idle with MongoDB and Redis sidecars in Docker.",
+  "ram_notes": "Idle with MongoDB and Redis sidecars in Docker.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  heyform:\n    image: heyform/community-edition:latest\n    ports:\n      - \"8000:8000\"\n    environment:\n      MONGO_URI: mongodb://mongo:27017/heyform\n      REDIS_HOST: redis\n    depends_on:\n      - mongo\n      - redis\n    restart: unless-stopped\n  mongo:\n    image: mongo:7\n    restart: unless-stopped\n  redis:\n    image: redis:7-alpine\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway"],

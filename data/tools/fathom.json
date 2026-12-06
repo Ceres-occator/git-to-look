@@ -9,7 +9,7 @@
   "license": "MIT",
   "license_type": "permissive",
   "min_ram_mb": 64,
-  "ram_notes": "Measured idle as a single Go binary backed by local SQLite.",
+  "ram_notes": "Idle as a single Go binary backed by local SQLite.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  fathom:\n    image: usefathom/fathom:latest\n    ports:\n      - \"8080:8080\"\n    environment:\n      FATHOM_GZIP: \"true\"\n      FATHOM_DATABASE_DRIVER: sqlite3\n      FATHOM_DATABASE_NAME: /app/data/fathom.db\n      FATHOM_SECRET: replace-with-random-secret\n    volumes:\n      - ./fathom-data:/app/data\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

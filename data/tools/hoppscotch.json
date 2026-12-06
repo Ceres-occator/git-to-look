@@ -9,7 +9,7 @@
   "license": "MIT",
   "license_type": "permissive",
   "min_ram_mb": 256,
-  "ram_notes": "Measured idle for Hoppscotch All-in-One container with PostgreSQL.",
+  "ram_notes": "Idle Hoppscotch All-in-One container with PostgreSQL.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  hoppscotch:\n    image: hoppscotch/hoppscotch:latest\n    ports:\n      - \"3000:3000\"\n      - \"3170:3170\"\n    environment:\n      DATABASE_URL: postgresql://postgres:postgres@db:5432/hoppscotch\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: hoppscotch\n      POSTGRES_PASSWORD: postgres\n    restart: unless-stopped",
   "free_tier_deploy": ["Supabase", "Railway"],

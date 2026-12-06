@@ -9,7 +9,7 @@
   "license": "MIT",
   "license_type": "permissive",
   "min_ram_mb": 96,
-  "ram_notes": "Measured idle Deno container indexing a ~200-page Markdown space.",
+  "ram_notes": "Idle Deno container indexing a ~200-page Markdown space.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  silverbullet:\n    image: zefhemel/silverbullet:latest\n    ports:\n      - \"3000:3000\"\n    volumes:\n      - ./space:/space\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

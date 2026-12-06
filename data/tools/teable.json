@@ -9,7 +9,7 @@
   "license": "AGPL-3.0",
   "license_type": "copyleft",
   "min_ram_mb": 512,
-  "ram_notes": "Measured idle for Teable app + PostgreSQL container.",
+  "ram_notes": "Idle Teable app + PostgreSQL container.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  teable:\n    image: ghcr.io/teableio/teable:latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      PRISMA_DATABASE_URL: postgresql://teable:teable@db:5432/teable\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: teable\n      POSTGRES_USER: teable\n      POSTGRES_PASSWORD: teable\n    restart: unless-stopped",
   "free_tier_deploy": ["Supabase", "Railway"],

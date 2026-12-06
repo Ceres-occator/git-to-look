@@ -9,7 +9,7 @@
   "license": "MIT",
   "license_type": "permissive",
   "min_ram_mb": 48,
-  "ram_notes": "Measured idle as a single Go binary with embedded SQLite in WAL mode.",
+  "ram_notes": "Idle as a single Go binary with embedded SQLite in WAL mode.",
   "has_docker_compose": true,
   "docker_compose_snippet": "services:\n  pocketbase:\n    image: ghcr.io/muchobien/pocketbase:latest\n    ports:\n      - \"8090:8090\"\n    volumes:\n      - ./pb_data:/pb_data\n    restart: unless-stopped",
   "free_tier_deploy": ["Railway", "Render"],

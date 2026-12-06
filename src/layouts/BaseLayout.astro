@@ -70,10 +70,11 @@ const githubUrl = getGithubRepoUrl();
       >
         <a
           href="/"
-          class="inline-flex items-center gap-2 font-mono text-sm font-semibold tracking-tight text-neutral-950 dark:text-neutral-50 hover:opacity-80 transition-opacity"
+          aria-label={`${SITE_CONFIG.name} home`}
+          class="inline-flex shrink-0 items-center gap-2 whitespace-nowrap font-mono text-sm font-medium text-neutral-950 dark:text-neutral-50 hover:opacity-80 transition-opacity"
         >
           <span
-            class="inline-flex h-6 w-6 items-center justify-center rounded border border-neutral-300 dark:border-neutral-700 bg-neutral-950 text-emerald-400 text-xs"
+            class="inline-flex h-6 w-6 items-center justify-center rounded-md bg-neutral-950 text-prompt-dark text-xs"
             aria-hidden="true"
           >
             &gt;_
@@ -84,7 +85,7 @@ const githubUrl = getGithubRepoUrl();
         <nav class="flex items-center gap-4 sm:gap-6 text-sm">
           <a
             href="/"
-            class="text-neutral-600 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-50 transition-colors"
+            class="hidden sm:inline text-neutral-600 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-50 transition-colors"
           >
             Directory
           </a>
@@ -96,16 +97,17 @@ const githubUrl = getGithubRepoUrl();
           </a>
           <a
             href="/submit"
-            class="inline-flex items-center rounded-md border border-neutral-300 dark:border-neutral-700 px-2.5 py-1 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
+            class="inline-flex h-8 items-center rounded-lg border border-neutral-300 dark:border-neutral-700 px-3 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
           >
-            Submit Tool
+            <span class="sm:hidden">Submit</span>
+            <span class="hidden sm:inline">Submit a tool</span>
           </a>
           <a
             href={githubUrl}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub repository"
-            class="text-neutral-600 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-50 transition-colors"
+            class="hidden sm:inline-flex text-neutral-600 hover:text-neutral-950 dark:text-neutral-400 dark:hover:text-neutral-50 transition-colors"
           >
             <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path
@@ -119,14 +121,14 @@ const githubUrl = getGithubRepoUrl();
             id="theme-toggle"
             type="button"
             aria-label="Toggle light and dark theme"
-            class="inline-flex h-8 w-8 items-center justify-center rounded-md border border-neutral-200 dark:border-neutral-800 text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors cursor-pointer"
+            class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-neutral-200 dark:border-neutral-800 text-neutral-600 dark:text-neutral-300 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors cursor-pointer"
           >
             <svg
               class="h-4 w-4 hidden dark:block"
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="2"
+              stroke-width="1.5"
               aria-hidden="true"
             >
               <circle cx="12" cy="12" r="4" />
@@ -137,7 +139,7 @@ const githubUrl = getGithubRepoUrl();
               viewBox="0 0 24 24"
               fill="none"
               stroke="currentColor"
-              stroke-width="2"
+              stroke-width="1.5"
               aria-hidden="true"
             >
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
@@ -158,11 +160,11 @@ const githubUrl = getGithubRepoUrl();
         class="mx-auto max-w-6xl px-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6"
       >
         <div>
-          <p class="font-mono font-semibold text-neutral-950 dark:text-neutral-50">
+          <p class="font-mono font-medium text-neutral-950 dark:text-neutral-50">
             {SITE_CONFIG.name}
           </p>
           <p class="mt-1 text-xs">
-            {SITE_CONFIG.tagline} Static, ad-free, and verified daily via GitHub Actions.
+            {SITE_CONFIG.tagline} A static site, with GitHub data refreshed daily.
           </p>
         </div>
 

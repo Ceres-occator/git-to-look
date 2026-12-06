@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T00:00:00Z",
+  "title": "Design System: Git to Look",
+  "extensions": {
+    "colorMeta": {
+      "prompt-green": { "role": "primary", "displayName": "Prompt Green", "canonical": "#047857", "tonalRamp": ["#022c22", "#064e3b", "#065f46", "#047857", "#059669", "#10b981", "#6ee7b7", "#d1fae5"] },
+      "prompt-green-bright": { "role": "primary", "displayName": "Prompt Green Bright", "canonical": "#34d399", "tonalRamp": ["#064e3b", "#047857", "#10b981", "#34d399", "#6ee7b7", "#a7f3d0", "#d1fae5", "#ecfdf5"] },
+      "canvas": { "role": "neutral", "displayName": "Canvas", "canonical": "oklch(1 0 0)", "tonalRamp": ["oklch(0.145 0 0)", "oklch(0.269 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)", "oklch(0.97 0 0)", "oklch(1 0 0)"] },
+      "canvas-night": { "role": "neutral", "displayName": "Canvas Night", "canonical": "oklch(0.145 0 0)", "tonalRamp": ["oklch(0.145 0 0)", "oklch(0.205 0 0)", "oklch(0.269 0 0)", "oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)"] },
+      "panel": { "role": "neutral", "displayName": "Panel", "canonical": "oklch(0.985 0 0)", "tonalRamp": ["oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)", "oklch(0.922 0 0)", "oklch(0.97 0 0)", "oklch(0.985 0 0)", "oklch(0.995 0 0)", "oklch(1 0 0)"] },
+      "panel-night": { "role": "neutral", "displayName": "Panel Night", "canonical": "oklch(0.205 0 0)", "tonalRamp": ["oklch(0.145 0 0)", "oklch(0.17 0 0)", "oklch(0.205 0 0)", "oklch(0.269 0 0)", "oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)"] },
+      "raised": { "role": "neutral", "displayName": "Raised", "canonical": "oklch(0.97 0 0)", "tonalRamp": ["oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)", "oklch(0.922 0 0)", "oklch(0.97 0 0)", "oklch(0.985 0 0)", "oklch(1 0 0)"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "oklch(0.922 0 0)", "tonalRamp": ["oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)", "oklch(0.922 0 0)", "oklch(0.97 0 0)", "oklch(0.985 0 0)"] },
+      "hairline-night": { "role": "neutral", "displayName": "Hairline Night", "canonical": "oklch(0.269 0 0)", "tonalRamp": ["oklch(0.145 0 0)", "oklch(0.205 0 0)", "oklch(0.269 0 0)", "oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)"] },
+      "control-edge": { "role": "neutral", "displayName": "Control Edge", "canonical": "oklch(0.87 0 0)", "tonalRamp": ["oklch(0.269 0 0)", "oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)", "oklch(0.922 0 0)", "oklch(0.97 0 0)"] },
+      "control-edge-night": { "role": "neutral", "displayName": "Control Edge Night", "canonical": "oklch(0.371 0 0)", "tonalRamp": ["oklch(0.145 0 0)", "oklch(0.205 0 0)", "oklch(0.269 0 0)", "oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)"] },
+      "ink": { "role": "neutral", "displayName": "Ink", "canonical": "oklch(0.145 0 0)", "tonalRamp": ["oklch(0.145 0 0)", "oklch(0.205 0 0)", "oklch(0.269 0 0)", "oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)"] },
+      "ink-night": { "role": "neutral", "displayName": "Ink Night", "canonical": "oklch(0.985 0 0)", "tonalRamp": ["oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)", "oklch(0.922 0 0)", "oklch(0.97 0 0)", "oklch(0.985 0 0)", "oklch(0.995 0 0)", "oklch(1 0 0)"] },
+      "graphite": { "role": "neutral", "displayName": "Graphite", "canonical": "oklch(0.439 0 0)", "tonalRamp": ["oklch(0.145 0 0)", "oklch(0.269 0 0)", "oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)", "oklch(0.97 0 0)"] },
+      "graphite-night": { "role": "neutral", "displayName": "Graphite Night", "canonical": "oklch(0.708 0 0)", "tonalRamp": ["oklch(0.269 0 0)", "oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)", "oklch(0.922 0 0)", "oklch(0.97 0 0)"] },
+      "slate-muted": { "role": "neutral", "displayName": "Slate Muted", "canonical": "oklch(0.556 0 0)", "tonalRamp": ["oklch(0.205 0 0)", "oklch(0.269 0 0)", "oklch(0.371 0 0)", "oklch(0.439 0 0)", "oklch(0.556 0 0)", "oklch(0.708 0 0)", "oklch(0.87 0 0)", "oklch(0.97 0 0)"] },
+      "status-thriving": { "role": "semantic", "displayName": "Thriving", "canonical": "oklch(0.696 0.17 162.48)", "tonalRamp": ["oklch(0.262 0.051 172.552)", "oklch(0.378 0.077 168.94)", "oklch(0.508 0.118 165.612)", "oklch(0.596 0.145 163.225)", "oklch(0.696 0.17 162.48)", "oklch(0.765 0.177 163.223)", "oklch(0.845 0.143 164.978)", "oklch(0.95 0.052 163.051)"] },
+      "status-active": { "role": "semantic", "displayName": "Active", "canonical": "oklch(0.685 0.169 237.323)", "tonalRamp": ["oklch(0.293 0.066 243.157)", "oklch(0.391 0.09 240.876)", "oklch(0.5 0.134 242.749)", "oklch(0.588 0.158 241.966)", "oklch(0.685 0.169 237.323)", "oklch(0.746 0.16 232.661)", "oklch(0.828 0.111 230.318)", "oklch(0.951 0.026 236.824)"] },
+      "status-stale": { "role": "semantic", "displayName": "Stale", "canonical": "oklch(0.769 0.188 70.08)", "tonalRamp": ["oklch(0.279 0.077 45.635)", "oklch(0.414 0.112 45.904)", "oklch(0.555 0.163 48.998)", "oklch(0.666 0.179 58.318)", "oklch(0.769 0.188 70.08)", "oklch(0.828 0.189 84.429)", "oklch(0.879 0.169 91.605)", "oklch(0.962 0.059 95.617)"] },
+      "status-archived": { "role": "semantic", "displayName": "Archived", "canonical": "oklch(0.645 0.246 16.439)", "tonalRamp": ["oklch(0.271 0.105 12.094)", "oklch(0.41 0.159 10.272)", "oklch(0.514 0.222 16.935)", "oklch(0.586 0.253 17.585)", "oklch(0.645 0.246 16.439)", "oklch(0.712 0.194 13.428)", "oklch(0.81 0.117 11.638)", "oklch(0.941 0.03 12.58)"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The homepage tagline only; 2.25rem on mobile." },
+      "headline": { "displayName": "Headline", "purpose": "Page titles: tool name, comparison title, Methodology, Submit." },
+      "title": { "displayName": "Title", "purpose": "Section headings such as Quick deploy and Health Score." },
+      "title-small": { "displayName": "Title Small", "purpose": "Card tool names and minor section headings." },
+      "body": { "displayName": "Body", "purpose": "Taglines, descriptions and methodology prose at a 65–75ch measure." },
+      "lead": { "displayName": "Lead", "purpose": "Homepage intro paragraph." },
+      "label": { "displayName": "Label", "purpose": "Control labels, captions, footer links; sentence case, no tracking." },
+      "data": { "displayName": "Data", "purpose": "Every number, repo path, file name and date; tabular figures." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease-standard", "value": "cubic-bezier(0.4, 0, 0.2, 1)", "purpose": "Tailwind default easing for color, border and opacity transitions." },
+      { "name": "duration-feedback", "value": "150ms", "purpose": "Hover and theme color transitions; no movement on hover." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action per view, such as View on GitHub or Deploy on Railway.",
+      "html": "<button class=\"ds-btn-primary\">View on GitHub</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; height: 36px; padding: 0 16px; border: 0; border-radius: 8px; background: oklch(0.145 0 0); color: #fff; font: 500 12px/1 ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: opacity 150ms cubic-bezier(0.4,0,0.2,1); } .ds-btn-primary:hover { opacity: 0.9; } .ds-btn-primary:focus-visible { outline: 2px solid #047857; outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Supporting actions such as Website or the DigitalOcean affiliate link.",
+      "html": "<button class=\"ds-btn-secondary\">Website</button>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; height: 36px; padding: 0 16px; border: 1px solid oklch(0.87 0 0); border-radius: 8px; background: #fff; color: oklch(0.145 0 0); font: 500 12px/1 ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color 150ms cubic-bezier(0.4,0,0.2,1); } .ds-btn-secondary:hover { background: oklch(0.97 0 0); } .ds-btn-secondary:focus-visible { outline: 2px solid #047857; outline-offset: 2px; }"
+    },
+    {
+      "name": "Search Field",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Directory search across tool names and the SaaS they replace.",
+      "html": "<input class=\"ds-input-search\" type=\"search\" placeholder=\"Search tools or the SaaS they replace\" aria-label=\"Search open-source alternatives\">",
+      "css": ".ds-input-search { width: 100%; max-width: 480px; height: 44px; padding: 0 16px; border: 1px solid oklch(0.87 0 0); border-radius: 8px; background: #fff; color: oklch(0.145 0 0); font: 400 14px/1.4 ui-sans-serif, system-ui, sans-serif; caret-color: #047857; } .ds-input-search::placeholder { color: oklch(0.556 0 0); } .ds-input-search:focus { border-color: oklch(0.145 0 0); outline: none; } .ds-input-search:focus-visible { outline: 2px solid #047857; outline-offset: 2px; }"
+    },
+    {
+      "name": "Filter Chips",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "Segmented filter options; the selected chip inverts to Ink.",
+      "html": "<div class=\"ds-chip-row\"><span class=\"ds-chip-label\">Max RAM</span><button class=\"ds-chip ds-chip--on\" aria-pressed=\"true\">All</button><button class=\"ds-chip ds-mono\" aria-pressed=\"false\">≤ 128 MB</button><button class=\"ds-chip ds-mono\" aria-pressed=\"false\">≤ 256 MB</button></div>",
+      "css": ".ds-chip-row { display: flex; align-items: center; gap: 8px; font-family: ui-sans-serif, system-ui, sans-serif; } .ds-chip-label { font-size: 12px; color: oklch(0.556 0 0); } .ds-chip { height: 28px; padding: 0 10px; border: 1px solid oklch(0.922 0 0); border-radius: 6px; background: #fff; color: oklch(0.371 0 0); font-size: 12px; cursor: pointer; transition: border-color 150ms cubic-bezier(0.4,0,0.2,1), background-color 150ms; } .ds-chip:hover { border-color: oklch(0.708 0 0); } .ds-chip--on { background: oklch(0.205 0 0); border-color: oklch(0.205 0 0); color: #fff; } .ds-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; } .ds-chip:focus-visible { outline: 2px solid #047857; outline-offset: 2px; }"
+    },
+    {
+      "name": "Tool Card",
+      "kind": "card",
+      "refersTo": "card-tool",
+      "description": "Directory card with fixed spec-sheet anatomy: name, repo, health, tagline, meta tags, license line, footer.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-head\"><div><h3 class=\"ds-card-name\">Umami</h3><p class=\"ds-mono ds-muted\">umami-software/umami</p></div><span class=\"ds-health\"><span class=\"ds-dot\"></span><span class=\"ds-mono ds-ink\">99</span> Thriving</span></div><p class=\"ds-card-tagline\">Simple, fast, privacy-focused web analytics alternative to Google Analytics.</p><div class=\"ds-tags\"><span class=\"ds-tag\"><span class=\"ds-prompt\">&gt;_</span> compose</span><span class=\"ds-tag\">~256 MB RAM</span></div><p class=\"ds-license\"><span class=\"ds-mono ds-ink\">MIT</span> · permissive</p><div class=\"ds-card-foot\"><span>Replaces <span class=\"ds-ink\">Google Analytics</span></span><span class=\"ds-mono\">41k stars</span></div></article>",
+      "css": ".ds-card { width: 340px; padding: 20px; border: 1px solid oklch(0.922 0 0); border-radius: 12px; background: #fff; font-family: ui-sans-serif, system-ui, sans-serif; color: oklch(0.145 0 0); transition: border-color 150ms cubic-bezier(0.4,0,0.2,1); } .ds-card:hover { border-color: oklch(0.708 0 0); } .ds-card-head { display: flex; justify-content: space-between; gap: 16px; } .ds-card-name { margin: 0; font-size: 16px; font-weight: 500; } .ds-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; font-size: 12px; } .ds-muted { margin: 4px 0 0; color: oklch(0.556 0 0); } .ds-ink { color: oklch(0.145 0 0); } .ds-health { display: inline-flex; align-items: center; gap: 6px; padding-top: 4px; font-size: 12px; color: oklch(0.439 0 0); } .ds-dot { width: 8px; height: 8px; border-radius: 9999px; background: oklch(0.696 0.17 162.48); } .ds-card-tagline { margin: 12px 0 0; font-size: 14px; line-height: 1.625; color: oklch(0.439 0 0); } .ds-tags { display: flex; gap: 8px; margin-top: 16px; } .ds-tag { padding: 4px 8px; border: 1px solid oklch(0.922 0 0); border-radius: 6px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; color: oklch(0.371 0 0); } .ds-prompt { color: #047857; } .ds-license { margin: 12px 0 0; font-size: 12px; color: oklch(0.556 0 0); } .ds-card-foot { display: flex; justify-content: space-between; margin-top: 16px; padding-top: 12px; border-top: 1px solid oklch(0.97 0 0); font-size: 12px; color: oklch(0.556 0 0); }"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "button-secondary",
+      "description": "Sticky header: prompt-tile wordmark, quiet text links, one bordered Submit button, theme toggle.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-brand-tile\">&gt;_</span>git-to-look</a><nav class=\"ds-links\"><a href=\"#\">Directory</a><a href=\"#\">Methodology</a><a class=\"ds-nav-btn\" href=\"#\">Submit a tool</a><button class=\"ds-toggle\" aria-label=\"Toggle theme\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"><path d=\"M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z\"/></svg></button></nav></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; height: 56px; padding: 0 24px; border-bottom: 1px solid oklch(0.922 0 0); background: rgb(255 255 255 / 0.9); backdrop-filter: blur(8px); font-family: ui-sans-serif, system-ui, sans-serif; } .ds-brand { display: inline-flex; align-items: center; gap: 8px; font: 500 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: oklch(0.145 0 0); text-decoration: none; white-space: nowrap; } .ds-brand-tile { display: inline-flex; align-items: center; justify-content: center; width: 24px; height: 24px; border-radius: 6px; background: oklch(0.145 0 0); color: #34d399; font-size: 12px; } .ds-links { display: flex; align-items: center; gap: 24px; font-size: 14px; } .ds-links a { color: oklch(0.439 0 0); text-decoration: none; transition: color 150ms; } .ds-links a:hover { color: oklch(0.145 0 0); } .ds-links .ds-nav-btn { display: inline-flex; align-items: center; height: 32px; padding: 0 12px; border: 1px solid oklch(0.87 0 0); border-radius: 8px; font-size: 12px; font-weight: 500; color: oklch(0.145 0 0); } .ds-links .ds-nav-btn:hover { background: oklch(0.97 0 0); } .ds-toggle { display: inline-flex; align-items: center; justify-content: center; width: 32px; height: 32px; border: 1px solid oklch(0.922 0 0); border-radius: 8px; background: transparent; color: oklch(0.439 0 0); cursor: pointer; } .ds-links a:focus-visible, .ds-toggle:focus-visible { outline: 2px solid #047857; outline-offset: 2px; }"
+    },
+    {
+      "name": "Compose Block",
+      "kind": "custom",
+      "refersTo": "code-block",
+      "description": "Signature: the copyable docker-compose.yml, always dark, with the green prompt in its header.",
+      "html": "<div class=\"ds-compose\"><div class=\"ds-compose-bar\"><span><span class=\"ds-compose-prompt\">&gt;_</span> docker-compose.yml <span class=\"ds-compose-dim\">· Umami</span></span><button class=\"ds-compose-copy\">Copy</button></div><pre class=\"ds-compose-pre\">services:\n  umami:\n    image: ghcr.io/umami-software/umami:postgresql-latest\n    ports:\n      - \"3000:3000\"\n    restart: unless-stopped</pre></div>",
+      "css": ".ds-compose { max-width: 560px; border: 1px solid oklch(0.269 0 0); border-radius: 12px; background: oklch(0.145 0 0); color: oklch(0.97 0 0); overflow: hidden; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; } .ds-compose-bar { display: flex; align-items: center; justify-content: space-between; height: 44px; padding: 0 8px 0 16px; border-bottom: 1px solid oklch(0.269 0 0); background: oklch(0.205 0 0); color: oklch(0.87 0 0); } .ds-compose-prompt { color: #34d399; } .ds-compose-dim { color: oklch(0.708 0 0); } .ds-compose-copy { height: 28px; padding: 0 10px; border: 1px solid oklch(0.371 0 0); border-radius: 6px; background: oklch(0.269 0 0); color: oklch(0.97 0 0); font: 500 12px ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: background-color 150ms; } .ds-compose-copy:hover { background: oklch(0.371 0 0); } .ds-compose-copy:focus-visible { outline: 2px solid #34d399; outline-offset: 2px; } .ds-compose-pre { margin: 0; padding: 16px; line-height: 1.625; overflow-x: auto; }"
+    },
+    {
+      "name": "Health Score Readout",
+      "kind": "custom",
+      "refersTo": "card-tool",
+      "description": "Signature: score, status dot and word, then labeled signal rows with thin Ink bars.",
+      "html": "<section class=\"ds-health-panel\"><div class=\"ds-hp-head\"><h2>Health Score</h2><p><span class=\"ds-hp-dot\"></span><span class=\"ds-hp-score\">99</span><span class=\"ds-hp-of\">/100</span> Thriving</p></div><div class=\"ds-hp-row\"><div class=\"ds-hp-label\"><span>Commit recency <span class=\"ds-hp-of\">40%</span></span><span class=\"ds-hp-num\">100<span class=\"ds-hp-of\">/100</span></span></div><div class=\"ds-hp-track\"><div class=\"ds-hp-fill\" style=\"width:100%\"></div></div><p class=\"ds-hp-note\">Last commit 3d ago</p></div><div class=\"ds-hp-row\"><div class=\"ds-hp-label\"><span>Issue resolution, 90 days <span class=\"ds-hp-of\">20%</span></span><span class=\"ds-hp-num\">97<span class=\"ds-hp-of\">/100</span></span></div><div class=\"ds-hp-track\"><div class=\"ds-hp-fill\" style=\"width:97%\"></div></div><p class=\"ds-hp-note\">122 closed, 22 still open</p></div></section>",
+      "css": ".ds-health-panel { max-width: 480px; padding: 24px; border: 1px solid oklch(0.922 0 0); border-radius: 12px; background: #fff; font-family: ui-sans-serif, system-ui, sans-serif; color: oklch(0.145 0 0); } .ds-hp-head { display: flex; justify-content: space-between; align-items: center; } .ds-hp-head h2 { margin: 0; font-size: 20px; font-weight: 500; } .ds-hp-head p { display: inline-flex; align-items: center; gap: 8px; margin: 0; font-size: 14px; color: oklch(0.439 0 0); } .ds-hp-dot { width: 10px; height: 10px; border-radius: 9999px; background: oklch(0.696 0.17 162.48); } .ds-hp-score { font: 500 24px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: oklch(0.145 0 0); } .ds-hp-of { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: oklch(0.556 0 0); } .ds-hp-row { margin-top: 24px; font-size: 12px; } .ds-hp-label { display: flex; justify-content: space-between; } .ds-hp-num { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; } .ds-hp-track { height: 6px; margin-top: 8px; border-radius: 9999px; background: oklch(0.97 0 0); overflow: hidden; } .ds-hp-fill { height: 100%; border-radius: 9999px; background: oklch(0.205 0 0); } .ds-hp-note { margin: 8px 0 0; color: oklch(0.556 0 0); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Spec Sheet",
+    "overview": "Git to Look reads like a component datasheet: plain facts in aligned columns, every figure labeled, nothing decorative. A visitor comparing self-hostable tools should be able to scan a card the way an engineer scans a part's spec, finding RAM, license, compose readiness and health in fixed places, without hunting. The voice is exact, candid and terminal-native: numbers sit in monospace, estimates say they are estimates, and the only flourish is the `>_` shell prompt borrowed from the logo.\n\nThe system is achromatic. Near-black and white neutrals carry every surface, 1px hairlines carry structure, and a single accent, Prompt Green, appears only where it means \"you can deploy this with a compose file\" or \"this has keyboard focus\". Status color exists, but only as small dots beside a written status word, never as a fill. Light and dark modes are first-class twins: every token has a night counterpart, and the theme follows the system setting until the visitor toggles it.\n\nDensity is moderate. Directory pages are operational (search, filter, compare), so patterns visitors already know earn their place: a search field, segmented filter chips, a card grid, a comparison table. Character lives in the precise details, not in layout novelty.",
+    "keyCharacteristics": [
+      "Achromatic neutrals with one functional accent (Prompt Green)",
+      "1px hairline borders, no shadows, one faint panel surface step",
+      "Monospace for every figure, repo path and file name; sans for prose and controls",
+      "Weight 500 maximum for headings; hierarchy from size and color",
+      "Sentence case everywhere; no uppercase tracked labels, no eyebrows",
+      "Status as a colored dot plus a word, never a colored pill"
+    ],
+    "rules": [
+      { "name": "The One Indicator Rule", "body": "Prompt Green means \"compose-ready\" or \"focused\" and nothing else. It never fills a button, never tints a surface, never decorates a heading.", "section": "colors" },
+      { "name": "The Dot, Not the Pill, Rule", "body": "Semantic color is a small dot next to words that already carry the meaning. Never a colored badge, colored border or colored text block.", "section": "colors" },
+      { "name": "The 500 Ceiling Rule", "body": "No weight above 500 for headings. Hierarchy comes from size and the Ink/Graphite/Muted color steps.", "section": "typography" },
+      { "name": "The No-Eyebrow Rule", "body": "No small uppercase label above a heading, and no uppercase tracked labels anywhere. A heading carries its own weight.", "section": "typography" },
+      { "name": "The 12px Floor Rule", "body": "No text below 0.75rem (12px).", "section": "typography" },
+      { "name": "The Flat Sheet Rule", "body": "No `box-shadow`, no drop shadow, no glow, no lift on hover. If something needs to stand apart, give it a hairline or the Panel step.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do put every number, repo path and file name in the data font with tabular figures.",
+      "Do mark estimated figures visibly: an \"Est.\" label or a `~` prefix (`~256 MB RAM`).",
+      "Do reserve Prompt Green (#047857 / #34d399) for compose-ready markers and focus.",
+      "Do show Health Score status as a dot plus the score plus the word.",
+      "Do keep controls on fixed heights (28 / 32 / 36 / 44px) and radii by role (6 / 8 / 12px).",
+      "Do keep page content inside the shared 72rem column so edges align with the header.",
+      "Do ship every change in both light and dark mode at WCAG AA contrast."
+    ],
+    "donts": [
+      "Don't use box-shadows, glows, gradients or hover lifts.",
+      "Don't use colored badges or pills for status or license type; copyleft is written out, not colored.",
+      "Don't set headings above weight 500, or any text below 12px.",
+      "Don't add eyebrow labels, uppercase tracked labels or numbered section headings.",
+      "Don't let the sponsor slot or affiliate buttons outrank tool content visually: they use the secondary or dashed-border treatment and carry a visible label."
+    ]
+  }
+}
