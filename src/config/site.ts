@@ -7,12 +7,12 @@ export const SITE_CONFIG = {
   url: "https://git-to-look.git-to-look.workers.dev",
   githubRepo: "Ceres-occator/git-to-look",
   affiliates: {
-    railwayReferralCode: "YOUR_RAILWAY_CODE",
-    digitalOceanRefUrl: "https://m.do.co/c/YOUR_DO_CODE",
+    railwayReferralCode: "abc123",
+    digitalOceanRefUrl: "https://m.do.co/c/47e04736df13",
   },
   polar: {
-    featuredListingCheckoutUrl: "https://buy.polar.sh/YOUR_FEATURED_LINK",
-    monthlySponsorCheckoutUrl: "https://buy.polar.sh/YOUR_SPONSOR_LINK",
+    featuredListingCheckoutUrl: "https://buy.polar.sh/polar_cl_Q9aYpDjDjEwG9JQSDlO6esmjwnduy0id0TO8z2IH5AB",
+    monthlySponsorCheckoutUrl: "https://buy.polar.sh/polar_cl_ncCk9rGVGzLmPxHBEtwJ3ZOoUlYOZyrKbHRpv3KvxvL",
   },
 } as const;
 
