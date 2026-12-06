@@ -1,0 +1,87 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SearchAndFilter from "../components/SearchAndFilter";
+import { SITE_CONFIG } from "../config/site";
+import {
+  getCatalogTools,
+  getPaidTools,
+  getPaidToolNamesMap,
+} from "../lib/catalog";
+
+const tools = getCatalogTools();
+const paidTools = getPaidTools();
+const paidToolNames = getPaidToolNamesMap();
+
+const activeTools = tools.filter((t) => !t.auto_synced.is_archived);
+const under256Count = activeTools.filter((t) => t.min_ram_mb <= 256).length;
+const dockerReadyCount = activeTools.filter((t) => t.has_docker_compose).length;
+---
+
+<BaseLayout
+  title={`${SITE_CONFIG.name} — Lightweight Open-Source Alternatives`}
+  description={SITE_CONFIG.description}
+  canonicalPath="/"
+>
+  <section class="mx-auto max-w-6xl px-4 sm:px-6 pt-10 pb-8 sm:pt-14 sm:pb-10">
+    <div class="max-w-3xl">
+      <p class="font-mono text-xs uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
+        Verified Low-Resource Directory
+      </p>
+      <h1 class="mt-2 text-3xl sm:text-4xl font-bold tracking-tight text-neutral-950 dark:text-neutral-50">
+        {SITE_CONFIG.tagline}
+      </h1>
+      <p class="mt-3 text-base text-neutral-600 dark:text-neutral-400 leading-relaxed">
+        Skip bloated SaaS subscriptions and abandoned repos. Every open-source tool here is benchmarked for idle RAM footprint, Docker Compose readiness, license clarity, and live GitHub maintenance health.
+      </p>
+    </div>
+
+    <div
+      class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono text-neutral-600 dark:text-neutral-400"
+    >
+      <span>
+        <strong class="text-neutral-950 dark:text-neutral-50">{activeTools.length}</strong>{" "}
+        verified tools
+      </span>
+      <span>
+        <strong class="text-neutral-950 dark:text-neutral-50">{under256Count}</strong>{" "}
+        run under 256 MB RAM
+      </span>
+      <span>
+        <strong class="text-neutral-950 dark:text-neutral-50">{dockerReadyCount}</strong>{" "}
+        Docker Compose ready
+      </span>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 sm:px-6 pb-12">
+    <SearchAndFilter
+      client:load
+      tools={tools}
+      paidToolNames={paidToolNames}
+      sponsorCheckoutUrl={SITE_CONFIG.polar.monthlySponsorCheckoutUrl}
+    />
+  </section>
+
+  <section
+    class="mx-auto max-w-6xl px-4 sm:px-6 pt-8 pb-4 border-t border-neutral-200 dark:border-neutral-800"
+  >
+    <h2 class="text-sm font-semibold text-neutral-950 dark:text-neutral-50">
+      Browse Alternatives by Paid SaaS
+    </h2>
+    <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+      Compare lightweight self-hosted replacements side-by-side.
+    </p>
+    <div class="mt-4 flex flex-wrap gap-2">
+      {
+        paidTools.map((paid) => (
+          <a
+            href={`/alternatives/${paid.slug}`}
+            class="inline-flex items-center rounded-md border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 px-3 py-1.5 text-xs text-neutral-700 dark:text-neutral-300 hover:border-neutral-400 dark:hover:border-neutral-600 transition-colors"
+          >
+            {paid.name}
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</BaseLayout>

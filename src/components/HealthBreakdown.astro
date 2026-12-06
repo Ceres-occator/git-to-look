@@ -1,0 +1,108 @@
+---
+import type { AutoSyncedMetrics } from "../types/catalog";
+import { computeHealthMetrics } from "../lib/health";
+import {
+  formatDaysAgo,
+  getHealthBadgeClasses,
+  getHealthStatusLabel,
+} from "../lib/format";
+
+export interface Props {
+  metrics: AutoSyncedMetrics;
+}
+
+const { metrics } = Astro.props;
+const { breakdown } = computeHealthMetrics({
+  is_archived: metrics.is_archived,
+  last_commit_days_ago: metrics.last_commit_days_ago,
+  latest_release_days_ago: metrics.latest_release_days_ago,
+  closed_issues_90d: metrics.closed_issues_90d,
+  opened_issues_90d: metrics.opened_issues_90d,
+  stars: metrics.stars,
+});
+
+const badgeClasses = getHealthBadgeClasses(metrics.health_status);
+
+const rows = [
+  {
+    label: "Commit Recency",
+    weight: "40%",
+    score: breakdown.commit_score,
+    detail: `Last commit ${formatDaysAgo(metrics.last_commit_days_ago)}`,
+  },
+  {
+    label: "Release Cadence",
+    weight: "25%",
+    score: breakdown.release_score,
+    detail: metrics.latest_release_tag
+      ? `${metrics.latest_release_tag} (${formatDaysAgo(metrics.latest_release_days_ago)})`
+      : "Rolling / no tagged release",
+  },
+  {
+    label: "90-Day Issue Resolution",
+    weight: "20%",
+    score: breakdown.issue_score,
+    detail: `${metrics.closed_issues_90d} closed / ${metrics.opened_issues_90d} opened`,
+  },
+  {
+    label: "Community Traction",
+    weight: "15%",
+    score: breakdown.traction_score,
+    detail: `${metrics.stars.toLocaleString()} GitHub stars`,
+  },
+];
+---
+
+<section
+  class="rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 p-5 sm:p-6"
+>
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <div>
+      <h2 class="text-base font-semibold text-neutral-950 dark:text-neutral-50">
+        Anti-Abandonware Health Score
+      </h2>
+      <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
+        Deterministic liveliness score computed daily from GitHub metadata.{" "}
+        <a href="/about" class="underline hover:text-neutral-900 dark:hover:text-neutral-100">
+          See formula
+        </a>
+      </p>
+    </div>
+
+    <div
+      class={`inline-flex items-center gap-2 rounded-full border px-3 py-1 text-sm font-semibold ${badgeClasses}`}
+    >
+      <span class="font-mono">{metrics.health_score}/100</span>
+      <span>{getHealthStatusLabel(metrics.health_status)}</span>
+    </div>
+  </div>
+
+  <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+    {
+      rows.map((row) => (
+        <div class="rounded-md border border-neutral-200 dark:border-neutral-800 p-3.5">
+          <div class="flex items-center justify-between text-xs">
+            <span class="font-medium text-neutral-900 dark:text-neutral-100">
+              {row.label}{" "}
+              <span class="text-neutral-400 dark:text-neutral-500">
+                ({row.weight})
+              </span>
+            </span>
+            <span class="font-mono font-semibold text-neutral-900 dark:text-neutral-100">
+              {row.score}/100
+            </span>
+          </div>
+          <div class="mt-2 h-1.5 w-full rounded-full bg-neutral-100 dark:bg-neutral-900 overflow-hidden">
+            <div
+              class="h-full rounded-full bg-neutral-900 dark:bg-neutral-100"
+              style={`width: ${row.score}%`}
+            />
+          </div>
+          <p class="mt-2 text-xs text-neutral-500 dark:text-neutral-400">
+            {row.detail}
+          </p>
+        </div>
+      ))
+    }
+  </div>
+</section>

@@ -1,0 +1,99 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { SITE_CONFIG, getIssueSubmissionUrl } from "../config/site";
+
+const issueUrl = getIssueSubmissionUrl();
+---
+
+<BaseLayout
+  title="Submit or Sponsor a Tool"
+  description="Submit a lightweight open-source alternative to Git to Look for free via GitHub Issues, or fast-track and sponsor the directory via Polar."
+  canonicalPath="/submit"
+>
+  <section class="mx-auto max-w-5xl px-4 sm:px-6 pt-12 pb-16">
+    <div class="max-w-2xl">
+      <h1 class="text-3xl font-bold tracking-tight text-neutral-950 dark:text-neutral-50">
+        Submit or Sponsor
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed">
+        Every tool listed on Git to Look must be actively maintained, open-source, and documented with realistic idle RAM requirements.
+      </p>
+    </div>
+
+    <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div
+        class="rounded-lg border border-neutral-200 dark:border-neutral-800 bg-white dark:bg-neutral-950 p-6 flex flex-col justify-between"
+      >
+        <div>
+          <span
+            class="inline-flex items-center rounded border border-neutral-200 dark:border-neutral-800 px-2 py-0.5 text-xs font-mono text-neutral-600 dark:text-neutral-400"
+          >
+            $0 · Community Queue
+          </span>
+          <h2 class="mt-3 text-xl font-semibold text-neutral-950 dark:text-neutral-50">
+            Free Community Submission
+          </h2>
+          <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
+            Open a structured GitHub Issue with the repository URL, license, idle RAM footprint, and optional Docker Compose snippet. Reviewed by maintainers in community queue order.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs text-neutral-600 dark:text-neutral-400 list-disc list-inside">
+            <li>Zero cost, open PR &amp; issue curation</li>
+            <li>Daily automated GitHub Health Score syncing</li>
+            <li>Included in programmatic SaaS comparison tables</li>
+          </ul>
+        </div>
+
+        <a
+          href={issueUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-6 inline-flex items-center justify-center rounded-md border border-neutral-300 dark:border-neutral-700 px-4 py-2.5 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
+        >
+          Submit via GitHub Issue →
+        </a>
+      </div>
+
+      <div
+        class="rounded-lg border border-neutral-900 dark:border-neutral-200 bg-neutral-50/70 dark:bg-neutral-900/50 p-6 flex flex-col justify-between"
+      >
+        <div>
+          <span
+            class="inline-flex items-center rounded border border-neutral-900 dark:border-neutral-200 px-2 py-0.5 text-xs font-mono text-neutral-900 dark:text-neutral-100"
+          >
+            Fast-Track &amp; Sponsorship
+          </span>
+          <h2 class="mt-3 text-xl font-semibold text-neutral-950 dark:text-neutral-50">
+            Featured Listing or Directory Sponsor
+          </h2>
+          <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed">
+            Skip the review queue with a pinned Featured badge in matching categories and comparison tables, or claim the single non-intrusive homepage sponsor slot.
+          </p>
+          <ul class="mt-4 space-y-2 text-xs text-neutral-600 dark:text-neutral-400 list-disc list-inside">
+            <li>Expedited RAM &amp; Docker verification</li>
+            <li>Pinned placement on matching SaaS alternative pages</li>
+            <li>Checkout handled securely via Polar.sh</li>
+          </ul>
+        </div>
+
+        <div class="mt-6 flex flex-col gap-2.5">
+          <a
+            href={SITE_CONFIG.polar.featuredListingCheckoutUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-md bg-neutral-950 dark:bg-neutral-100 px-4 py-2.5 text-xs font-medium text-white dark:text-neutral-950 hover:opacity-90 transition-opacity"
+          >
+            Get a Featured Listing →
+          </a>
+          <a
+            href={SITE_CONFIG.polar.monthlySponsorCheckoutUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center rounded-md border border-neutral-300 dark:border-neutral-700 bg-white dark:bg-neutral-950 px-4 py-2.5 text-xs font-medium text-neutral-900 dark:text-neutral-100 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-colors"
+          >
+            Claim Homepage Sponsor Slot →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

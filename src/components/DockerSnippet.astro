@@ -1,0 +1,51 @@
+---
+export interface Props {
+  snippet: string;
+  toolName: string;
+}
+
+const { snippet, toolName } = Astro.props;
+---
+
+<div
+  class="rounded-lg border border-neutral-200 dark:border-neutral-800 bg-neutral-950 text-neutral-100 overflow-hidden"
+>
+  <div
+    class="flex items-center justify-between px-4 py-2.5 border-b border-neutral-800 bg-neutral-900/70"
+  >
+    <span class="text-xs font-mono text-neutral-300">
+      docker-compose.yml — {toolName}
+    </span>
+    <button
+      type="button"
+      data-copy-snippet={snippet}
+      class="copy-docker-btn inline-flex items-center gap-1.5 rounded border border-neutral-700 bg-neutral-800 px-2.5 py-1 text-xs font-medium text-neutral-200 hover:bg-neutral-700 transition-colors cursor-pointer"
+    >
+      Copy YAML
+    </button>
+  </div>
+  <pre class="p-4 text-xs leading-relaxed overflow-x-auto font-mono"><code>{snippet}</code></pre>
+</div>
+
+<script is:inline>
+  (() => {
+    const buttons = document.querySelectorAll(".copy-docker-btn");
+    buttons.forEach((btn) => {
+      if (btn.getAttribute("data-bound") === "true") return;
+      btn.setAttribute("data-bound", "true");
+      btn.addEventListener("click", async () => {
+        const text = btn.getAttribute("data-copy-snippet") || "";
+        try {
+          await navigator.clipboard.writeText(text);
+          const prev = btn.textContent;
+          btn.textContent = "Copied!";
+          setTimeout(() => {
+            btn.textContent = prev || "Copy YAML";
+          }, 1800);
+        } catch {
+          btn.textContent = "Copy failed";
+        }
+      });
+    });
+  })();
+</script>
