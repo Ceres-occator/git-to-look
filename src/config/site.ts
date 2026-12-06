@@ -4,8 +4,8 @@ export const SITE_CONFIG = {
   tagline: "Lightweight open-source alternatives you can actually run.",
   description:
     "Curated directory of low-resource, actively maintained open-source alternatives to paid SaaS tools—ranked by idle RAM, Docker readiness, license clarity, and GitHub health.",
-  url: "https://git-to-look.pages.dev",
-  githubRepo: "YOUR_USERNAME/git-to-look",
+  url: "https://git-to-look.git-to-look.workers.dev",
+  githubRepo: "Ceres-occator/git-to-look",
   affiliates: {
     railwayReferralCode: "YOUR_RAILWAY_CODE",
     digitalOceanRefUrl: "https://m.do.co/c/YOUR_DO_CODE",
