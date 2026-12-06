@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
   url: "https://git-to-look.git-to-look.workers.dev",
   githubRepo: "Ceres-occator/git-to-look",
   affiliates: {
-    railwayReferralCode: "abc123",
+    railwayReferralCode: "Scjm-R",
     digitalOceanRefUrl: "https://m.do.co/c/47e04736df13",
   },
   polar: {
