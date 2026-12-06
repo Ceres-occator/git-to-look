@@ -1,0 +1,32 @@
+{
+  "name": "git-to-look",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "npm run validate:data && npm run build:search && astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "validate:data": "tsx scripts/validate-data.ts",
+    "sync:github": "tsx scripts/sync-github.ts",
+    "build:search": "tsx scripts/build-search-index.ts",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "dependencies": {
+    "@astrojs/preact": "^4.1.0",
+    "@astrojs/sitemap": "^3.3.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "astro": "^5.5.0",
+    "minisearch": "^7.1.0",
+    "preact": "^10.26.0",
+    "tailwindcss": "^4.1.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "wrangler": "^4.0.0"
+  }
+}
