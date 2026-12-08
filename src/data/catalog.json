@@ -23,21 +23,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 72225,
-      "forks": 3635,
-      "open_issues": 10,
-      "closed_issues_90d": 93,
-      "opened_issues_90d": 6,
+      "stars": 72288,
+      "forks": 3640,
+      "open_issues": 11,
+      "closed_issues_90d": 91,
+      "opened_issues_90d": 7,
       "last_commit_date": "2026-12-06T15:52:40Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "1.37.5",
-      "latest_release_days_ago": 35,
+      "latest_release_days_ago": 36,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Rust",
       "health_score": 100,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -61,21 +61,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 67986,
-      "forks": 6250,
-      "open_issues": 41,
-      "closed_issues_90d": 1113,
-      "opened_issues_90d": 35,
-      "last_commit_date": "2026-12-05T23:09:21Z",
+      "stars": 68048,
+      "forks": 6260,
+      "open_issues": 40,
+      "closed_issues_90d": 1122,
+      "opened_issues_90d": 34,
+      "last_commit_date": "2026-12-07T10:22:19Z",
       "last_commit_days_ago": 1,
       "latest_release_tag": "v4.7.10",
-      "latest_release_days_ago": 8,
+      "latest_release_days_ago": 9,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "PHP",
       "health_score": 100,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -102,21 +102,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 17952,
-      "forks": 727,
-      "open_issues": 9,
+      "stars": 18000,
+      "forks": 726,
+      "open_issues": 10,
       "closed_issues_90d": 55,
-      "opened_issues_90d": 0,
-      "last_commit_date": "2026-12-06T15:55:11Z",
+      "opened_issues_90d": 1,
+      "last_commit_date": "2026-12-08T03:16:58Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v2.4.0",
-      "latest_release_days_ago": 1,
+      "latest_release_days_ago": 2,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Python",
       "health_score": 99,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -146,21 +146,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 40644,
-      "forks": 8764,
-      "open_issues": 32,
+      "stars": 40671,
+      "forks": 8773,
+      "open_issues": 33,
       "closed_issues_90d": 123,
-      "opened_issues_90d": 23,
+      "opened_issues_90d": 24,
       "last_commit_date": "2026-12-03T01:22:02Z",
-      "last_commit_days_ago": 4,
+      "last_commit_days_ago": 5,
       "latest_release_tag": "v3.5.1",
-      "latest_release_days_ago": 4,
+      "latest_release_days_ago": 5,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "TypeScript",
       "health_score": 99,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -187,21 +187,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 64934,
-      "forks": 5042,
-      "open_issues": 39,
+      "stars": 64952,
+      "forks": 5049,
+      "open_issues": 41,
       "closed_issues_90d": 147,
-      "opened_issues_90d": 39,
+      "opened_issues_90d": 41,
       "last_commit_date": "2026-12-07T10:18:08Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "26.11.3",
-      "latest_release_days_ago": 9,
+      "latest_release_days_ago": 10,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 98,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -228,21 +228,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 24601,
-      "forks": 2876,
+      "stars": 24609,
+      "forks": 2874,
       "open_issues": 55,
-      "closed_issues_90d": 158,
+      "closed_issues_90d": 157,
       "opened_issues_90d": 41,
       "last_commit_date": "2026-12-05T11:40:43Z",
-      "last_commit_days_ago": 2,
+      "last_commit_days_ago": 3,
       "latest_release_tag": "v7.0.0-beta.3",
-      "latest_release_days_ago": 8,
+      "latest_release_days_ago": 9,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 98,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -271,19 +271,19 @@
     "auto_synced": {
       "stars": 13345,
       "forks": 2652,
-      "open_issues": 111,
-      "closed_issues_90d": 139,
-      "opened_issues_90d": 25,
-      "last_commit_date": "2026-12-07T11:02:35Z",
+      "open_issues": 110,
+      "closed_issues_90d": 114,
+      "opened_issues_90d": 26,
+      "last_commit_date": "2026-12-08T12:36:53Z",
       "last_commit_days_ago": 0,
-      "latest_release_tag": "6.2.5",
+      "latest_release_tag": "6.2.7",
       "latest_release_days_ago": 0,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 98,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -309,21 +309,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 9099,
+      "stars": 9105,
       "forks": 741,
-      "open_issues": 3,
-      "closed_issues_90d": 34,
-      "opened_issues_90d": 3,
-      "last_commit_date": "2026-12-07T02:58:12Z",
+      "open_issues": 4,
+      "closed_issues_90d": 31,
+      "opened_issues_90d": 4,
+      "last_commit_date": "2026-12-08T08:26:45Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v3.0.8",
-      "latest_release_days_ago": 14,
+      "latest_release_days_ago": 15,
       "is_archived": false,
       "default_branch": "next",
       "primary_language": "TypeScript",
       "health_score": 98,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -351,21 +351,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 65690,
-      "forks": 5154,
+      "stars": 65697,
+      "forks": 5155,
       "open_issues": 131,
       "closed_issues_90d": 350,
       "opened_issues_90d": 131,
-      "last_commit_date": "2026-12-07T05:33:17Z",
+      "last_commit_date": "2026-12-08T12:13:13Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "2026.11.0",
-      "latest_release_days_ago": 11,
+      "latest_release_days_ago": 12,
       "is_archived": false,
       "default_branch": "develop",
       "primary_language": "TypeScript",
       "health_score": 97,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -391,21 +391,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 4056,
-      "forks": 589,
+      "stars": 4060,
+      "forks": 588,
       "open_issues": 17,
-      "closed_issues_90d": 24,
+      "closed_issues_90d": 25,
       "opened_issues_90d": 4,
-      "last_commit_date": "2026-12-06T12:20:13Z",
-      "last_commit_days_ago": 1,
+      "last_commit_date": "2026-12-07T17:41:32Z",
+      "last_commit_days_ago": 0,
       "latest_release_tag": "v2.8.7",
-      "latest_release_days_ago": 10,
+      "latest_release_days_ago": 11,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "PHP",
       "health_score": 97,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -433,20 +433,20 @@
     "verified_at": "2026-12-07",
     "auto_synced": {
       "stars": 5405,
-      "forks": 594,
-      "open_issues": 6,
-      "closed_issues_90d": 15,
-      "opened_issues_90d": 5,
-      "last_commit_date": "2026-12-07T11:49:13Z",
+      "forks": 595,
+      "open_issues": 5,
+      "closed_issues_90d": 16,
+      "opened_issues_90d": 4,
+      "last_commit_date": "2026-12-08T12:43:51Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v4.17.2",
-      "latest_release_days_ago": 13,
+      "latest_release_days_ago": 14,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
-      "health_score": 95,
+      "health_score": 96,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -473,21 +473,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 5653,
-      "forks": 448,
+      "stars": 5655,
+      "forks": 450,
       "open_issues": 36,
       "closed_issues_90d": 40,
       "opened_issues_90d": 12,
       "last_commit_date": "2026-12-07T08:06:15Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "v0.19.0",
-      "latest_release_days_ago": 2,
+      "latest_release_days_ago": 3,
       "is_archived": false,
       "default_branch": "next",
       "primary_language": "TypeScript",
       "health_score": 95,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -514,21 +514,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 16268,
-      "forks": 907,
+      "stars": 16271,
+      "forks": 910,
       "open_issues": 72,
       "closed_issues_90d": 22,
       "opened_issues_90d": 13,
       "last_commit_date": "2026-12-04T19:58:15Z",
-      "last_commit_days_ago": 2,
+      "last_commit_days_ago": 3,
       "latest_release_tag": "v3.2.0",
-      "latest_release_days_ago": 2,
+      "latest_release_days_ago": 3,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 94,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -552,21 +552,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 15207,
+      "stars": 15209,
       "forks": 1020,
       "open_issues": 173,
       "closed_issues_90d": 18,
       "opened_issues_90d": 10,
       "last_commit_date": "2026-12-06T19:42:30Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "v1.16.2",
-      "latest_release_days_ago": 3,
+      "latest_release_days_ago": 4,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "TypeScript",
       "health_score": 94,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -593,62 +593,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 27931,
-      "forks": 1243,
-      "open_issues": 283,
+      "stars": 27966,
+      "forks": 1248,
+      "open_issues": 285,
       "closed_issues_90d": 202,
-      "opened_issues_90d": 160,
+      "opened_issues_90d": 161,
       "last_commit_date": "2026-12-01T20:37:31Z",
-      "last_commit_days_ago": 5,
+      "last_commit_days_ago": 6,
       "latest_release_tag": "v0.21.2",
-      "latest_release_days_ago": 24,
+      "latest_release_days_ago": 25,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Go",
       "health_score": 93,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
-    }
-  },
-  {
-    "slug": "vikunja",
-    "name": "Vikunja",
-    "tagline": "Fast Go-powered to-do and project tracker with Kanban boards, Gantt, and CalDAV.",
-    "repo": "go-vikunja/vikunja",
-    "website": "https://vikunja.io",
-    "replaces": [
-      "jira"
-    ],
-    "category": "Project Tracking",
-    "license": "AGPL-3.0",
-    "license_type": "copyleft",
-    "min_ram_mb": 48,
-    "ram_notes": "Idle single Go binary with embedded SQLite.",
-    "has_docker_compose": true,
-    "docker_compose_snippet": "services:\n  vikunja:\n    image: vikunja/vikunja:latest\n    ports:\n      - \"3456:3456\"\n    volumes:\n      - ./vikunja-files:/app/vikunja/files\n      - ./vikunja-db:/db\n    restart: unless-stopped",
-    "free_tier_deploy": [
-      "Railway",
-      "Render"
-    ],
-    "railway_template_slug": "vikunja",
-    "is_featured": false,
-    "verified_at": "2026-12-07",
-    "auto_synced": {
-      "stars": 6285,
-      "forks": 897,
-      "open_issues": 198,
-      "closed_issues_90d": 85,
-      "opened_issues_90d": 55,
-      "last_commit_date": "2026-12-07T12:06:28Z",
-      "last_commit_days_ago": 0,
-      "latest_release_tag": "v2.8.0",
-      "latest_release_days_ago": 31,
-      "is_archived": false,
-      "default_branch": "main",
-      "primary_language": "Go",
-      "health_score": 92,
-      "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -675,62 +634,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 95290,
-      "forks": 8934,
+      "stars": 95347,
+      "forks": 8929,
       "open_issues": 751,
-      "closed_issues_90d": 166,
+      "closed_issues_90d": 163,
       "opened_issues_90d": 150,
       "last_commit_date": "2026-12-05T09:06:26Z",
-      "last_commit_days_ago": 2,
+      "last_commit_days_ago": 3,
       "latest_release_tag": "2.5.13",
-      "latest_release_days_ago": 6,
+      "latest_release_days_ago": 7,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "JavaScript",
       "health_score": 92,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
-    }
-  },
-  {
-    "slug": "planka",
-    "name": "Planka",
-    "tagline": "Clean real-time Kanban board alternative to Trello and Jira boards built with Node.js.",
-    "repo": "plankanban/planka",
-    "website": "https://planka.app",
-    "replaces": [
-      "jira"
-    ],
-    "category": "Project Tracking",
-    "license": "AGPL-3.0",
-    "license_type": "copyleft",
-    "min_ram_mb": 192,
-    "ram_notes": "Idle Node.js container + PostgreSQL database.",
-    "has_docker_compose": true,
-    "docker_compose_snippet": "services:\n  planka:\n    image: ghcr.io/plankanban/planka:latest\n    ports:\n      - \"1337:1337\"\n    environment:\n      BASE_URL: http://localhost:1337\n      DATABASE_URL: postgresql://postgres@db/planka\n      SECRET_KEY: replace-with-secret-key\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: planka\n      POSTGRES_HOST_AUTH_METHOD: trust\n    restart: unless-stopped",
-    "free_tier_deploy": [
-      "Supabase",
-      "Railway"
-    ],
-    "railway_template_slug": "planka",
-    "is_featured": false,
-    "verified_at": "2026-12-07",
-    "auto_synced": {
-      "stars": 12744,
-      "forks": 1405,
-      "open_issues": 360,
-      "closed_issues_90d": 64,
-      "opened_issues_90d": 13,
-      "last_commit_date": "2026-11-06T22:30:26Z",
-      "last_commit_days_ago": 30,
-      "latest_release_tag": "v2.3.1",
-      "latest_release_days_ago": 32,
-      "is_archived": false,
-      "default_branch": "master",
-      "primary_language": "JavaScript",
-      "health_score": 92,
-      "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -757,21 +675,62 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 15347,
+      "stars": 15349,
       "forks": 766,
-      "open_issues": 147,
+      "open_issues": 148,
       "closed_issues_90d": 25,
       "opened_issues_90d": 19,
       "last_commit_date": "2026-11-27T14:06:40Z",
-      "last_commit_days_ago": 9,
+      "last_commit_days_ago": 10,
       "latest_release_tag": "v12.5.1",
-      "latest_release_days_ago": 9,
+      "latest_release_days_ago": 10,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Java",
       "health_score": 92,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
+    }
+  },
+  {
+    "slug": "vikunja",
+    "name": "Vikunja",
+    "tagline": "Fast Go-powered to-do and project tracker with Kanban boards, Gantt, and CalDAV.",
+    "repo": "go-vikunja/vikunja",
+    "website": "https://vikunja.io",
+    "replaces": [
+      "jira"
+    ],
+    "category": "Project Tracking",
+    "license": "AGPL-3.0",
+    "license_type": "copyleft",
+    "min_ram_mb": 48,
+    "ram_notes": "Idle single Go binary with embedded SQLite.",
+    "has_docker_compose": true,
+    "docker_compose_snippet": "services:\n  vikunja:\n    image: vikunja/vikunja:latest\n    ports:\n      - \"3456:3456\"\n    volumes:\n      - ./vikunja-files:/app/vikunja/files\n      - ./vikunja-db:/db\n    restart: unless-stopped",
+    "free_tier_deploy": [
+      "Railway",
+      "Render"
+    ],
+    "railway_template_slug": "vikunja",
+    "is_featured": false,
+    "verified_at": "2026-12-07",
+    "auto_synced": {
+      "stars": 6302,
+      "forks": 901,
+      "open_issues": 199,
+      "closed_issues_90d": 85,
+      "opened_issues_90d": 56,
+      "last_commit_date": "2026-12-08T13:49:52Z",
+      "last_commit_days_ago": 0,
+      "latest_release_tag": "v2.8.0",
+      "latest_release_days_ago": 32,
+      "is_archived": false,
+      "default_branch": "main",
+      "primary_language": "Go",
+      "health_score": 91,
+      "health_status": "thriving",
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -798,21 +757,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 5463,
+      "stars": 5465,
       "forks": 463,
       "open_issues": 16,
-      "closed_issues_90d": 36,
+      "closed_issues_90d": 35,
       "opened_issues_90d": 5,
       "last_commit_date": "2026-11-22T12:18:47Z",
-      "last_commit_days_ago": 15,
+      "last_commit_days_ago": 16,
       "latest_release_tag": "v5.1.9",
-      "latest_release_days_ago": 16,
+      "latest_release_days_ago": 17,
       "is_archived": false,
       "default_branch": "develop",
       "primary_language": "PHP",
       "health_score": 91,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -838,21 +797,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 12324,
-      "forks": 2076,
+      "stars": 12323,
+      "forks": 2077,
       "open_issues": 39,
       "closed_issues_90d": 18,
       "opened_issues_90d": 4,
       "last_commit_date": "2026-12-06T19:20:16Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "1.10.6",
-      "latest_release_days_ago": 99,
+      "latest_release_days_ago": 100,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "PHP",
       "health_score": 91,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -876,21 +835,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 38938,
-      "forks": 3238,
-      "open_issues": 586,
-      "closed_issues_90d": 219,
-      "opened_issues_90d": 247,
-      "last_commit_date": "2026-12-07T12:22:59Z",
+      "stars": 38956,
+      "forks": 3245,
+      "open_issues": 587,
+      "closed_issues_90d": 215,
+      "opened_issues_90d": 246,
+      "last_commit_date": "2026-12-08T12:24:30Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v0.31.8",
-      "latest_release_days_ago": 3,
+      "latest_release_days_ago": 4,
       "is_archived": false,
       "default_branch": "canary",
       "primary_language": "TypeScript",
       "health_score": 91,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -916,21 +875,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 6448,
-      "forks": 802,
-      "open_issues": 1152,
+      "stars": 6456,
+      "forks": 804,
+      "open_issues": 1156,
       "closed_issues_90d": 347,
-      "opened_issues_90d": 255,
-      "last_commit_date": "2026-12-07T07:05:22Z",
+      "opened_issues_90d": 254,
+      "last_commit_date": "2026-12-08T13:57:31Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "3.0.0",
-      "latest_release_days_ago": 5,
+      "latest_release_days_ago": 6,
       "is_archived": false,
       "default_branch": "develop",
       "primary_language": "Python",
       "health_score": 91,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -957,21 +916,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 35950,
-      "forks": 1789,
-      "open_issues": 344,
+      "stars": 35966,
+      "forks": 1793,
+      "open_issues": 345,
       "closed_issues_90d": 92,
       "opened_issues_90d": 127,
       "last_commit_date": "2026-12-02T21:04:13Z",
-      "last_commit_days_ago": 4,
+      "last_commit_days_ago": 5,
       "latest_release_tag": "v2.38.3",
-      "latest_release_days_ago": 9,
+      "latest_release_days_ago": 10,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Go",
       "health_score": 90,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -998,21 +957,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 6752,
-      "forks": 569,
+      "stars": 6756,
+      "forks": 571,
       "open_issues": 241,
-      "closed_issues_90d": 223,
+      "closed_issues_90d": 222,
       "opened_issues_90d": 212,
       "last_commit_date": "2026-12-04T16:10:42Z",
-      "last_commit_days_ago": 2,
+      "last_commit_days_ago": 3,
       "latest_release_tag": "3.0.1",
-      "latest_release_days_ago": 11,
+      "latest_release_days_ago": 12,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 90,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1038,21 +997,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 63850,
-      "forks": 6641,
-      "open_issues": 784,
+      "stars": 63919,
+      "forks": 6657,
+      "open_issues": 786,
       "closed_issues_90d": 171,
-      "opened_issues_90d": 208,
-      "last_commit_date": "2026-12-03T20:18:51Z",
-      "last_commit_days_ago": 3,
+      "opened_issues_90d": 207,
+      "last_commit_date": "2026-12-08T12:28:54Z",
+      "last_commit_days_ago": 0,
       "latest_release_tag": "v1.5.1",
-      "latest_release_days_ago": 12,
+      "latest_release_days_ago": 13,
       "is_archived": false,
       "default_branch": "preview",
       "primary_language": "TypeScript",
       "health_score": 90,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1078,21 +1037,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 115949,
-      "forks": 15142,
-      "open_issues": 367,
-      "closed_issues_90d": 307,
-      "opened_issues_90d": 190,
-      "last_commit_date": "2026-12-07T11:06:15Z",
+      "stars": 116002,
+      "forks": 15141,
+      "open_issues": 365,
+      "closed_issues_90d": 319,
+      "opened_issues_90d": 189,
+      "last_commit_date": "2026-12-08T13:55:45Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v1.26.08",
-      "latest_release_days_ago": 121,
+      "latest_release_days_ago": 123,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "TypeScript",
       "health_score": 88,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1116,21 +1075,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 48771,
-      "forks": 3232,
-      "open_issues": 1394,
+      "stars": 48794,
+      "forks": 3237,
+      "open_issues": 1405,
       "closed_issues_90d": 154,
-      "opened_issues_90d": 341,
-      "last_commit_date": "2026-12-07T11:11:52Z",
+      "opened_issues_90d": 353,
+      "last_commit_date": "2026-12-08T09:21:22Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v4.4.0",
-      "latest_release_days_ago": 12,
+      "latest_release_days_ago": 13,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "JavaScript",
       "health_score": 87,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1157,21 +1116,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 13063,
-      "forks": 946,
-      "open_issues": 276,
-      "closed_issues_90d": 27,
+      "stars": 13071,
+      "forks": 947,
+      "open_issues": 277,
+      "closed_issues_90d": 26,
       "opened_issues_90d": 62,
       "last_commit_date": "2026-12-02T02:44:10Z",
-      "last_commit_days_ago": 5,
+      "last_commit_days_ago": 6,
       "latest_release_tag": "v5.38.0",
-      "latest_release_days_ago": 39,
+      "latest_release_days_ago": 40,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Go",
-      "health_score": 86,
+      "health_score": 85,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1198,21 +1157,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 81059,
-      "forks": 6292,
-      "open_issues": 617,
-      "closed_issues_90d": 21,
-      "opened_issues_90d": 82,
+      "stars": 81067,
+      "forks": 6295,
+      "open_issues": 613,
+      "closed_issues_90d": 18,
+      "opened_issues_90d": 77,
       "last_commit_date": "2026-11-27T13:31:55Z",
-      "last_commit_days_ago": 9,
+      "last_commit_days_ago": 11,
       "latest_release_tag": "2026.11.1",
-      "latest_release_days_ago": 7,
+      "latest_release_days_ago": 8,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
-      "health_score": 85,
+      "health_score": 84,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1239,21 +1198,62 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 22069,
-      "forks": 1372,
-      "open_issues": 108,
+      "stars": 22072,
+      "forks": 1373,
+      "open_issues": 109,
       "closed_issues_90d": 7,
-      "opened_issues_90d": 29,
+      "opened_issues_90d": 30,
       "last_commit_date": "2026-12-07T08:14:02Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "release.2026-12-06T21-15-34Z.4209",
-      "latest_release_days_ago": 0,
+      "latest_release_days_ago": 1,
       "is_archived": false,
       "default_branch": "develop",
       "primary_language": "TypeScript",
       "health_score": 84,
       "health_status": "thriving",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
+    }
+  },
+  {
+    "slug": "planka",
+    "name": "Planka",
+    "tagline": "Clean real-time Kanban board alternative to Trello and Jira boards built with Node.js.",
+    "repo": "plankanban/planka",
+    "website": "https://planka.app",
+    "replaces": [
+      "jira"
+    ],
+    "category": "Project Tracking",
+    "license": "AGPL-3.0",
+    "license_type": "copyleft",
+    "min_ram_mb": 192,
+    "ram_notes": "Idle Node.js container + PostgreSQL database.",
+    "has_docker_compose": true,
+    "docker_compose_snippet": "services:\n  planka:\n    image: ghcr.io/plankanban/planka:latest\n    ports:\n      - \"1337:1337\"\n    environment:\n      BASE_URL: http://localhost:1337\n      DATABASE_URL: postgresql://postgres@db/planka\n      SECRET_KEY: replace-with-secret-key\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: planka\n      POSTGRES_HOST_AUTH_METHOD: trust\n    restart: unless-stopped",
+    "free_tier_deploy": [
+      "Supabase",
+      "Railway"
+    ],
+    "railway_template_slug": "planka",
+    "is_featured": false,
+    "verified_at": "2026-12-07",
+    "auto_synced": {
+      "stars": 12743,
+      "forks": 1406,
+      "open_issues": 360,
+      "closed_issues_90d": 34,
+      "opened_issues_90d": 13,
+      "last_commit_date": "2026-11-06T22:30:26Z",
+      "last_commit_days_ago": 31,
+      "latest_release_tag": "v2.3.1",
+      "latest_release_days_ago": 33,
+      "is_archived": false,
+      "default_branch": "master",
+      "primary_language": "JavaScript",
+      "health_score": 81,
+      "health_status": "thriving",
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1280,13 +1280,13 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 14964,
-      "forks": 1015,
+      "stars": 14967,
+      "forks": 1016,
       "open_issues": 101,
       "closed_issues_90d": 14,
       "opened_issues_90d": 21,
       "last_commit_date": "2026-12-03T03:18:28Z",
-      "last_commit_days_ago": 4,
+      "last_commit_days_ago": 5,
       "latest_release_tag": null,
       "latest_release_days_ago": null,
       "is_archived": false,
@@ -1294,7 +1294,7 @@
       "primary_language": "Go",
       "health_score": 76,
       "health_status": "active",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1320,21 +1320,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 80090,
-      "forks": 6443,
-      "open_issues": 961,
-      "closed_issues_90d": 95,
-      "opened_issues_90d": 115,
+      "stars": 80131,
+      "forks": 6451,
+      "open_issues": 916,
+      "closed_issues_90d": 141,
+      "opened_issues_90d": 233,
       "last_commit_date": "2026-10-28T06:07:24Z",
-      "last_commit_days_ago": 40,
+      "last_commit_days_ago": 41,
       "latest_release_tag": "0.15.2",
-      "latest_release_days_ago": 0,
+      "latest_release_days_ago": 1,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Dart",
-      "health_score": 76,
+      "health_score": 75,
       "health_status": "active",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1360,13 +1360,13 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 25258,
-      "forks": 3424,
+      "stars": 25259,
+      "forks": 3422,
       "open_issues": 64,
       "closed_issues_90d": 8,
       "opened_issues_90d": 28,
       "last_commit_date": "2026-12-03T20:32:56Z",
-      "last_commit_days_ago": 3,
+      "last_commit_days_ago": 4,
       "latest_release_tag": null,
       "latest_release_days_ago": null,
       "is_archived": false,
@@ -1374,7 +1374,7 @@
       "primary_language": "TypeScript",
       "health_score": 72,
       "health_status": "active",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1401,21 +1401,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 50639,
-      "forks": 15848,
-      "open_issues": 1216,
-      "closed_issues_90d": 47,
-      "opened_issues_90d": 212,
+      "stars": 50666,
+      "forks": 15857,
+      "open_issues": 1219,
+      "closed_issues_90d": 46,
+      "opened_issues_90d": 215,
       "last_commit_date": "2026-11-13T19:35:06Z",
-      "last_commit_days_ago": 23,
+      "last_commit_days_ago": 24,
       "latest_release_tag": "v6.2.0",
-      "latest_release_days_ago": 280,
+      "latest_release_days_ago": 281,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 63,
       "health_status": "active",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1448,15 +1448,15 @@
       "closed_issues_90d": 0,
       "opened_issues_90d": 0,
       "last_commit_date": "2026-03-18T09:11:02Z",
-      "last_commit_days_ago": 264,
+      "last_commit_days_ago": 265,
       "latest_release_tag": "v1.3.1",
-      "latest_release_days_ago": 1405,
+      "latest_release_days_ago": 1406,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 38,
       "health_status": "stale",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1489,15 +1489,15 @@
       "closed_issues_90d": 0,
       "opened_issues_90d": 13,
       "last_commit_date": "2026-06-28T16:38:30Z",
-      "last_commit_days_ago": 161,
+      "last_commit_days_ago": 162,
       "latest_release_tag": "v0.6.2",
-      "latest_release_days_ago": 322,
+      "latest_release_days_ago": 323,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Go",
       "health_score": 33,
       "health_status": "stale",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1530,15 +1530,15 @@
       "closed_issues_90d": 0,
       "opened_issues_90d": 2,
       "last_commit_date": "2026-02-27T14:10:07Z",
-      "last_commit_days_ago": 282,
+      "last_commit_days_ago": 283,
       "latest_release_tag": "v3.3.2-beta",
-      "latest_release_days_ago": 362,
+      "latest_release_days_ago": 363,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 27,
       "health_status": "stale",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1565,21 +1565,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 35816,
-      "forks": 4214,
+      "stars": 35818,
+      "forks": 4220,
       "open_issues": 0,
       "closed_issues_90d": 0,
       "opened_issues_90d": 0,
       "last_commit_date": "2026-07-28T05:53:06Z",
-      "last_commit_days_ago": 132,
+      "last_commit_days_ago": 133,
       "latest_release_tag": "v2.63.23",
-      "latest_release_days_ago": 132,
+      "latest_release_days_ago": 133,
       "is_archived": true,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 0,
       "health_status": "archived",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   },
   {
@@ -1607,21 +1607,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 61630,
-      "forks": 3774,
+      "stars": 61629,
+      "forks": 3777,
       "open_issues": 1,
-      "closed_issues_90d": 32,
+      "closed_issues_90d": 31,
       "opened_issues_90d": 1,
       "last_commit_date": "2026-10-26T18:07:11Z",
-      "last_commit_days_ago": 41,
+      "last_commit_days_ago": 42,
       "latest_release_tag": "v0.40.6",
-      "latest_release_days_ago": 45,
+      "latest_release_days_ago": 46,
       "is_archived": true,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 0,
       "health_status": "archived",
-      "synced_at": "2026-12-07T12:47:13.818Z"
+      "synced_at": "2026-12-08T13:58:43.266Z"
     }
   }
 ]
