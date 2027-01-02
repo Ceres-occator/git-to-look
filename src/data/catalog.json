@@ -23,21 +23,59 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 73645,
-      "forks": 3721,
+      "stars": 73689,
+      "forks": 3723,
       "open_issues": 11,
-      "closed_issues_90d": 93,
+      "closed_issues_90d": 92,
       "opened_issues_90d": 9,
       "last_commit_date": "2026-12-31T11:42:23Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "1.38.0",
-      "latest_release_days_ago": 11,
+      "latest_release_days_ago": 12,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Rust",
       "health_score": 100,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
+    }
+  },
+  {
+    "slug": "coolify",
+    "name": "Coolify",
+    "tagline": "Self-hostable Heroku, Netlify, and Vercel alternative for deploying apps and databases.",
+    "repo": "coollabsio/coolify",
+    "website": "https://coolify.io",
+    "replaces": [
+      "vercel"
+    ],
+    "category": "Self-Host PaaS",
+    "license": "Apache-2.0",
+    "license_type": "permissive",
+    "min_ram_mb": 512,
+    "ram_notes": "Control plane idles around 400–512 MB; 2 GB VPS recommended when building images.",
+    "has_docker_compose": true,
+    "docker_compose_snippet": "services:\n  coolify:\n    image: ghcr.io/coollabsio/coolify:latest\n    ports:\n      - \"8000:8080\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - coolify-data:/data/coolify\n    restart: unless-stopped\nvolumes:\n  coolify-data:",
+    "free_tier_deploy": [],
+    "railway_template_slug": null,
+    "is_featured": false,
+    "verified_at": "2026-12-07",
+    "auto_synced": {
+      "stars": 68919,
+      "forks": 6379,
+      "open_issues": 154,
+      "closed_issues_90d": 1005,
+      "opened_issues_90d": 149,
+      "last_commit_date": "2027-01-01T19:46:25Z",
+      "last_commit_days_ago": 0,
+      "latest_release_tag": "v4.7.13",
+      "latest_release_days_ago": 14,
+      "is_archived": false,
+      "default_branch": "main",
+      "primary_language": "PHP",
+      "health_score": 100,
+      "health_status": "thriving",
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -64,59 +102,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 65413,
-      "forks": 5161,
-      "open_issues": 29,
+      "stars": 65425,
+      "forks": 5169,
+      "open_issues": 31,
       "closed_issues_90d": 170,
-      "opened_issues_90d": 29,
-      "last_commit_date": "2026-12-31T02:33:12Z",
-      "last_commit_days_ago": 1,
+      "opened_issues_90d": 31,
+      "last_commit_date": "2027-01-02T01:00:25Z",
+      "last_commit_days_ago": 0,
       "latest_release_tag": "26.11.3",
-      "latest_release_days_ago": 34,
+      "latest_release_days_ago": 35,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Go",
-      "health_score": 100,
+      "health_score": 99,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
-    }
-  },
-  {
-    "slug": "coolify",
-    "name": "Coolify",
-    "tagline": "Self-hostable Heroku, Netlify, and Vercel alternative for deploying apps and databases.",
-    "repo": "coollabsio/coolify",
-    "website": "https://coolify.io",
-    "replaces": [
-      "vercel"
-    ],
-    "category": "Self-Host PaaS",
-    "license": "Apache-2.0",
-    "license_type": "permissive",
-    "min_ram_mb": 512,
-    "ram_notes": "Control plane idles around 400–512 MB; 2 GB VPS recommended when building images.",
-    "has_docker_compose": true,
-    "docker_compose_snippet": "services:\n  coolify:\n    image: ghcr.io/coollabsio/coolify:latest\n    ports:\n      - \"8000:8080\"\n    volumes:\n      - /var/run/docker.sock:/var/run/docker.sock\n      - coolify-data:/data/coolify\n    restart: unless-stopped\nvolumes:\n  coolify-data:",
-    "free_tier_deploy": [],
-    "railway_template_slug": null,
-    "is_featured": false,
-    "verified_at": "2026-12-07",
-    "auto_synced": {
-      "stars": 68890,
-      "forks": 6375,
-      "open_issues": 101,
-      "closed_issues_90d": 996,
-      "opened_issues_90d": 96,
-      "last_commit_date": "2026-12-31T21:28:26Z",
-      "last_commit_days_ago": 0,
-      "latest_release_tag": "v4.7.13",
-      "latest_release_days_ago": 13,
-      "is_archived": false,
-      "default_branch": "main",
-      "primary_language": "PHP",
-      "health_score": 100,
-      "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -143,62 +143,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 18343,
-      "forks": 803,
-      "open_issues": 13,
-      "closed_issues_90d": 61,
+      "stars": 18354,
+      "forks": 807,
+      "open_issues": 12,
+      "closed_issues_90d": 60,
       "opened_issues_90d": 6,
-      "last_commit_date": "2026-12-31T21:38:07Z",
+      "last_commit_date": "2027-01-02T03:19:50Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v2.5.0",
-      "latest_release_days_ago": 1,
+      "latest_release_days_ago": 2,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Python",
       "health_score": 99,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
-    }
-  },
-  {
-    "slug": "listmonk",
-    "name": "listmonk",
-    "tagline": "High-performance self-hosted newsletter and mailing list manager in a single Go binary.",
-    "repo": "knadh/listmonk",
-    "website": "https://listmonk.app",
-    "replaces": [
-      "mailchimp"
-    ],
-    "category": "Email / Newsletters",
-    "license": "AGPL-3.0",
-    "license_type": "copyleft",
-    "min_ram_mb": 128,
-    "ram_notes": "Idle Go app (~30 MB) plus PostgreSQL (~90 MB).",
-    "has_docker_compose": true,
-    "docker_compose_snippet": "services:\n  listmonk:\n    image: listmonk/listmonk:latest\n    ports:\n      - \"9000:9000\"\n    environment:\n      LISTMONK_app__address: 0.0.0.0:9000\n      LISTMONK_db__host: db\n      LISTMONK_db__user: listmonk\n      LISTMONK_db__password: listmonk\n      LISTMONK_db__database: listmonk\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_USER: listmonk\n      POSTGRES_PASSWORD: listmonk\n      POSTGRES_DB: listmonk\n    restart: unless-stopped",
-    "free_tier_deploy": [
-      "Supabase",
-      "Railway"
-    ],
-    "railway_template_slug": "listmonk",
-    "is_featured": false,
-    "verified_at": "2026-12-07",
-    "auto_synced": {
-      "stars": 24932,
-      "forks": 2951,
-      "open_issues": 53,
-      "closed_issues_90d": 181,
-      "opened_issues_90d": 41,
-      "last_commit_date": "2026-12-31T18:48:57Z",
-      "last_commit_days_ago": 0,
-      "latest_release_tag": "v7.0.0-beta.3",
-      "latest_release_days_ago": 33,
-      "is_archived": false,
-      "default_branch": "master",
-      "primary_language": "Go",
-      "health_score": 99,
-      "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -225,21 +184,106 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 22152,
+      "stars": 22155,
       "forks": 1377,
       "open_issues": 61,
       "closed_issues_90d": 67,
-      "opened_issues_90d": 12,
+      "opened_issues_90d": 13,
       "last_commit_date": "2026-12-31T11:29:04Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "release.2026-12-30T12-41-50Z.4572",
-      "latest_release_days_ago": 1,
+      "latest_release_days_ago": 2,
       "is_archived": false,
       "default_branch": "develop",
       "primary_language": "TypeScript",
       "health_score": 99,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
+    }
+  },
+  {
+    "slug": "listmonk",
+    "name": "listmonk",
+    "tagline": "High-performance self-hosted newsletter and mailing list manager in a single Go binary.",
+    "repo": "knadh/listmonk",
+    "website": "https://listmonk.app",
+    "replaces": [
+      "mailchimp"
+    ],
+    "category": "Email / Newsletters",
+    "license": "AGPL-3.0",
+    "license_type": "copyleft",
+    "min_ram_mb": 128,
+    "ram_notes": "Idle Go app (~30 MB) plus PostgreSQL (~90 MB).",
+    "has_docker_compose": true,
+    "docker_compose_snippet": "services:\n  listmonk:\n    image: listmonk/listmonk:latest\n    ports:\n      - \"9000:9000\"\n    environment:\n      LISTMONK_app__address: 0.0.0.0:9000\n      LISTMONK_db__host: db\n      LISTMONK_db__user: listmonk\n      LISTMONK_db__password: listmonk\n      LISTMONK_db__database: listmonk\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_USER: listmonk\n      POSTGRES_PASSWORD: listmonk\n      POSTGRES_DB: listmonk\n    restart: unless-stopped",
+    "free_tier_deploy": [
+      "Supabase",
+      "Railway"
+    ],
+    "railway_template_slug": "listmonk",
+    "is_featured": false,
+    "verified_at": "2026-12-07",
+    "auto_synced": {
+      "stars": 24945,
+      "forks": 2954,
+      "open_issues": 56,
+      "closed_issues_90d": 181,
+      "opened_issues_90d": 44,
+      "last_commit_date": "2026-12-31T18:48:57Z",
+      "last_commit_days_ago": 1,
+      "latest_release_tag": "v7.0.0-beta.3",
+      "latest_release_days_ago": 34,
+      "is_archived": false,
+      "default_branch": "master",
+      "primary_language": "Go",
+      "health_score": 98,
+      "health_status": "thriving",
+      "synced_at": "2027-01-02T09:57:31.999Z"
+    }
+  },
+  {
+    "slug": "umami",
+    "name": "Umami",
+    "tagline": "Simple, fast, privacy-focused web analytics alternative to Google Analytics.",
+    "repo": "umami-software/umami",
+    "website": "https://umami.is",
+    "replaces": [
+      "google-analytics",
+      "plausible",
+      "mixpanel"
+    ],
+    "category": "Analytics",
+    "license": "MIT",
+    "license_type": "permissive",
+    "min_ram_mb": 256,
+    "ram_notes": "Idle with PostgreSQL backend in Docker.",
+    "has_docker_compose": true,
+    "docker_compose_snippet": "services:\n  umami:\n    image: ghcr.io/umami-software/umami:postgresql-latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://umami:umami@db:5432/umami\n      APP_SECRET: replace-with-random-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: umami\n      POSTGRES_USER: umami\n      POSTGRES_PASSWORD: umami\n    volumes:\n      - umami-db:/var/lib/postgresql/data\n    restart: unless-stopped\nvolumes:\n  umami-db:",
+    "free_tier_deploy": [
+      "Supabase",
+      "Railway",
+      "Render"
+    ],
+    "railway_template_slug": "umami",
+    "is_featured": false,
+    "verified_at": "2026-12-07",
+    "auto_synced": {
+      "stars": 41196,
+      "forks": 9005,
+      "open_issues": 44,
+      "closed_issues_90d": 145,
+      "opened_issues_90d": 36,
+      "last_commit_date": "2027-01-01T22:33:02Z",
+      "last_commit_days_ago": 0,
+      "latest_release_tag": "v3.6.0",
+      "latest_release_days_ago": 0,
+      "is_archived": false,
+      "default_branch": "master",
+      "primary_language": "TypeScript",
+      "health_score": 98,
+      "health_status": "thriving",
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -266,12 +310,12 @@
     "verified_at": "2026-12-07",
     "auto_synced": {
       "stars": 9149,
-      "forks": 756,
+      "forks": 757,
       "open_issues": 5,
       "closed_issues_90d": 50,
       "opened_issues_90d": 5,
       "last_commit_date": "2026-12-31T09:48:19Z",
-      "last_commit_days_ago": 1,
+      "last_commit_days_ago": 2,
       "latest_release_tag": "v3.0.8",
       "latest_release_days_ago": 39,
       "is_archived": false,
@@ -279,7 +323,7 @@
       "primary_language": "TypeScript",
       "health_score": 98,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -312,15 +356,15 @@
       "closed_issues_90d": 43,
       "opened_issues_90d": 7,
       "last_commit_date": "2026-12-20T11:20:37Z",
-      "last_commit_days_ago": 11,
+      "last_commit_days_ago": 12,
       "latest_release_tag": "v5.2.1",
-      "latest_release_days_ago": 12,
+      "latest_release_days_ago": 13,
       "is_archived": false,
       "default_branch": "develop",
       "primary_language": "PHP",
       "health_score": 97,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -344,21 +388,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 39362,
-      "forks": 3326,
-      "open_issues": 404,
-      "closed_issues_90d": 461,
-      "opened_issues_90d": 176,
-      "last_commit_date": "2027-01-01T09:20:34Z",
+      "stars": 39375,
+      "forks": 3335,
+      "open_issues": 410,
+      "closed_issues_90d": 465,
+      "opened_issues_90d": 183,
+      "last_commit_date": "2027-01-02T05:55:00Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v0.32.3",
-      "latest_release_days_ago": 0,
+      "latest_release_days_ago": 1,
       "is_archived": false,
       "default_branch": "canary",
       "primary_language": "TypeScript",
       "health_score": 97,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -385,21 +429,61 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 13476,
+      "stars": 13481,
       "forks": 2687,
       "open_issues": 108,
       "closed_issues_90d": 111,
       "opened_issues_90d": 27,
       "last_commit_date": "2026-12-31T18:39:53Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "6.3.2",
-      "latest_release_days_ago": 8,
+      "latest_release_days_ago": 9,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 97,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
+    }
+  },
+  {
+    "slug": "opnform",
+    "name": "OpnForm",
+    "tagline": "Fast, clean open-source form builder with Notion-like editing and custom webhooks.",
+    "repo": "JhumanJ/OpnForm",
+    "website": "https://opnform.com",
+    "replaces": [
+      "typeform"
+    ],
+    "category": "Forms",
+    "license": "GPL-3.0",
+    "license_type": "copyleft",
+    "min_ram_mb": 512,
+    "ram_notes": "Idle Laravel API + Nuxt frontend + PostgreSQL.",
+    "has_docker_compose": true,
+    "docker_compose_snippet": "services:\n  opnform:\n    image: jhumanj/opnform:latest\n    ports:\n      - \"80:80\"\n    environment:\n      DB_CONNECTION: pgsql\n      DB_HOST: db\n      DB_DATABASE: opnform\n      DB_PASSWORD: secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: opnform\n      POSTGRES_PASSWORD: secret\n    restart: unless-stopped",
+    "free_tier_deploy": [
+      "Railway"
+    ],
+    "railway_template_slug": null,
+    "is_featured": false,
+    "verified_at": "2026-12-07",
+    "auto_synced": {
+      "stars": 4112,
+      "forks": 600,
+      "open_issues": 18,
+      "closed_issues_90d": 28,
+      "opened_issues_90d": 5,
+      "last_commit_date": "2027-01-02T09:05:48Z",
+      "last_commit_days_ago": 0,
+      "latest_release_tag": "v2.10.0",
+      "latest_release_days_ago": 5,
+      "is_archived": false,
+      "default_branch": "main",
+      "primary_language": "PHP",
+      "health_score": 97,
+      "health_status": "thriving",
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -427,61 +511,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 65880,
+      "stars": 65887,
       "forks": 5194,
       "open_issues": 145,
       "closed_issues_90d": 347,
       "opened_issues_90d": 145,
       "last_commit_date": "2026-12-31T10:54:59Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "2026.12.0",
-      "latest_release_days_ago": 14,
+      "latest_release_days_ago": 15,
       "is_archived": false,
       "default_branch": "develop",
       "primary_language": "TypeScript",
       "health_score": 96,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
-    }
-  },
-  {
-    "slug": "opnform",
-    "name": "OpnForm",
-    "tagline": "Fast, clean open-source form builder with Notion-like editing and custom webhooks.",
-    "repo": "JhumanJ/OpnForm",
-    "website": "https://opnform.com",
-    "replaces": [
-      "typeform"
-    ],
-    "category": "Forms",
-    "license": "GPL-3.0",
-    "license_type": "copyleft",
-    "min_ram_mb": 512,
-    "ram_notes": "Idle Laravel API + Nuxt frontend + PostgreSQL.",
-    "has_docker_compose": true,
-    "docker_compose_snippet": "services:\n  opnform:\n    image: jhumanj/opnform:latest\n    ports:\n      - \"80:80\"\n    environment:\n      DB_CONNECTION: pgsql\n      DB_HOST: db\n      DB_DATABASE: opnform\n      DB_PASSWORD: secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: opnform\n      POSTGRES_PASSWORD: secret\n    restart: unless-stopped",
-    "free_tier_deploy": [
-      "Railway"
-    ],
-    "railway_template_slug": null,
-    "is_featured": false,
-    "verified_at": "2026-12-07",
-    "auto_synced": {
-      "stars": 4095,
-      "forks": 598,
-      "open_issues": 19,
-      "closed_issues_90d": 27,
-      "opened_issues_90d": 6,
-      "last_commit_date": "2026-12-31T11:17:46Z",
-      "last_commit_days_ago": 0,
-      "latest_release_tag": "v2.10.0",
-      "latest_release_days_ago": 4,
-      "is_archived": false,
-      "default_branch": "main",
-      "primary_language": "PHP",
-      "health_score": 96,
-      "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -508,21 +552,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 28633,
-      "forks": 1306,
-      "open_issues": 227,
-      "closed_issues_90d": 285,
-      "opened_issues_90d": 145,
-      "last_commit_date": "2026-12-29T16:34:12Z",
-      "last_commit_days_ago": 2,
+      "stars": 28674,
+      "forks": 1311,
+      "open_issues": 229,
+      "closed_issues_90d": 284,
+      "opened_issues_90d": 148,
+      "last_commit_date": "2027-01-02T09:25:31Z",
+      "last_commit_days_ago": 0,
       "latest_release_tag": "v0.22.0",
-      "latest_release_days_ago": 2,
+      "latest_release_days_ago": 3,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Go",
       "health_score": 95,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -550,20 +594,20 @@
     "verified_at": "2026-12-07",
     "auto_synced": {
       "stars": 5415,
-      "forks": 609,
+      "forks": 610,
       "open_issues": 5,
       "closed_issues_90d": 16,
       "opened_issues_90d": 5,
-      "last_commit_date": "2026-12-31T20:37:54Z",
+      "last_commit_date": "2027-01-01T13:41:47Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v4.18.0",
-      "latest_release_days_ago": 17,
+      "latest_release_days_ago": 18,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 95,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -590,21 +634,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 5696,
+      "stars": 5698,
       "forks": 456,
       "open_issues": 24,
       "closed_issues_90d": 55,
       "opened_issues_90d": 24,
       "last_commit_date": "2026-12-31T08:06:55Z",
-      "last_commit_days_ago": 1,
+      "last_commit_days_ago": 2,
       "latest_release_tag": "v0.21.0",
-      "latest_release_days_ago": 8,
+      "latest_release_days_ago": 9,
       "is_archived": false,
       "default_branch": "next",
       "primary_language": "TypeScript",
       "health_score": 93,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -630,21 +674,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 12335,
+      "stars": 12337,
       "forks": 2073,
       "open_issues": 39,
       "closed_issues_90d": 15,
       "opened_issues_90d": 1,
       "last_commit_date": "2026-12-21T20:57:10Z",
-      "last_commit_days_ago": 10,
+      "last_commit_days_ago": 11,
       "latest_release_tag": "1.10.6",
-      "latest_release_days_ago": 124,
+      "latest_release_days_ago": 125,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "PHP",
       "health_score": 92,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -671,21 +715,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 96147,
-      "forks": 9021,
+      "stars": 96195,
+      "forks": 9025,
       "open_issues": 758,
-      "closed_issues_90d": 163,
+      "closed_issues_90d": 164,
       "opened_issues_90d": 139,
       "last_commit_date": "2026-12-30T16:11:34Z",
-      "last_commit_days_ago": 1,
+      "last_commit_days_ago": 2,
       "latest_release_tag": "2.5.14",
-      "latest_release_days_ago": 1,
+      "latest_release_days_ago": 2,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "JavaScript",
       "health_score": 92,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -709,21 +753,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 15224,
-      "forks": 1019,
+      "stars": 15226,
+      "forks": 1018,
       "open_issues": 171,
       "closed_issues_90d": 16,
       "opened_issues_90d": 13,
-      "last_commit_date": "2027-01-01T06:32:56Z",
+      "last_commit_date": "2027-01-01T17:54:52Z",
       "last_commit_days_ago": 0,
-      "latest_release_tag": "v1.17.1",
+      "latest_release_tag": "v1.17.2",
       "latest_release_days_ago": 0,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "TypeScript",
       "health_score": 92,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -750,21 +794,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 36644,
-      "forks": 1875,
-      "open_issues": 343,
-      "closed_issues_90d": 143,
+      "stars": 36852,
+      "forks": 1891,
+      "open_issues": 342,
+      "closed_issues_90d": 146,
       "opened_issues_90d": 155,
-      "last_commit_date": "2027-01-01T03:40:06Z",
+      "last_commit_date": "2027-01-02T02:45:44Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v2.41.0",
-      "latest_release_days_ago": 1,
+      "latest_release_days_ago": 2,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Go",
       "health_score": 91,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -791,61 +835,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 6526,
-      "forks": 967,
-      "open_issues": 213,
-      "closed_issues_90d": 93,
-      "opened_issues_90d": 70,
+      "stars": 6538,
+      "forks": 973,
+      "open_issues": 216,
+      "closed_issues_90d": 94,
+      "opened_issues_90d": 73,
       "last_commit_date": "2026-12-27T22:17:35Z",
-      "last_commit_days_ago": 4,
+      "last_commit_days_ago": 5,
       "latest_release_tag": "v2.9.1",
-      "latest_release_days_ago": 13,
+      "latest_release_days_ago": 14,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Go",
       "health_score": 91,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
-    }
-  },
-  {
-    "slug": "baserow",
-    "name": "Baserow",
-    "tagline": "No-code collaborative database and Airtable alternative built with Django and Nuxt.",
-    "repo": "baserow/baserow",
-    "website": "https://baserow.io",
-    "replaces": [
-      "airtable"
-    ],
-    "category": "Spreadsheets / DB",
-    "license": "MIT",
-    "license_type": "permissive",
-    "min_ram_mb": 768,
-    "ram_notes": "Idle all-in-one container including Postgres, Redis, and Celery.",
-    "has_docker_compose": true,
-    "docker_compose_snippet": "services:\n  baserow:\n    image: baserow/baserow:latest\n    ports:\n      - \"80:80\"\n    environment:\n      BASEROW_PUBLIC_URL: http://localhost\n    volumes:\n      - baserow_data:/baserow/data\n    restart: unless-stopped\nvolumes:\n  baserow_data:",
-    "free_tier_deploy": [
-      "Railway"
-    ],
-    "railway_template_slug": "baserow",
-    "is_featured": false,
-    "verified_at": "2026-12-07",
-    "auto_synced": {
-      "stars": 6636,
-      "forks": 815,
-      "open_issues": 1188,
-      "closed_issues_90d": 302,
-      "opened_issues_90d": 244,
-      "last_commit_date": "2026-12-30T14:32:52Z",
-      "last_commit_days_ago": 1,
-      "latest_release_tag": "3.0.3",
-      "latest_release_days_ago": 1,
-      "is_archived": false,
-      "default_branch": "develop",
-      "primary_language": "Python",
-      "health_score": 91,
-      "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -872,21 +876,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 16662,
+      "stars": 16668,
       "forks": 941,
       "open_issues": 78,
       "closed_issues_90d": 20,
       "opened_issues_90d": 23,
       "last_commit_date": "2026-12-22T15:47:52Z",
-      "last_commit_days_ago": 9,
+      "last_commit_days_ago": 10,
       "latest_release_tag": "v3.2.0",
-      "latest_release_days_ago": 27,
+      "latest_release_days_ago": 28,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 90,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -919,15 +923,95 @@
       "closed_issues_90d": 18,
       "opened_issues_90d": 20,
       "last_commit_date": "2026-12-18T20:12:46Z",
-      "last_commit_days_ago": 13,
+      "last_commit_days_ago": 14,
       "latest_release_tag": "v12.6.0",
-      "latest_release_days_ago": 13,
+      "latest_release_days_ago": 14,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Java",
       "health_score": 90,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
+    }
+  },
+  {
+    "slug": "baserow",
+    "name": "Baserow",
+    "tagline": "No-code collaborative database and Airtable alternative built with Django and Nuxt.",
+    "repo": "baserow/baserow",
+    "website": "https://baserow.io",
+    "replaces": [
+      "airtable"
+    ],
+    "category": "Spreadsheets / DB",
+    "license": "MIT",
+    "license_type": "permissive",
+    "min_ram_mb": 768,
+    "ram_notes": "Idle all-in-one container including Postgres, Redis, and Celery.",
+    "has_docker_compose": true,
+    "docker_compose_snippet": "services:\n  baserow:\n    image: baserow/baserow:latest\n    ports:\n      - \"80:80\"\n    environment:\n      BASEROW_PUBLIC_URL: http://localhost\n    volumes:\n      - baserow_data:/baserow/data\n    restart: unless-stopped\nvolumes:\n  baserow_data:",
+    "free_tier_deploy": [
+      "Railway"
+    ],
+    "railway_template_slug": "baserow",
+    "is_featured": false,
+    "verified_at": "2026-12-07",
+    "auto_synced": {
+      "stars": 6638,
+      "forks": 816,
+      "open_issues": 1202,
+      "closed_issues_90d": 302,
+      "opened_issues_90d": 259,
+      "last_commit_date": "2026-12-30T14:32:52Z",
+      "last_commit_days_ago": 2,
+      "latest_release_tag": "3.0.3",
+      "latest_release_days_ago": 2,
+      "is_archived": false,
+      "default_branch": "develop",
+      "primary_language": "Python",
+      "health_score": 90,
+      "health_status": "thriving",
+      "synced_at": "2027-01-02T09:57:31.999Z"
+    }
+  },
+  {
+    "slug": "plane",
+    "name": "Plane",
+    "tagline": "Modern open-source issue tracking, sprints, and roadmaps alternative to Jira and Linear.",
+    "repo": "makeplane/plane",
+    "website": "https://plane.so",
+    "replaces": [
+      "jira"
+    ],
+    "category": "Project Tracking",
+    "license": "AGPL-3.0",
+    "license_type": "copyleft",
+    "min_ram_mb": 1024,
+    "ram_notes": "Idle minimal API + Web + PostgreSQL + Redis stack.",
+    "has_docker_compose": true,
+    "docker_compose_snippet": "services:\n  plane-web:\n    image: makeplane/plane-frontend:stable\n    ports:\n      - \"3000:3000\"\n    restart: unless-stopped\n  plane-api:\n    image: makeplane/plane-backend:stable\n    environment:\n      DATABASE_URL: postgres://plane:plane@db:5432/plane\n      REDIS_URL: redis://redis:6379\n    depends_on:\n      - db\n      - redis\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: plane\n      POSTGRES_USER: plane\n      POSTGRES_PASSWORD: plane\n    restart: unless-stopped\n  redis:\n    image: redis:7-alpine\n    restart: unless-stopped",
+    "free_tier_deploy": [
+      "Railway"
+    ],
+    "railway_template_slug": "plane",
+    "is_featured": false,
+    "verified_at": "2026-12-07",
+    "auto_synced": {
+      "stars": 64929,
+      "forks": 6876,
+      "open_issues": 839,
+      "closed_issues_90d": 192,
+      "opened_issues_90d": 294,
+      "last_commit_date": "2027-01-01T16:43:43Z",
+      "last_commit_days_ago": 0,
+      "latest_release_tag": "v1.5.3",
+      "latest_release_days_ago": 11,
+      "is_archived": false,
+      "default_branch": "preview",
+      "primary_language": "TypeScript",
+      "health_score": 89,
+      "health_status": "thriving",
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -954,105 +1038,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 6950,
+      "stars": 6953,
       "forks": 613,
-      "open_issues": 281,
+      "open_issues": 285,
       "closed_issues_90d": 221,
-      "opened_issues_90d": 252,
-      "last_commit_date": "2027-01-01T08:00:16Z",
+      "opened_issues_90d": 256,
+      "last_commit_date": "2027-01-01T12:56:23Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "3.0.1",
-      "latest_release_days_ago": 35,
+      "latest_release_days_ago": 36,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
-      "health_score": 89,
-      "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
-    }
-  },
-  {
-    "slug": "plane",
-    "name": "Plane",
-    "tagline": "Modern open-source issue tracking, sprints, and roadmaps alternative to Jira and Linear.",
-    "repo": "makeplane/plane",
-    "website": "https://plane.so",
-    "replaces": [
-      "jira"
-    ],
-    "category": "Project Tracking",
-    "license": "AGPL-3.0",
-    "license_type": "copyleft",
-    "min_ram_mb": 1024,
-    "ram_notes": "Idle minimal API + Web + PostgreSQL + Redis stack.",
-    "has_docker_compose": true,
-    "docker_compose_snippet": "services:\n  plane-web:\n    image: makeplane/plane-frontend:stable\n    ports:\n      - \"3000:3000\"\n    restart: unless-stopped\n  plane-api:\n    image: makeplane/plane-backend:stable\n    environment:\n      DATABASE_URL: postgres://plane:plane@db:5432/plane\n      REDIS_URL: redis://redis:6379\n    depends_on:\n      - db\n      - redis\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: plane\n      POSTGRES_USER: plane\n      POSTGRES_PASSWORD: plane\n    restart: unless-stopped\n  redis:\n    image: redis:7-alpine\n    restart: unless-stopped",
-    "free_tier_deploy": [
-      "Railway"
-    ],
-    "railway_template_slug": "plane",
-    "is_featured": false,
-    "verified_at": "2026-12-07",
-    "auto_synced": {
-      "stars": 64897,
-      "forks": 6867,
-      "open_issues": 839,
-      "closed_issues_90d": 192,
-      "opened_issues_90d": 294,
-      "last_commit_date": "2026-12-31T08:29:33Z",
-      "last_commit_days_ago": 1,
-      "latest_release_tag": "v1.5.3",
-      "latest_release_days_ago": 10,
-      "is_archived": false,
-      "default_branch": "preview",
-      "primary_language": "TypeScript",
-      "health_score": 89,
-      "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
-    }
-  },
-  {
-    "slug": "umami",
-    "name": "Umami",
-    "tagline": "Simple, fast, privacy-focused web analytics alternative to Google Analytics.",
-    "repo": "umami-software/umami",
-    "website": "https://umami.is",
-    "replaces": [
-      "google-analytics",
-      "plausible",
-      "mixpanel"
-    ],
-    "category": "Analytics",
-    "license": "MIT",
-    "license_type": "permissive",
-    "min_ram_mb": 256,
-    "ram_notes": "Idle with PostgreSQL backend in Docker.",
-    "has_docker_compose": true,
-    "docker_compose_snippet": "services:\n  umami:\n    image: ghcr.io/umami-software/umami:postgresql-latest\n    ports:\n      - \"3000:3000\"\n    environment:\n      DATABASE_URL: postgresql://umami:umami@db:5432/umami\n      APP_SECRET: replace-with-random-secret\n    depends_on:\n      - db\n    restart: unless-stopped\n  db:\n    image: postgres:16-alpine\n    environment:\n      POSTGRES_DB: umami\n      POSTGRES_USER: umami\n      POSTGRES_PASSWORD: umami\n    volumes:\n      - umami-db:/var/lib/postgresql/data\n    restart: unless-stopped\nvolumes:\n  umami-db:",
-    "free_tier_deploy": [
-      "Supabase",
-      "Railway",
-      "Render"
-    ],
-    "railway_template_slug": "umami",
-    "is_featured": false,
-    "verified_at": "2026-12-07",
-    "auto_synced": {
-      "stars": 41168,
-      "forks": 8988,
-      "open_issues": 78,
-      "closed_issues_90d": 109,
-      "opened_issues_90d": 70,
-      "last_commit_date": "2026-12-03T01:22:02Z",
-      "last_commit_days_ago": 29,
-      "latest_release_tag": "v3.5.1",
-      "latest_release_days_ago": 29,
-      "is_archived": false,
-      "default_branch": "master",
-      "primary_language": "TypeScript",
       "health_score": 88,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1076,21 +1076,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 49131,
-      "forks": 3324,
-      "open_issues": 1397,
+      "stars": 49146,
+      "forks": 3328,
+      "open_issues": 1396,
       "closed_issues_90d": 153,
-      "opened_issues_90d": 328,
-      "last_commit_date": "2027-01-01T07:51:44Z",
+      "opened_issues_90d": 329,
+      "last_commit_date": "2027-01-01T14:14:29Z",
       "last_commit_days_ago": 0,
       "latest_release_tag": "v4.4.0",
-      "latest_release_days_ago": 37,
+      "latest_release_days_ago": 38,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "JavaScript",
       "health_score": 87,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1116,21 +1116,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 116745,
-      "forks": 14865,
-      "open_issues": 471,
+      "stars": 116784,
+      "forks": 14872,
+      "open_issues": 476,
       "closed_issues_90d": 344,
-      "opened_issues_90d": 281,
+      "opened_issues_90d": 286,
       "last_commit_date": "2027-01-01T04:37:56Z",
-      "last_commit_days_ago": 0,
+      "last_commit_days_ago": 1,
       "latest_release_tag": "v1.26.08",
-      "latest_release_days_ago": 146,
+      "latest_release_days_ago": 147,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "TypeScript",
       "health_score": 86,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1163,15 +1163,15 @@
       "closed_issues_90d": 21,
       "opened_issues_90d": 19,
       "last_commit_date": "2026-12-16T15:52:26Z",
-      "last_commit_days_ago": 15,
+      "last_commit_days_ago": 16,
       "latest_release_tag": "v2.3.1",
-      "latest_release_days_ago": 56,
+      "latest_release_days_ago": 57,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "JavaScript",
       "health_score": 85,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1198,21 +1198,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 81288,
-      "forks": 6367,
-      "open_issues": 647,
+      "stars": 81302,
+      "forks": 6372,
+      "open_issues": 650,
       "closed_issues_90d": 17,
-      "opened_issues_90d": 110,
+      "opened_issues_90d": 111,
       "last_commit_date": "2026-12-30T09:36:16Z",
-      "last_commit_days_ago": 2,
+      "last_commit_days_ago": 3,
       "latest_release_tag": "2026.12.0",
-      "latest_release_days_ago": 1,
+      "latest_release_days_ago": 2,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 83,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1238,21 +1238,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 81147,
-      "forks": 6556,
-      "open_issues": 717,
+      "stars": 81174,
+      "forks": 6558,
+      "open_issues": 718,
       "closed_issues_90d": 317,
-      "opened_issues_90d": 170,
+      "opened_issues_90d": 171,
       "last_commit_date": "2026-10-28T06:07:24Z",
-      "last_commit_days_ago": 65,
+      "last_commit_days_ago": 66,
       "latest_release_tag": "0.16.0",
-      "latest_release_days_ago": 9,
+      "latest_release_days_ago": 10,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Dart",
       "health_score": 81,
       "health_status": "thriving",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1279,21 +1279,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 13278,
-      "forks": 1003,
+      "stars": 13287,
+      "forks": 1006,
       "open_issues": 286,
       "closed_issues_90d": 24,
       "opened_issues_90d": 70,
       "last_commit_date": "2026-12-28T05:44:46Z",
-      "last_commit_days_ago": 4,
+      "last_commit_days_ago": 5,
       "latest_release_tag": "v5.38.0",
-      "latest_release_days_ago": 64,
+      "latest_release_days_ago": 65,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 78,
       "health_status": "active",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1320,13 +1320,13 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 15005,
-      "forks": 1020,
+      "stars": 15008,
+      "forks": 1019,
       "open_issues": 106,
       "closed_issues_90d": 14,
       "opened_issues_90d": 22,
-      "last_commit_date": "2026-12-29T11:03:16Z",
-      "last_commit_days_ago": 2,
+      "last_commit_date": "2027-01-01T16:27:37Z",
+      "last_commit_days_ago": 0,
       "latest_release_tag": null,
       "latest_release_days_ago": null,
       "is_archived": false,
@@ -1334,7 +1334,7 @@
       "primary_language": "Go",
       "health_score": 75,
       "health_status": "active",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1367,15 +1367,15 @@
       "closed_issues_90d": 0,
       "opened_issues_90d": 14,
       "last_commit_date": "2026-12-26T13:13:30Z",
-      "last_commit_days_ago": 5,
+      "last_commit_days_ago": 6,
       "latest_release_tag": "v0.6.3",
-      "latest_release_days_ago": 15,
+      "latest_release_days_ago": 16,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "Go",
       "health_score": 74,
       "health_status": "active",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1401,13 +1401,13 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 25375,
+      "stars": 25378,
       "forks": 3451,
-      "open_issues": 70,
+      "open_issues": 71,
       "closed_issues_90d": 8,
-      "opened_issues_90d": 33,
+      "opened_issues_90d": 34,
       "last_commit_date": "2026-12-26T06:46:28Z",
-      "last_commit_days_ago": 6,
+      "last_commit_days_ago": 7,
       "latest_release_tag": null,
       "latest_release_days_ago": null,
       "is_archived": false,
@@ -1415,7 +1415,7 @@
       "primary_language": "TypeScript",
       "health_score": 72,
       "health_status": "active",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1442,21 +1442,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 51204,
-      "forks": 16042,
+      "stars": 51228,
+      "forks": 16049,
       "open_issues": 1260,
       "closed_issues_90d": 33,
-      "opened_issues_90d": 215,
+      "opened_issues_90d": 212,
       "last_commit_date": "2026-12-25T12:21:41Z",
-      "last_commit_days_ago": 6,
+      "last_commit_days_ago": 7,
       "latest_release_tag": "v6.2.0",
-      "latest_release_days_ago": 305,
+      "latest_release_days_ago": 306,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 68,
       "health_status": "active",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1484,20 +1484,20 @@
     "verified_at": "2026-12-07",
     "auto_synced": {
       "stars": 8036,
-      "forks": 389,
+      "forks": 390,
       "open_issues": 0,
       "closed_issues_90d": 0,
       "opened_issues_90d": 0,
       "last_commit_date": "2026-03-18T09:11:02Z",
-      "last_commit_days_ago": 289,
+      "last_commit_days_ago": 290,
       "latest_release_tag": "v1.3.1",
-      "latest_release_days_ago": 1430,
+      "latest_release_days_ago": 1431,
       "is_archived": false,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 38,
       "health_status": "stale",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1530,15 +1530,15 @@
       "closed_issues_90d": 0,
       "opened_issues_90d": 7,
       "last_commit_date": "2026-02-27T14:10:07Z",
-      "last_commit_days_ago": 307,
+      "last_commit_days_ago": 308,
       "latest_release_tag": "v3.3.2-beta",
-      "latest_release_days_ago": 387,
+      "latest_release_days_ago": 388,
       "is_archived": false,
       "default_branch": "main",
       "primary_language": "TypeScript",
       "health_score": 22,
       "health_status": "stale",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1565,21 +1565,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 35792,
-      "forks": 4245,
+      "stars": 35791,
+      "forks": 4246,
       "open_issues": 0,
       "closed_issues_90d": 0,
       "opened_issues_90d": 0,
       "last_commit_date": "2026-07-28T05:53:06Z",
-      "last_commit_days_ago": 157,
+      "last_commit_days_ago": 158,
       "latest_release_tag": "v2.63.23",
-      "latest_release_days_ago": 157,
+      "latest_release_days_ago": 158,
       "is_archived": true,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 0,
       "health_status": "archived",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   },
   {
@@ -1607,21 +1607,21 @@
     "is_featured": false,
     "verified_at": "2026-12-07",
     "auto_synced": {
-      "stars": 61686,
-      "forks": 3783,
+      "stars": 61694,
+      "forks": 3784,
       "open_issues": 1,
       "closed_issues_90d": 27,
       "opened_issues_90d": 1,
       "last_commit_date": "2026-10-26T18:07:11Z",
-      "last_commit_days_ago": 66,
+      "last_commit_days_ago": 67,
       "latest_release_tag": "v0.40.6",
-      "latest_release_days_ago": 69,
+      "latest_release_days_ago": 70,
       "is_archived": true,
       "default_branch": "master",
       "primary_language": "Go",
       "health_score": 0,
       "health_status": "archived",
-      "synced_at": "2027-01-01T10:45:33.565Z"
+      "synced_at": "2027-01-02T09:57:31.999Z"
     }
   }
 ]
